@@ -1,0 +1,6 @@
+E:\MyDOC\MY_PROJECT\Creator\FMradio\FMradio_03_CharLCD\FM_CharLCD_01\FM_Radio_Simple.cydsn\FM_Radio_Simple.cyprj|082a08e1-660c-43ab-8e2b-dc81d4fed254
+C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\default\CyAnnotationLibrary\CyAnnotationLibrary.cylib\CyAnnotationLibrary.cyprj|762bff87-93e2-4385-ae5d-0d6fc07347b7
+E:\MyDOC\PSoC Creator\4.4\Downloads ( 4.4).cylib\Downloads ( 4.4).cyprj|4196eefe-c4de-4344-922a-291e34dd4a9e
+C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\cycomponentlibraryupdates\CyComponentLibraryUpdates.cylib\CyComponentLibraryUpdates.cyprj|17ceb869-8580-4e9b-a69e-f6acf8334999
+C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\cycomponentlibrary\CyComponentLibrary.cylib\CyComponentLibrary.cyprj|19cadf7f-f3a0-4e72-b874-1ec324a2f812
+C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\cyprimitives\CyPrimitives.cylib\CyPrimitives.cyprj|dbafd6a3-878b-4ece-8a4e-104b75873e4a

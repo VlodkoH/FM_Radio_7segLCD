@@ -1,0 +1,20 @@
+# FM_Radio_Simple
+# 2023-04-17 17:48:26Z
+
+# IO_0@[IOP=(1)][IoId=(0)] is reserved: SWDDebugEnabled
+dont_use_io iocell 1 0
+# IO_1@[IOP=(1)][IoId=(1)] is reserved: SWDDebugEnabled
+dont_use_io iocell 1 1
+set_io "Pin_encoderB(0)" iocell 3 4
+set_io "Pin_encoderA(0)" iocell 3 5
+set_io "Pin_encoderKnob(0)" iocell 3 6
+set_io "\LCD:LCDPort(0)\" iocell 2 0
+set_io "\LCD:LCDPort(1)\" iocell 2 1
+set_io "\LCD:LCDPort(2)\" iocell 2 2
+set_io "\LCD:LCDPort(3)\" iocell 2 3
+set_io "\LCD:LCDPort(4)\" iocell 2 4
+set_io "\LCD:LCDPort(5)\" iocell 2 5
+set_io "\LCD:LCDPort(6)\" iocell 2 6
+set_io "SDA_Master(0)" iocell 15 1
+set_io "SCL_Master(0)" iocell 15 0
+set_io "Pin_LCD_Light(0)" iocell 12 7

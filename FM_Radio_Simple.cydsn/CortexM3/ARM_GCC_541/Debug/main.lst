@@ -1,0 +1,975 @@
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 1
+
+
+   1              		.syntax unified
+   2              		.cpu cortex-m3
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 1
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.thumb
+  14              		.syntax unified
+  15              		.file	"main.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.section	.text.main,"ax",%progbits
+  20              		.align	2
+  21              		.global	main
+  22              		.thumb
+  23              		.thumb_func
+  24              		.type	main, %function
+  25              	main:
+  26              	.LFB63:
+  27              		.file 1 "main.c"
+   1:main.c        **** 
+   2:main.c        **** #include "project.h"
+   3:main.c        **** #include "i2c_comm.h"
+   4:main.c        **** #include "eeprom_mem.h"
+   5:main.c        **** #include "display.h"
+   6:main.c        **** #include "encoder.h"
+   7:main.c        **** 
+   8:main.c        **** int main()
+   9:main.c        **** {   
+  28              		.loc 1 9 0
+  29              		.cfi_startproc
+  30              		@ Volatile: function does not return.
+  31              		@ args = 0, pretend = 0, frame = 0
+  32              		@ frame_needed = 0, uses_anonymous_args = 0
+  33 0000 08B5     		push	{r3, lr}
+  34              		.cfi_def_cfa_offset 8
+  35              		.cfi_offset 3, -8
+  36              		.cfi_offset 14, -4
+  10:main.c        ****     PrintInitData();
+  37              		.loc 1 10 0
+  38 0002 FFF7FEFF 		bl	PrintInitData
+  39              	.LVL0:
+  11:main.c        ****     
+  12:main.c        ****     TimerEncoderPress_Init();
+  40              		.loc 1 12 0
+  41 0006 FFF7FEFF 		bl	TimerEncoderPress_Init
+  42              	.LVL1:
+  13:main.c        ****     StartEncoderKnobISR();  // Старт перервання нажата кнопка енкод
+  43              		.loc 1 13 0
+  44 000a FFF7FEFF 		bl	StartEncoderKnobISR
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 2
+
+
+  45              	.LVL2:
+  14:main.c        ****     StartTimerEncoderPressKnobMeasureISR();  // Старт перервання таймера ви
+  46              		.loc 1 14 0
+  47 000e FFF7FEFF 		bl	StartTimerEncoderPressKnobMeasureISR
+  48              	.LVL3:
+  15:main.c        ****     EEPROM_Start();
+  49              		.loc 1 15 0
+  50 0012 FFF7FEFF 		bl	EEPROM_Start
+  51              	.LVL4:
+  16:main.c        ****     ch_num = EEPROM_ReadStoredChannelNumber(); // read stored channel Number
+  52              		.loc 1 16 0
+  53 0016 FFF7FEFF 		bl	EEPROM_ReadStoredChannelNumber
+  54              	.LVL5:
+  55 001a 174C     		ldr	r4, .L5
+  56 001c 2070     		strb	r0, [r4]
+  17:main.c        ****     EEPROM_ReadChannelFreq(ch_num);  //  read Frequency of the stored channel
+  57              		.loc 1 17 0
+  58 001e FFF7FEFF 		bl	EEPROM_ReadChannelFreq
+  59              	.LVL6:
+  18:main.c        ****     Init_TEA5767_WriteData();
+  60              		.loc 1 18 0
+  61 0022 FFF7FEFF 		bl	Init_TEA5767_WriteData
+  62              	.LVL7:
+  19:main.c        ****     Clock_Encoder_Start();  
+  63              		.loc 1 19 0
+  64 0026 FFF7FEFF 		bl	Clock_Encoder_Start
+  65              	.LVL8:
+  20:main.c        ****     QuadDec_Start();
+  66              		.loc 1 20 0
+  67 002a FFF7FEFF 		bl	QuadDec_Start
+  68              	.LVL9:
+  21:main.c        ****     QuadDec_SetCounter(ch_num);
+  69              		.loc 1 21 0
+  70 002e 2078     		ldrb	r0, [r4]	@ zero_extendqisi2
+  71 0030 FFF7FEFF 		bl	QuadDec_SetCounter
+  72              	.LVL10:
+  22:main.c        ****     Clock3s_Start();
+  73              		.loc 1 22 0
+  74 0034 FFF7FEFF 		bl	Clock3s_Start
+  75              	.LVL11:
+  23:main.c        ****     Timer5s_Start();
+  76              		.loc 1 23 0
+  77 0038 FFF7FEFF 		bl	Timer5s_Start
+  78              	.LVL12:
+  24:main.c        ****     StartTimer5sISR();
+  79              		.loc 1 24 0
+  80 003c FFF7FEFF 		bl	StartTimer5sISR
+  81              	.LVL13:
+  25:main.c        ****     
+  26:main.c        ****     CyGlobalIntEnable;/* Enable global interrupts */
+  82              		.loc 1 26 0
+  83              		.syntax unified
+  84              	@ 26 "main.c" 1
+  85 0040 62B6     		CPSIE   i
+  86              	@ 0 "" 2
+  27:main.c        ****     TEA5767_SetFrequency(chFreq_H, chFreq_L); // set the stored channel Frequency to the TEA5767 re
+  87              		.loc 1 27 0
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 3
+
+
+  88              		.thumb
+  89              		.syntax unified
+  90 0042 0E4E     		ldr	r6, .L5+4
+  91 0044 0E4D     		ldr	r5, .L5+8
+  92 0046 3178     		ldrb	r1, [r6]	@ zero_extendqisi2
+  93 0048 2878     		ldrb	r0, [r5]	@ zero_extendqisi2
+  94 004a FFF7FEFF 		bl	TEA5767_SetFrequency
+  95              	.LVL14:
+  28:main.c        ****     TEA5767_ReadData();
+  96              		.loc 1 28 0
+  97 004e FFF7FEFF 		bl	TEA5767_ReadData
+  98              	.LVL15:
+  29:main.c        ****     
+  30:main.c        ****     DisplayDataChan(ch_num, chFreq_H, chFreq_L );
+  99              		.loc 1 30 0
+ 100 0052 3278     		ldrb	r2, [r6]	@ zero_extendqisi2
+ 101 0054 2978     		ldrb	r1, [r5]	@ zero_extendqisi2
+ 102 0056 2078     		ldrb	r0, [r4]	@ zero_extendqisi2
+ 103 0058 FFF7FEFF 		bl	DisplayDataChan
+ 104              	.LVL16:
+  31:main.c        ****     DisplaySinalQuality(readData[2], readData[3]);
+ 105              		.loc 1 31 0
+ 106 005c 094B     		ldr	r3, .L5+12
+ 107 005e D978     		ldrb	r1, [r3, #3]	@ zero_extendqisi2
+ 108 0060 9878     		ldrb	r0, [r3, #2]	@ zero_extendqisi2
+ 109 0062 FFF7FEFF 		bl	DisplaySinalQuality
+ 110              	.LVL17:
+ 111              	.L2:
+  32:main.c        ****    
+  33:main.c        ****     while(1u)
+  34:main.c        ****     {
+  35:main.c        ****         if (ch_num != QuadDec_GetCounter())
+ 112              		.loc 1 35 0
+ 113 0066 044B     		ldr	r3, .L5
+ 114 0068 1C78     		ldrb	r4, [r3]	@ zero_extendqisi2
+ 115 006a FFF7FEFF 		bl	QuadDec_GetCounter
+ 116              	.LVL18:
+ 117 006e 8442     		cmp	r4, r0
+ 118 0070 F9D0     		beq	.L2
+  36:main.c        ****             ChangeEncoder(); 
+ 119              		.loc 1 36 0
+ 120 0072 FFF7FEFF 		bl	ChangeEncoder
+ 121              	.LVL19:
+ 122 0076 F6E7     		b	.L2
+ 123              	.L6:
+ 124              		.align	2
+ 125              	.L5:
+ 126 0078 00000000 		.word	ch_num
+ 127 007c 00000000 		.word	chFreq_L
+ 128 0080 00000000 		.word	chFreq_H
+ 129 0084 00000000 		.word	readData
+ 130              		.cfi_endproc
+ 131              	.LFE63:
+ 132              		.size	main, .-main
+ 133              		.text
+ 134              	.Letext0:
+ 135              		.file 2 "c:\\program files (x86)\\cypress\\psoc creator\\4.4\\psoc creator\\import\\gnu\\arm\\5.4.
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 4
+
+
+ 136              		.file 3 "c:\\program files (x86)\\cypress\\psoc creator\\4.4\\psoc creator\\import\\gnu\\arm\\5.4.
+ 137              		.file 4 "Generated_Source\\PSoC5/cytypes.h"
+ 138              		.file 5 "Generated_Source\\PSoC5/core_cm3.h"
+ 139              		.file 6 "i2c_comm.h"
+ 140              		.file 7 "eeprom_mem.h"
+ 141              		.file 8 "display.h"
+ 142              		.file 9 "Generated_Source\\PSoC5/TimerEncoderPress.h"
+ 143              		.file 10 "encoder.h"
+ 144              		.file 11 "Generated_Source\\PSoC5/EEPROM.h"
+ 145              		.file 12 "Generated_Source\\PSoC5/Clock_Encoder.h"
+ 146              		.file 13 "Generated_Source\\PSoC5/QuadDec.h"
+ 147              		.file 14 "Generated_Source\\PSoC5/Clock3s.h"
+ 148              		.file 15 "Generated_Source\\PSoC5/Timer5s.h"
+ 149              		.section	.debug_info,"",%progbits
+ 150              	.Ldebug_info0:
+ 151 0000 A4020000 		.4byte	0x2a4
+ 152 0004 0400     		.2byte	0x4
+ 153 0006 00000000 		.4byte	.Ldebug_abbrev0
+ 154 000a 04       		.byte	0x4
+ 155 000b 01       		.uleb128 0x1
+ 156 000c 08010000 		.4byte	.LASF42
+ 157 0010 0C       		.byte	0xc
+ 158 0011 CF020000 		.4byte	.LASF43
+ 159 0015 D6010000 		.4byte	.LASF44
+ 160 0019 00000000 		.4byte	.Ldebug_ranges0+0
+ 161 001d 00000000 		.4byte	0
+ 162 0021 00000000 		.4byte	.Ldebug_line0
+ 163 0025 02       		.uleb128 0x2
+ 164 0026 01       		.byte	0x1
+ 165 0027 06       		.byte	0x6
+ 166 0028 37030000 		.4byte	.LASF0
+ 167 002c 02       		.uleb128 0x2
+ 168 002d 01       		.byte	0x1
+ 169 002e 08       		.byte	0x8
+ 170 002f 47020000 		.4byte	.LASF1
+ 171 0033 02       		.uleb128 0x2
+ 172 0034 02       		.byte	0x2
+ 173 0035 05       		.byte	0x5
+ 174 0036 DB020000 		.4byte	.LASF2
+ 175 003a 02       		.uleb128 0x2
+ 176 003b 02       		.byte	0x2
+ 177 003c 07       		.byte	0x7
+ 178 003d 6F000000 		.4byte	.LASF3
+ 179 0041 03       		.uleb128 0x3
+ 180 0042 47000000 		.4byte	.LASF9
+ 181 0046 02       		.byte	0x2
+ 182 0047 3F       		.byte	0x3f
+ 183 0048 4C000000 		.4byte	0x4c
+ 184 004c 02       		.uleb128 0x2
+ 185 004d 04       		.byte	0x4
+ 186 004e 05       		.byte	0x5
+ 187 004f 31020000 		.4byte	.LASF4
+ 188 0053 02       		.uleb128 0x2
+ 189 0054 04       		.byte	0x4
+ 190 0055 07       		.byte	0x7
+ 191 0056 C4010000 		.4byte	.LASF5
+ 192 005a 02       		.uleb128 0x2
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 5
+
+
+ 193 005b 08       		.byte	0x8
+ 194 005c 05       		.byte	0x5
+ 195 005d C1020000 		.4byte	.LASF6
+ 196 0061 02       		.uleb128 0x2
+ 197 0062 08       		.byte	0x8
+ 198 0063 07       		.byte	0x7
+ 199 0064 9A020000 		.4byte	.LASF7
+ 200 0068 04       		.uleb128 0x4
+ 201 0069 04       		.byte	0x4
+ 202 006a 05       		.byte	0x5
+ 203 006b 696E7400 		.ascii	"int\000"
+ 204 006f 02       		.uleb128 0x2
+ 205 0070 04       		.byte	0x4
+ 206 0071 07       		.byte	0x7
+ 207 0072 80020000 		.4byte	.LASF8
+ 208 0076 03       		.uleb128 0x3
+ 209 0077 C4000000 		.4byte	.LASF10
+ 210 007b 03       		.byte	0x3
+ 211 007c 2C       		.byte	0x2c
+ 212 007d 41000000 		.4byte	0x41
+ 213 0081 05       		.uleb128 0x5
+ 214 0082 E5020000 		.4byte	.LASF11
+ 215 0086 04       		.byte	0x4
+ 216 0087 E901     		.2byte	0x1e9
+ 217 0089 2C000000 		.4byte	0x2c
+ 218 008d 02       		.uleb128 0x2
+ 219 008e 04       		.byte	0x4
+ 220 008f 04       		.byte	0x4
+ 221 0090 D5000000 		.4byte	.LASF12
+ 222 0094 02       		.uleb128 0x2
+ 223 0095 08       		.byte	0x8
+ 224 0096 04       		.byte	0x4
+ 225 0097 55020000 		.4byte	.LASF13
+ 226 009b 02       		.uleb128 0x2
+ 227 009c 01       		.byte	0x1
+ 228 009d 08       		.byte	0x8
+ 229 009e D6020000 		.4byte	.LASF14
+ 230 00a2 02       		.uleb128 0x2
+ 231 00a3 08       		.byte	0x8
+ 232 00a4 04       		.byte	0x4
+ 233 00a5 5C020000 		.4byte	.LASF15
+ 234 00a9 02       		.uleb128 0x2
+ 235 00aa 04       		.byte	0x4
+ 236 00ab 07       		.byte	0x7
+ 237 00ac B8020000 		.4byte	.LASF16
+ 238 00b0 06       		.uleb128 0x6
+ 239 00b1 68020000 		.4byte	.LASF45
+ 240 00b5 01       		.byte	0x1
+ 241 00b6 08       		.byte	0x8
+ 242 00b7 68000000 		.4byte	0x68
+ 243 00bb 00000000 		.4byte	.LFB63
+ 244 00bf 88000000 		.4byte	.LFE63-.LFB63
+ 245 00c3 01       		.uleb128 0x1
+ 246 00c4 9C       		.byte	0x9c
+ 247 00c5 7E010000 		.4byte	0x17e
+ 248 00c9 07       		.uleb128 0x7
+ 249 00ca 06000000 		.4byte	.LVL0
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 6
+
+
+ 250 00ce CB010000 		.4byte	0x1cb
+ 251 00d2 07       		.uleb128 0x7
+ 252 00d3 0A000000 		.4byte	.LVL1
+ 253 00d7 D6010000 		.4byte	0x1d6
+ 254 00db 07       		.uleb128 0x7
+ 255 00dc 0E000000 		.4byte	.LVL2
+ 256 00e0 E1010000 		.4byte	0x1e1
+ 257 00e4 07       		.uleb128 0x7
+ 258 00e5 12000000 		.4byte	.LVL3
+ 259 00e9 EC010000 		.4byte	0x1ec
+ 260 00ed 07       		.uleb128 0x7
+ 261 00ee 16000000 		.4byte	.LVL4
+ 262 00f2 F7010000 		.4byte	0x1f7
+ 263 00f6 07       		.uleb128 0x7
+ 264 00f7 1A000000 		.4byte	.LVL5
+ 265 00fb 02020000 		.4byte	0x202
+ 266 00ff 07       		.uleb128 0x7
+ 267 0100 22000000 		.4byte	.LVL6
+ 268 0104 0D020000 		.4byte	0x20d
+ 269 0108 07       		.uleb128 0x7
+ 270 0109 26000000 		.4byte	.LVL7
+ 271 010d 18020000 		.4byte	0x218
+ 272 0111 07       		.uleb128 0x7
+ 273 0112 2A000000 		.4byte	.LVL8
+ 274 0116 23020000 		.4byte	0x223
+ 275 011a 07       		.uleb128 0x7
+ 276 011b 2E000000 		.4byte	.LVL9
+ 277 011f 2E020000 		.4byte	0x22e
+ 278 0123 07       		.uleb128 0x7
+ 279 0124 34000000 		.4byte	.LVL10
+ 280 0128 39020000 		.4byte	0x239
+ 281 012c 07       		.uleb128 0x7
+ 282 012d 38000000 		.4byte	.LVL11
+ 283 0131 44020000 		.4byte	0x244
+ 284 0135 07       		.uleb128 0x7
+ 285 0136 3C000000 		.4byte	.LVL12
+ 286 013a 4F020000 		.4byte	0x24f
+ 287 013e 07       		.uleb128 0x7
+ 288 013f 40000000 		.4byte	.LVL13
+ 289 0143 5A020000 		.4byte	0x25a
+ 290 0147 07       		.uleb128 0x7
+ 291 0148 4E000000 		.4byte	.LVL14
+ 292 014c 65020000 		.4byte	0x265
+ 293 0150 07       		.uleb128 0x7
+ 294 0151 52000000 		.4byte	.LVL15
+ 295 0155 70020000 		.4byte	0x270
+ 296 0159 07       		.uleb128 0x7
+ 297 015a 5C000000 		.4byte	.LVL16
+ 298 015e 7B020000 		.4byte	0x27b
+ 299 0162 07       		.uleb128 0x7
+ 300 0163 66000000 		.4byte	.LVL17
+ 301 0167 86020000 		.4byte	0x286
+ 302 016b 07       		.uleb128 0x7
+ 303 016c 6E000000 		.4byte	.LVL18
+ 304 0170 91020000 		.4byte	0x291
+ 305 0174 07       		.uleb128 0x7
+ 306 0175 76000000 		.4byte	.LVL19
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 7
+
+
+ 307 0179 9C020000 		.4byte	0x29c
+ 308 017d 00       		.byte	0
+ 309 017e 08       		.uleb128 0x8
+ 310 017f 3A020000 		.4byte	.LASF17
+ 311 0183 05       		.byte	0x5
+ 312 0184 1207     		.2byte	0x712
+ 313 0186 8A010000 		.4byte	0x18a
+ 314 018a 09       		.uleb128 0x9
+ 315 018b 76000000 		.4byte	0x76
+ 316 018f 0A       		.uleb128 0xa
+ 317 0190 81000000 		.4byte	0x81
+ 318 0194 9F010000 		.4byte	0x19f
+ 319 0198 0B       		.uleb128 0xb
+ 320 0199 A9000000 		.4byte	0xa9
+ 321 019d 04       		.byte	0x4
+ 322 019e 00       		.byte	0
+ 323 019f 0C       		.uleb128 0xc
+ 324 01a0 51030000 		.4byte	.LASF18
+ 325 01a4 06       		.byte	0x6
+ 326 01a5 1F       		.byte	0x1f
+ 327 01a6 8F010000 		.4byte	0x18f
+ 328 01aa 0C       		.uleb128 0xc
+ 329 01ab BB000000 		.4byte	.LASF19
+ 330 01af 07       		.byte	0x7
+ 331 01b0 72       		.byte	0x72
+ 332 01b1 81000000 		.4byte	0x81
+ 333 01b5 0C       		.uleb128 0xc
+ 334 01b6 CC000000 		.4byte	.LASF20
+ 335 01ba 07       		.byte	0x7
+ 336 01bb 73       		.byte	0x73
+ 337 01bc 81000000 		.4byte	0x81
+ 338 01c0 0C       		.uleb128 0xc
+ 339 01c1 B1020000 		.4byte	.LASF21
+ 340 01c5 07       		.byte	0x7
+ 341 01c6 74       		.byte	0x74
+ 342 01c7 81000000 		.4byte	0x81
+ 343 01cb 0D       		.uleb128 0xd
+ 344 01cc 43030000 		.4byte	.LASF22
+ 345 01d0 43030000 		.4byte	.LASF22
+ 346 01d4 08       		.byte	0x8
+ 347 01d5 03       		.byte	0x3
+ 348 01d6 0D       		.uleb128 0xd
+ 349 01d7 AD010000 		.4byte	.LASF23
+ 350 01db AD010000 		.4byte	.LASF23
+ 351 01df 09       		.byte	0x9
+ 352 01e0 8A       		.byte	0x8a
+ 353 01e1 0D       		.uleb128 0xd
+ 354 01e2 00000000 		.4byte	.LASF24
+ 355 01e6 00000000 		.4byte	.LASF24
+ 356 01ea 0A       		.byte	0xa
+ 357 01eb 02       		.byte	0x2
+ 358 01ec 0D       		.uleb128 0xd
+ 359 01ed 82000000 		.4byte	.LASF25
+ 360 01f1 82000000 		.4byte	.LASF25
+ 361 01f5 0A       		.byte	0xa
+ 362 01f6 03       		.byte	0x3
+ 363 01f7 0D       		.uleb128 0xd
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 8
+
+
+ 364 01f8 8D020000 		.4byte	.LASF26
+ 365 01fc 8D020000 		.4byte	.LASF26
+ 366 0200 0B       		.byte	0xb
+ 367 0201 1F       		.byte	0x1f
+ 368 0202 0D       		.uleb128 0xd
+ 369 0203 DB000000 		.4byte	.LASF27
+ 370 0207 DB000000 		.4byte	.LASF27
+ 371 020b 07       		.byte	0x7
+ 372 020c 77       		.byte	0x77
+ 373 020d 0D       		.uleb128 0xd
+ 374 020e 96010000 		.4byte	.LASF28
+ 375 0212 96010000 		.4byte	.LASF28
+ 376 0216 07       		.byte	0x7
+ 377 0217 76       		.byte	0x76
+ 378 0218 0D       		.uleb128 0xd
+ 379 0219 20030000 		.4byte	.LASF29
+ 380 021d 20030000 		.4byte	.LASF29
+ 381 0221 06       		.byte	0x6
+ 382 0222 1C       		.byte	0x1c
+ 383 0223 0D       		.uleb128 0xd
+ 384 0224 A7000000 		.4byte	.LASF30
+ 385 0228 A7000000 		.4byte	.LASF30
+ 386 022c 0C       		.byte	0xc
+ 387 022d 27       		.byte	0x27
+ 388 022e 0D       		.uleb128 0xd
+ 389 022f 24000000 		.4byte	.LASF31
+ 390 0233 24000000 		.4byte	.LASF31
+ 391 0237 0D       		.byte	0xd
+ 392 0238 48       		.byte	0x48
+ 393 0239 0D       		.uleb128 0xd
+ 394 023a EB020000 		.4byte	.LASF32
+ 395 023e EB020000 		.4byte	.LASF32
+ 396 0242 0D       		.byte	0xd
+ 397 0243 4F       		.byte	0x4f
+ 398 0244 0D       		.uleb128 0xd
+ 399 0245 FA000000 		.4byte	.LASF33
+ 400 0249 FA000000 		.4byte	.LASF33
+ 401 024d 0E       		.byte	0xe
+ 402 024e 27       		.byte	0x27
+ 403 024f 0D       		.uleb128 0xd
+ 404 0250 FE020000 		.4byte	.LASF34
+ 405 0254 FE020000 		.4byte	.LASF34
+ 406 0258 0F       		.byte	0xf
+ 407 0259 5A       		.byte	0x5a
+ 408 025a 0D       		.uleb128 0xd
+ 409 025b 14000000 		.4byte	.LASF35
+ 410 025f 14000000 		.4byte	.LASF35
+ 411 0263 0A       		.byte	0xa
+ 412 0264 05       		.byte	0x5
+ 413 0265 0D       		.uleb128 0xd
+ 414 0266 32000000 		.4byte	.LASF36
+ 415 026a 32000000 		.4byte	.LASF36
+ 416 026e 06       		.byte	0x6
+ 417 026f 18       		.byte	0x18
+ 418 0270 0D       		.uleb128 0xd
+ 419 0271 5A030000 		.4byte	.LASF37
+ 420 0275 5A030000 		.4byte	.LASF37
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 9
+
+
+ 421 0279 06       		.byte	0x6
+ 422 027a 1A       		.byte	0x1a
+ 423 027b 0D       		.uleb128 0xd
+ 424 027c 51000000 		.4byte	.LASF38
+ 425 0280 51000000 		.4byte	.LASF38
+ 426 0284 08       		.byte	0x8
+ 427 0285 04       		.byte	0x4
+ 428 0286 0D       		.uleb128 0xd
+ 429 0287 0C030000 		.4byte	.LASF39
+ 430 028b 0C030000 		.4byte	.LASF39
+ 431 028f 08       		.byte	0x8
+ 432 0290 06       		.byte	0x6
+ 433 0291 0D       		.uleb128 0xd
+ 434 0292 6D020000 		.4byte	.LASF40
+ 435 0296 6D020000 		.4byte	.LASF40
+ 436 029a 0D       		.byte	0xd
+ 437 029b 4E       		.byte	0x4e
+ 438 029c 0D       		.uleb128 0xd
+ 439 029d 61000000 		.4byte	.LASF41
+ 440 02a1 61000000 		.4byte	.LASF41
+ 441 02a5 0A       		.byte	0xa
+ 442 02a6 04       		.byte	0x4
+ 443 02a7 00       		.byte	0
+ 444              		.section	.debug_abbrev,"",%progbits
+ 445              	.Ldebug_abbrev0:
+ 446 0000 01       		.uleb128 0x1
+ 447 0001 11       		.uleb128 0x11
+ 448 0002 01       		.byte	0x1
+ 449 0003 25       		.uleb128 0x25
+ 450 0004 0E       		.uleb128 0xe
+ 451 0005 13       		.uleb128 0x13
+ 452 0006 0B       		.uleb128 0xb
+ 453 0007 03       		.uleb128 0x3
+ 454 0008 0E       		.uleb128 0xe
+ 455 0009 1B       		.uleb128 0x1b
+ 456 000a 0E       		.uleb128 0xe
+ 457 000b 55       		.uleb128 0x55
+ 458 000c 17       		.uleb128 0x17
+ 459 000d 11       		.uleb128 0x11
+ 460 000e 01       		.uleb128 0x1
+ 461 000f 10       		.uleb128 0x10
+ 462 0010 17       		.uleb128 0x17
+ 463 0011 00       		.byte	0
+ 464 0012 00       		.byte	0
+ 465 0013 02       		.uleb128 0x2
+ 466 0014 24       		.uleb128 0x24
+ 467 0015 00       		.byte	0
+ 468 0016 0B       		.uleb128 0xb
+ 469 0017 0B       		.uleb128 0xb
+ 470 0018 3E       		.uleb128 0x3e
+ 471 0019 0B       		.uleb128 0xb
+ 472 001a 03       		.uleb128 0x3
+ 473 001b 0E       		.uleb128 0xe
+ 474 001c 00       		.byte	0
+ 475 001d 00       		.byte	0
+ 476 001e 03       		.uleb128 0x3
+ 477 001f 16       		.uleb128 0x16
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 10
+
+
+ 478 0020 00       		.byte	0
+ 479 0021 03       		.uleb128 0x3
+ 480 0022 0E       		.uleb128 0xe
+ 481 0023 3A       		.uleb128 0x3a
+ 482 0024 0B       		.uleb128 0xb
+ 483 0025 3B       		.uleb128 0x3b
+ 484 0026 0B       		.uleb128 0xb
+ 485 0027 49       		.uleb128 0x49
+ 486 0028 13       		.uleb128 0x13
+ 487 0029 00       		.byte	0
+ 488 002a 00       		.byte	0
+ 489 002b 04       		.uleb128 0x4
+ 490 002c 24       		.uleb128 0x24
+ 491 002d 00       		.byte	0
+ 492 002e 0B       		.uleb128 0xb
+ 493 002f 0B       		.uleb128 0xb
+ 494 0030 3E       		.uleb128 0x3e
+ 495 0031 0B       		.uleb128 0xb
+ 496 0032 03       		.uleb128 0x3
+ 497 0033 08       		.uleb128 0x8
+ 498 0034 00       		.byte	0
+ 499 0035 00       		.byte	0
+ 500 0036 05       		.uleb128 0x5
+ 501 0037 16       		.uleb128 0x16
+ 502 0038 00       		.byte	0
+ 503 0039 03       		.uleb128 0x3
+ 504 003a 0E       		.uleb128 0xe
+ 505 003b 3A       		.uleb128 0x3a
+ 506 003c 0B       		.uleb128 0xb
+ 507 003d 3B       		.uleb128 0x3b
+ 508 003e 05       		.uleb128 0x5
+ 509 003f 49       		.uleb128 0x49
+ 510 0040 13       		.uleb128 0x13
+ 511 0041 00       		.byte	0
+ 512 0042 00       		.byte	0
+ 513 0043 06       		.uleb128 0x6
+ 514 0044 2E       		.uleb128 0x2e
+ 515 0045 01       		.byte	0x1
+ 516 0046 3F       		.uleb128 0x3f
+ 517 0047 19       		.uleb128 0x19
+ 518 0048 03       		.uleb128 0x3
+ 519 0049 0E       		.uleb128 0xe
+ 520 004a 3A       		.uleb128 0x3a
+ 521 004b 0B       		.uleb128 0xb
+ 522 004c 3B       		.uleb128 0x3b
+ 523 004d 0B       		.uleb128 0xb
+ 524 004e 49       		.uleb128 0x49
+ 525 004f 13       		.uleb128 0x13
+ 526 0050 8701     		.uleb128 0x87
+ 527 0052 19       		.uleb128 0x19
+ 528 0053 11       		.uleb128 0x11
+ 529 0054 01       		.uleb128 0x1
+ 530 0055 12       		.uleb128 0x12
+ 531 0056 06       		.uleb128 0x6
+ 532 0057 40       		.uleb128 0x40
+ 533 0058 18       		.uleb128 0x18
+ 534 0059 9742     		.uleb128 0x2117
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 11
+
+
+ 535 005b 19       		.uleb128 0x19
+ 536 005c 01       		.uleb128 0x1
+ 537 005d 13       		.uleb128 0x13
+ 538 005e 00       		.byte	0
+ 539 005f 00       		.byte	0
+ 540 0060 07       		.uleb128 0x7
+ 541 0061 898201   		.uleb128 0x4109
+ 542 0064 00       		.byte	0
+ 543 0065 11       		.uleb128 0x11
+ 544 0066 01       		.uleb128 0x1
+ 545 0067 31       		.uleb128 0x31
+ 546 0068 13       		.uleb128 0x13
+ 547 0069 00       		.byte	0
+ 548 006a 00       		.byte	0
+ 549 006b 08       		.uleb128 0x8
+ 550 006c 34       		.uleb128 0x34
+ 551 006d 00       		.byte	0
+ 552 006e 03       		.uleb128 0x3
+ 553 006f 0E       		.uleb128 0xe
+ 554 0070 3A       		.uleb128 0x3a
+ 555 0071 0B       		.uleb128 0xb
+ 556 0072 3B       		.uleb128 0x3b
+ 557 0073 05       		.uleb128 0x5
+ 558 0074 49       		.uleb128 0x49
+ 559 0075 13       		.uleb128 0x13
+ 560 0076 3F       		.uleb128 0x3f
+ 561 0077 19       		.uleb128 0x19
+ 562 0078 3C       		.uleb128 0x3c
+ 563 0079 19       		.uleb128 0x19
+ 564 007a 00       		.byte	0
+ 565 007b 00       		.byte	0
+ 566 007c 09       		.uleb128 0x9
+ 567 007d 35       		.uleb128 0x35
+ 568 007e 00       		.byte	0
+ 569 007f 49       		.uleb128 0x49
+ 570 0080 13       		.uleb128 0x13
+ 571 0081 00       		.byte	0
+ 572 0082 00       		.byte	0
+ 573 0083 0A       		.uleb128 0xa
+ 574 0084 01       		.uleb128 0x1
+ 575 0085 01       		.byte	0x1
+ 576 0086 49       		.uleb128 0x49
+ 577 0087 13       		.uleb128 0x13
+ 578 0088 01       		.uleb128 0x1
+ 579 0089 13       		.uleb128 0x13
+ 580 008a 00       		.byte	0
+ 581 008b 00       		.byte	0
+ 582 008c 0B       		.uleb128 0xb
+ 583 008d 21       		.uleb128 0x21
+ 584 008e 00       		.byte	0
+ 585 008f 49       		.uleb128 0x49
+ 586 0090 13       		.uleb128 0x13
+ 587 0091 2F       		.uleb128 0x2f
+ 588 0092 0B       		.uleb128 0xb
+ 589 0093 00       		.byte	0
+ 590 0094 00       		.byte	0
+ 591 0095 0C       		.uleb128 0xc
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 12
+
+
+ 592 0096 34       		.uleb128 0x34
+ 593 0097 00       		.byte	0
+ 594 0098 03       		.uleb128 0x3
+ 595 0099 0E       		.uleb128 0xe
+ 596 009a 3A       		.uleb128 0x3a
+ 597 009b 0B       		.uleb128 0xb
+ 598 009c 3B       		.uleb128 0x3b
+ 599 009d 0B       		.uleb128 0xb
+ 600 009e 49       		.uleb128 0x49
+ 601 009f 13       		.uleb128 0x13
+ 602 00a0 3F       		.uleb128 0x3f
+ 603 00a1 19       		.uleb128 0x19
+ 604 00a2 3C       		.uleb128 0x3c
+ 605 00a3 19       		.uleb128 0x19
+ 606 00a4 00       		.byte	0
+ 607 00a5 00       		.byte	0
+ 608 00a6 0D       		.uleb128 0xd
+ 609 00a7 2E       		.uleb128 0x2e
+ 610 00a8 00       		.byte	0
+ 611 00a9 3F       		.uleb128 0x3f
+ 612 00aa 19       		.uleb128 0x19
+ 613 00ab 3C       		.uleb128 0x3c
+ 614 00ac 19       		.uleb128 0x19
+ 615 00ad 6E       		.uleb128 0x6e
+ 616 00ae 0E       		.uleb128 0xe
+ 617 00af 03       		.uleb128 0x3
+ 618 00b0 0E       		.uleb128 0xe
+ 619 00b1 3A       		.uleb128 0x3a
+ 620 00b2 0B       		.uleb128 0xb
+ 621 00b3 3B       		.uleb128 0x3b
+ 622 00b4 0B       		.uleb128 0xb
+ 623 00b5 00       		.byte	0
+ 624 00b6 00       		.byte	0
+ 625 00b7 00       		.byte	0
+ 626              		.section	.debug_aranges,"",%progbits
+ 627 0000 1C000000 		.4byte	0x1c
+ 628 0004 0200     		.2byte	0x2
+ 629 0006 00000000 		.4byte	.Ldebug_info0
+ 630 000a 04       		.byte	0x4
+ 631 000b 00       		.byte	0
+ 632 000c 0000     		.2byte	0
+ 633 000e 0000     		.2byte	0
+ 634 0010 00000000 		.4byte	.LFB63
+ 635 0014 88000000 		.4byte	.LFE63-.LFB63
+ 636 0018 00000000 		.4byte	0
+ 637 001c 00000000 		.4byte	0
+ 638              		.section	.debug_ranges,"",%progbits
+ 639              	.Ldebug_ranges0:
+ 640 0000 00000000 		.4byte	.LFB63
+ 641 0004 88000000 		.4byte	.LFE63
+ 642 0008 00000000 		.4byte	0
+ 643 000c 00000000 		.4byte	0
+ 644              		.section	.debug_line,"",%progbits
+ 645              	.Ldebug_line0:
+ 646 0000 09020000 		.section	.debug_str,"MS",%progbits,1
+ 646      0200E101 
+ 646      00000201 
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 13
+
+
+ 646      FB0E0D00 
+ 646      01010101 
+ 647              	.LASF24:
+ 648 0000 53746172 		.ascii	"StartEncoderKnobISR\000"
+ 648      74456E63 
+ 648      6F646572 
+ 648      4B6E6F62 
+ 648      49535200 
+ 649              	.LASF35:
+ 650 0014 53746172 		.ascii	"StartTimer5sISR\000"
+ 650      7454696D 
+ 650      65723573 
+ 650      49535200 
+ 651              	.LASF31:
+ 652 0024 51756164 		.ascii	"QuadDec_Start\000"
+ 652      4465635F 
+ 652      53746172 
+ 652      7400
+ 653              	.LASF36:
+ 654 0032 54454135 		.ascii	"TEA5767_SetFrequency\000"
+ 654      3736375F 
+ 654      53657446 
+ 654      72657175 
+ 654      656E6379 
+ 655              	.LASF9:
+ 656 0047 5F5F696E 		.ascii	"__int32_t\000"
+ 656      7433325F 
+ 656      7400
+ 657              	.LASF38:
+ 658 0051 44697370 		.ascii	"DisplayDataChan\000"
+ 658      6C617944 
+ 658      61746143 
+ 658      68616E00 
+ 659              	.LASF41:
+ 660 0061 4368616E 		.ascii	"ChangeEncoder\000"
+ 660      6765456E 
+ 660      636F6465 
+ 660      7200
+ 661              	.LASF3:
+ 662 006f 73686F72 		.ascii	"short unsigned int\000"
+ 662      7420756E 
+ 662      7369676E 
+ 662      65642069 
+ 662      6E7400
+ 663              	.LASF25:
+ 664 0082 53746172 		.ascii	"StartTimerEncoderPressKnobMeasureISR\000"
+ 664      7454696D 
+ 664      6572456E 
+ 664      636F6465 
+ 664      72507265 
+ 665              	.LASF30:
+ 666 00a7 436C6F63 		.ascii	"Clock_Encoder_Start\000"
+ 666      6B5F456E 
+ 666      636F6465 
+ 666      725F5374 
+ 666      61727400 
+ 667              	.LASF19:
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 14
+
+
+ 668 00bb 63684672 		.ascii	"chFreq_H\000"
+ 668      65715F48 
+ 668      00
+ 669              	.LASF10:
+ 670 00c4 696E7433 		.ascii	"int32_t\000"
+ 670      325F7400 
+ 671              	.LASF20:
+ 672 00cc 63684672 		.ascii	"chFreq_L\000"
+ 672      65715F4C 
+ 672      00
+ 673              	.LASF12:
+ 674 00d5 666C6F61 		.ascii	"float\000"
+ 674      7400
+ 675              	.LASF27:
+ 676 00db 45455052 		.ascii	"EEPROM_ReadStoredChannelNumber\000"
+ 676      4F4D5F52 
+ 676      65616453 
+ 676      746F7265 
+ 676      64436861 
+ 677              	.LASF33:
+ 678 00fa 436C6F63 		.ascii	"Clock3s_Start\000"
+ 678      6B33735F 
+ 678      53746172 
+ 678      7400
+ 679              	.LASF42:
+ 680 0108 474E5520 		.ascii	"GNU C11 5.4.1 20160609 (release) [ARM/embedded-5-br"
+ 680      43313120 
+ 680      352E342E 
+ 680      31203230 
+ 680      31363036 
+ 681 013b 616E6368 		.ascii	"anch revision 237715] -mcpu=cortex-m3 -mthumb -g -O"
+ 681      20726576 
+ 681      6973696F 
+ 681      6E203233 
+ 681      37373135 
+ 682 016e 67202D66 		.ascii	"g -ffunction-sections -ffat-lto-objects\000"
+ 682      66756E63 
+ 682      74696F6E 
+ 682      2D736563 
+ 682      74696F6E 
+ 683              	.LASF28:
+ 684 0196 45455052 		.ascii	"EEPROM_ReadChannelFreq\000"
+ 684      4F4D5F52 
+ 684      65616443 
+ 684      68616E6E 
+ 684      656C4672 
+ 685              	.LASF23:
+ 686 01ad 54696D65 		.ascii	"TimerEncoderPress_Init\000"
+ 686      72456E63 
+ 686      6F646572 
+ 686      50726573 
+ 686      735F496E 
+ 687              	.LASF5:
+ 688 01c4 6C6F6E67 		.ascii	"long unsigned int\000"
+ 688      20756E73 
+ 688      69676E65 
+ 688      6420696E 
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 15
+
+
+ 688      7400
+ 689              	.LASF44:
+ 690 01d6 453A5C4D 		.ascii	"E:\\MyDOC\\MY_PROJECT\\Creator\\FMradio\\FMradio_03"
+ 690      79444F43 
+ 690      5C4D595F 
+ 690      50524F4A 
+ 690      4543545C 
+ 691 0204 5F436861 		.ascii	"_CharLCD\\FM_CharLCD_01\\FM_Radio_Simple.cydsn\000"
+ 691      724C4344 
+ 691      5C464D5F 
+ 691      43686172 
+ 691      4C43445F 
+ 692              	.LASF4:
+ 693 0231 6C6F6E67 		.ascii	"long int\000"
+ 693      20696E74 
+ 693      00
+ 694              	.LASF17:
+ 695 023a 49544D5F 		.ascii	"ITM_RxBuffer\000"
+ 695      52784275 
+ 695      66666572 
+ 695      00
+ 696              	.LASF1:
+ 697 0247 756E7369 		.ascii	"unsigned char\000"
+ 697      676E6564 
+ 697      20636861 
+ 697      7200
+ 698              	.LASF13:
+ 699 0255 646F7562 		.ascii	"double\000"
+ 699      6C6500
+ 700              	.LASF15:
+ 701 025c 6C6F6E67 		.ascii	"long double\000"
+ 701      20646F75 
+ 701      626C6500 
+ 702              	.LASF45:
+ 703 0268 6D61696E 		.ascii	"main\000"
+ 703      00
+ 704              	.LASF40:
+ 705 026d 51756164 		.ascii	"QuadDec_GetCounter\000"
+ 705      4465635F 
+ 705      47657443 
+ 705      6F756E74 
+ 705      657200
+ 706              	.LASF8:
+ 707 0280 756E7369 		.ascii	"unsigned int\000"
+ 707      676E6564 
+ 707      20696E74 
+ 707      00
+ 708              	.LASF26:
+ 709 028d 45455052 		.ascii	"EEPROM_Start\000"
+ 709      4F4D5F53 
+ 709      74617274 
+ 709      00
+ 710              	.LASF7:
+ 711 029a 6C6F6E67 		.ascii	"long long unsigned int\000"
+ 711      206C6F6E 
+ 711      6720756E 
+ 711      7369676E 
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 16
+
+
+ 711      65642069 
+ 712              	.LASF21:
+ 713 02b1 63685F6E 		.ascii	"ch_num\000"
+ 713      756D00
+ 714              	.LASF16:
+ 715 02b8 73697A65 		.ascii	"sizetype\000"
+ 715      74797065 
+ 715      00
+ 716              	.LASF6:
+ 717 02c1 6C6F6E67 		.ascii	"long long int\000"
+ 717      206C6F6E 
+ 717      6720696E 
+ 717      7400
+ 718              	.LASF43:
+ 719 02cf 6D61696E 		.ascii	"main.c\000"
+ 719      2E6300
+ 720              	.LASF14:
+ 721 02d6 63686172 		.ascii	"char\000"
+ 721      00
+ 722              	.LASF2:
+ 723 02db 73686F72 		.ascii	"short int\000"
+ 723      7420696E 
+ 723      7400
+ 724              	.LASF11:
+ 725 02e5 75696E74 		.ascii	"uint8\000"
+ 725      3800
+ 726              	.LASF32:
+ 727 02eb 51756164 		.ascii	"QuadDec_SetCounter\000"
+ 727      4465635F 
+ 727      53657443 
+ 727      6F756E74 
+ 727      657200
+ 728              	.LASF34:
+ 729 02fe 54696D65 		.ascii	"Timer5s_Start\000"
+ 729      7235735F 
+ 729      53746172 
+ 729      7400
+ 730              	.LASF39:
+ 731 030c 44697370 		.ascii	"DisplaySinalQuality\000"
+ 731      6C617953 
+ 731      696E616C 
+ 731      5175616C 
+ 731      69747900 
+ 732              	.LASF29:
+ 733 0320 496E6974 		.ascii	"Init_TEA5767_WriteData\000"
+ 733      5F544541 
+ 733      35373637 
+ 733      5F577269 
+ 733      74654461 
+ 734              	.LASF0:
+ 735 0337 7369676E 		.ascii	"signed char\000"
+ 735      65642063 
+ 735      68617200 
+ 736              	.LASF22:
+ 737 0343 5072696E 		.ascii	"PrintInitData\000"
+ 737      74496E69 
+ 737      74446174 
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccmjcvVM.s 			page 17
+
+
+ 737      6100
+ 738              	.LASF18:
+ 739 0351 72656164 		.ascii	"readData\000"
+ 739      44617461 
+ 739      00
+ 740              	.LASF37:
+ 741 035a 54454135 		.ascii	"TEA5767_ReadData\000"
+ 741      3736375F 
+ 741      52656164 
+ 741      44617461 
+ 741      00
+ 742              		.ident	"GCC: (GNU Tools for ARM Embedded Processors) 5.4.1 20160609 (release) [ARM/embedded-5-bran

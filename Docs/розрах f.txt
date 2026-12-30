@@ -1,0 +1,38 @@
+min = 36
+
+od = min %10
+des = min/10
+#print("des=",des, " od=",od) 
+
+
+freqMHz= 108000000
+
+
+
+freqB = ((freqMHz+225000)/8192); 
+freqH = freqB >> 8;  
+freqL = freqB&0XFF; 
+
+print(hex(freqH), hex(freqL))
+
+#f= 0x29 0xD4
+
+current_frequency = ((((0x29)<<8)+0xD4)*8192-225000)/1000000.0
+current_frequency1 = ((((0x29)<<8)+0xD4 + 0X0d )*8192-225000)/1000000.0
+current_frequency2 = ((0X0b)*8192-225000)/1000000.0
+
+
+print(current_frequency, current_frequency1)
+print(current_frequency1-current_frequency)
+print(current_frequency2)
+
+x=0
+for number in range(5):
+    if (number%2==0):
+        y=1
+    else:
+        y=0    
+    x=(x<<1)|y
+print(bin(x))
+ 
+     

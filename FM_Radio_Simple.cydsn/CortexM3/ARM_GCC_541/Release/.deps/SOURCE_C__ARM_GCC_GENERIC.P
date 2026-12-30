@@ -1,0 +1,120 @@
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/CortexM3/ARM_GCC_541/Release/encoder.o : E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Clock1min.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Clock1s.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Clock_Encoder.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CyDmac.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CyFlash.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CyLib.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CyScBoostClk.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CySpc.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/EEPROM.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/EncoderKnobISR.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2C.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2COLED.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2COLED_PVT.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2C_IntClock.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2C_PVT.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/PinPwrOLED.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/PinPwrOLED_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderA.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderA_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderB.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderB_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderKnob.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderKnob_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/QuadDec.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/QuadDec_Cnt16.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SCL.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SCL_Master.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SCL_Master_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SCL_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SDA.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SDA_Master.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SDA_Master_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SDA_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Timer1min.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Timer1minISR.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/TimerEncoderPress.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/TimerEncoderPressMeasureISR.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cmsis_armcc.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cmsis_compiler.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cmsis_gcc.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/core_cm3.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/core_cm3_psoc5.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cyPm.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cy_em_eeprom.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cydevice.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cydevice_trm.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cydisabledsheets.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cyfitter.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cyfitter_cfg.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cypins.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cytypes.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/project.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/display.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/eeprom_mem.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/encoder.c E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/encoder.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/i2c_comm.h 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Clock1min.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Clock1s.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Clock_Encoder.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CyDmac.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CyFlash.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CyLib.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CyScBoostClk.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CySpc.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/EEPROM.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/EncoderKnobISR.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2C.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2COLED.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2COLED_PVT.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2C_IntClock.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2C_PVT.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/PinPwrOLED.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/PinPwrOLED_aliases.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderA.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderA_aliases.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderB.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderB_aliases.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderKnob.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderKnob_aliases.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/QuadDec.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/QuadDec_Cnt16.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SCL.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SCL_Master.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SCL_Master_aliases.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SCL_aliases.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SDA.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SDA_Master.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SDA_Master_aliases.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SDA_aliases.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Timer1min.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Timer1minISR.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/TimerEncoderPress.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/TimerEncoderPressMeasureISR.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cmsis_armcc.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cmsis_compiler.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cmsis_gcc.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/core_cm3.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/core_cm3_psoc5.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cyPm.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cy_em_eeprom.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cydevice.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cydevice_trm.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cydisabledsheets.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cyfitter.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cyfitter_cfg.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cypins.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cytypes.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/project.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/display.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/eeprom_mem.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/encoder.c : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/encoder.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/i2c_comm.h : 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/CortexM3/ARM_GCC_541/Release/main.o : E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Clock1min.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Clock1s.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Clock_Encoder.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CyDmac.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CyFlash.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CyLib.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CyScBoostClk.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/CySpc.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/EEPROM.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/EncoderKnobISR.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2C.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2COLED.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2COLED_PVT.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2C_IntClock.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/I2C_PVT.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/PinPwrOLED.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/PinPwrOLED_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderA.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderA_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderB.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderB_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderKnob.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Pin_encoderKnob_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/QuadDec.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/QuadDec_Cnt16.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SCL.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SCL_Master.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SCL_Master_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SCL_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SDA.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SDA_Master.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SDA_Master_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/SDA_aliases.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Timer1min.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/Timer1minISR.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/TimerEncoderPress.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/TimerEncoderPressMeasureISR.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cmsis_armcc.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cmsis_compiler.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cmsis_gcc.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/core_cm3.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/core_cm3_psoc5.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cyPm.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cy_em_eeprom.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cydevice.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cydevice_trm.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cydisabledsheets.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cyfitter.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cyfitter_cfg.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cypins.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/cytypes.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/Generated_Source/PSoC5/project.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/display.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/eeprom_mem.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/encoder.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/i2c_comm.h E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/main.c 
+
+E:/MyDOC/MY_PROJECT/Creator/FMradio/FMradio_02_simple/FM_encoder_oled_03_Finale/FM_Radio_Simple.cydsn/main.c : 
+

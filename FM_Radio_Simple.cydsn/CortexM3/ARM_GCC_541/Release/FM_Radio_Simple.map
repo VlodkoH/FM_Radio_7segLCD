@@ -1,0 +1,2202 @@
+Archive member included to satisfy reference by file (symbol)
+
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+                              .\CortexM3\ARM_GCC_541\Release\main.o (Clock_Encoder_Start)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+                              .\CortexM3\ARM_GCC_541\Release\encoder.o (QuadDec_Stop)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+                              .\CortexM3\ARM_GCC_541\Release\encoder.o (Pin_encoderKnob_Read)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+                              .\CortexM3\ARM_GCC_541\Release\encoder.o (EncoderKnobISR_StartEx)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+                              .\CortexM3\ARM_GCC_541\Release\main.o (I2COLED_Start)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+                              .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o) (I2COLED_ISR)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+                              .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o) (I2COLED_backup)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+                              .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o) (I2COLED_mstrStatus)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+                              .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o) (QuadDec_Cnt16_Stop)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+                              .\CortexM3\ARM_GCC_541\Release\Cm3Start.o (CyHalt)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+                              .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o) (CyPmReadStatus)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+                              .\CortexM3\ARM_GCC_541\Release\i2c_comm.o (I2C_Start)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+                              .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o) (I2C_ISR)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+                              .\CortexM3\ARM_GCC_541\Release\i2c_comm.o (I2C_MasterWriteBuf)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+                              .\CortexM3\ARM_GCC_541\Release\main.o (EEPROM_Start)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+                              .\CortexM3\ARM_GCC_541\Release\encoder.o (TimerEncoderPress_Stop)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+                              .\CortexM3\ARM_GCC_541\Release\encoder.o (TimerEncoderPressMeasureISR_StartEx)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+                              .\CortexM3\ARM_GCC_541\Release\main.o (Clock1min_Start)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+                              .\CortexM3\ARM_GCC_541\Release\encoder.o (Timer1minISR_StartEx)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+                              .\CortexM3\ARM_GCC_541\Release\encoder.o (Timer1min_Stop)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+                              .\CortexM3\ARM_GCC_541\Release\main.o (PinPwrOLED_Write)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyBootAsmGnu.o)
+                              .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o (CyDelayCycles)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+                              .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o) (CyScBoostClk_Start)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+                              .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o) (dieTemperature)
+.\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+                              .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o) (CySpcStart)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_addsubsf3.o)
+                              .\CortexM3\ARM_GCC_541\Release\display.o (__aeabi_fsub)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_muldivsf3.o)
+                              .\CortexM3\ARM_GCC_541\Release\display.o (__aeabi_fmul)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_fixunssfsi.o)
+                              .\CortexM3\ARM_GCC_541\Release\display.o (__aeabi_f2uiz)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
+                              .\CortexM3\ARM_GCC_541\Release\Cm3Start.o (__errno)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-exit.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o (exit)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-exit.o) (_global_impure_ptr)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o (__libc_init_array)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o (memset)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sprintf.o)
+                              .\CortexM3\ARM_GCC_541\Release\display.o (sprintf)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-strcat.o)
+                              .\CortexM3\ARM_GCC_541\Release\display.o (strcat)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-strlen.o)
+                              .\CortexM3\ARM_GCC_541\Release\ssd1306.o (strlen)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sprintf.o) (_svfprintf_r)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o) (_printf_i)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memchr-stub.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o) (memchr)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memcpy-stub.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o) (memcpy)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memmove.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o) (memmove)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-freer.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o) (_free_r)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-mallocr.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o) (_malloc_r)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-reallocr.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o) (_realloc_r)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sbrkr.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-mallocr.o) (_sbrk_r)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-mlock.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-freer.o) (__malloc_lock)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-msizer.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-reallocr.o) (_malloc_usable_size_r)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-reent.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sbrkr.o) (errno)
+
+Allocating common symbols
+Common symbol       size              file
+
+I2COLED_mstrStatus  0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+I2COLED_mstrControl
+                    0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+I2COLED_state       0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+errno               0x4               c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-reent.o)
+I2COLED_mstrRdBufIndex
+                    0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+writeData           0x5               .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+I2COLED_mstrWrBufIndex
+                    0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+I2C_state           0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+I2C_mstrWrBufIndex  0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+WIDTH               0x2               .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+I2C_mstrWrBufSize   0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+I2C_mstrStatus      0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+rotation            0x1               .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+I2C_mstrRdBufPtr    0x4               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+I2C_mstrControl     0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+I2COLED_mstrRdBufPtr
+                    0x4               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+I2C_mstrRdBufSize   0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+HEIGHT              0x2               .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+sTemper             0x4               .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ch_num              0x1               .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+I2COLED_mstrWrBufSize
+                    0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+I2C_mstrRdBufIndex  0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+chFreq_H            0x1               .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+I2C_mstrWrBufPtr    0x4               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+readData            0x5               .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+wrap                0x1               .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+I2COLED_mstrWrBufPtr
+                    0x4               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+dieTemperature      0x2               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+I2COLED_mstrRdBufSize
+                    0x1               .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+chFreq_L            0x1               .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+
+Discarded input sections
+
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+ .data          0x00000000        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .text          0x00000000       0x74 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+ .ARM.extab     0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+ .ARM.exidx     0x00000000        0x8 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\main.o
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\main.o
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\main.o
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\display.o
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\display.o
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\display.o
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.gfx_write.part.4
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.display_contrast
+                0x00000000       0x20 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.display_invert
+                0x00000000       0x24 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.display_stopscroll
+                0x00000000       0x1c .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.display_scroll
+                0x00000000       0x38 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.gfx_rotation
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.gfx_setTextSize
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.gfx_setTextColor
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.gfx_setTextBg
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.gfx_setTextWrap
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.gfx_drawCircle
+                0x00000000      0x146 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.gfx_drawChar
+                0x00000000      0x104 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.gfx_write
+                0x00000000       0x6c .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.gfx_print
+                0x00000000       0x1a .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.gfx_println
+                0x00000000        0xe .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.IntToStr
+                0x00000000       0x64 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .rodata.str1.1
+                0x00000000        0xb .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\encoder.o
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\encoder.o
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .text.TEA5767_GetFrequency
+                0x00000000       0x3c .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .text.SetAnalogRoutingPumps
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .text._exit    0x00000000        0xa .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .text.Clock_Encoder_Stop
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .text.Clock_Encoder_StopBlock
+                0x00000000       0x6c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .text.Clock_Encoder_StandbyPower
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .text.Clock_Encoder_SetDividerRegister
+                0x00000000       0xcc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .text.Clock_Encoder_GetDividerRegister
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .text.Clock_Encoder_SetModeRegister
+                0x00000000       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .text.Clock_Encoder_ClearModeRegister
+                0x00000000       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .text.Clock_Encoder_GetModeRegister
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .text.Clock_Encoder_SetSourceRegister
+                0x00000000       0x50 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .text.Clock_Encoder_GetSourceRegister
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .text.QuadDec_Init
+                0x00000000        0x2 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .text.QuadDec_SetInterruptMask
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .text.QuadDec_GetInterruptMask
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .text.Pin_encoderKnob_Write
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .text.Pin_encoderKnob_SetDriveMode
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .text.Pin_encoderKnob_ReadDataReg
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .text.Pin_encoderKnob_SetInterruptMode
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text.EncoderKnobISR_Interrupt
+                0x00000000        0x2 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text.EncoderKnobISR_Start
+                0x00000000       0x2c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text.EncoderKnobISR_Stop
+                0x00000000       0x1c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text.EncoderKnobISR_SetVector
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text.EncoderKnobISR_GetVector
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text.EncoderKnobISR_SetPriority
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text.EncoderKnobISR_GetPriority
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text.EncoderKnobISR_Enable
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text.EncoderKnobISR_GetState
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text.EncoderKnobISR_Disable
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text.EncoderKnobISR_SetPending
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text.EncoderKnobISR_ClearPending
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+ .text.I2COLED_Stop
+                0x00000000       0xb4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .data          0x00000000        0x6 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .text.I2COLED_SaveConfig
+                0x00000000       0x3c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .text.I2COLED_Sleep
+                0x00000000       0x2c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .text.I2COLED_RestoreConfig
+                0x00000000       0x54 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .text.I2COLED_Wakeup
+                0x00000000       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .text.I2COLED_MasterWriteBuf
+                0x00000000       0xac .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .text.I2COLED_MasterReadBuf
+                0x00000000       0xb0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .text.I2COLED_MasterSendRestart
+                0x00000000       0x5c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .text.I2COLED_MasterReadByte
+                0x00000000       0x54 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .text.I2COLED_MasterStatus
+                0x00000000       0x30 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .text.I2COLED_MasterClearStatus
+                0x00000000       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .text.I2COLED_MasterGetReadBufSize
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .text.I2COLED_MasterGetWriteBufSize
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .text.I2COLED_MasterClearReadBuf
+                0x00000000       0x30 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .text.I2COLED_MasterClearWriteBuf
+                0x00000000       0x30 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .text.QuadDec_Cnt16_SetInterruptMode
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .text.QuadDec_Cnt16_ReadStatusRegister
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .text.QuadDec_Cnt16_ReadControlRegister
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .text.QuadDec_Cnt16_WriteControlRegister
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .text.QuadDec_Cnt16_ReadCapture
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .text.QuadDec_Cnt16_WritePeriod
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .text.QuadDec_Cnt16_ReadPeriod
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .text.QuadDec_Cnt16_WriteCompare
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .text.QuadDec_Cnt16_ReadCompare
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .bss           0x00000000       0x1c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyIMO_SetTrimValue
+                0x00000000       0xb8 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyBusClk_Internal_SetDivider
+                0x00000000       0x44 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyPLL_OUT_Stop
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyPLL_OUT_SetPQ
+                0x00000000       0x34 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyPLL_OUT_SetSource
+                0x00000000       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyIMO_Stop
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyIMO_SetSource
+                0x00000000       0x40 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyIMO_EnableDoubler
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyIMO_DisableDoubler
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyIMO_SetFreq
+                0x00000000       0xcc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyMasterClk_SetSource
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyMasterClk_SetDivider
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyBusClk_SetDivider
+                0x00000000       0x70 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyUsbClk_SetSource
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyILO_Start1K
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyILO_Stop1K
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyILO_Start100K
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyILO_Stop100K
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyPLL_OUT_Start
+                0x00000000       0x74 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyIMO_Start
+                0x00000000       0x5c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyILO_Enable33K
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyILO_Disable33K
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyILO_SetSource
+                0x00000000       0x16 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyILO_SetPowerMode
+                0x00000000       0x20 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_32KHZ_Stop
+                0x00000000       0x30 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_32KHZ_ReadStatus
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_Start
+                0x00000000       0xa0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_Stop
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_EnableErrStatus
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_DisableErrStatus
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_ReadStatus
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_EnableFaultRecovery
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_DisableFaultRecovery
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_SetStartup
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_SetFbVoltage
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_SetWdVoltage
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyHalt   0x00000000        0x4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySoftwareReset
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_32KHZ_SetPowerMode
+                0x00000000       0x6c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyXTAL_32KHZ_Start
+                0x00000000       0x6c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyDelayFreq
+                0x00000000       0x40 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyWdtStart
+                0x00000000       0x40 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyWdtClear
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyVdStickyStatus
+                0x00000000       0x2c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyVdLvDigitEnable
+                0x00000000       0x84 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyVdLvAnalogEnable
+                0x00000000       0x80 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyVdLvDigitDisable
+                0x00000000       0x2c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyVdLvAnalogDisable
+                0x00000000       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyVdHvAnalogEnable
+                0x00000000       0x58 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyVdHvAnalogDisable
+                0x00000000       0x1c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyVdRealTimeStatus
+                0x00000000       0x1c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyDisableInts
+                0x00000000       0x1c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyEnableInts
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyFlushCache
+                0x00000000       0x44 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyIntSetSysVector
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyIntGetSysVector
+                0x00000000       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyIntGetVector
+                0x00000000       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyIntGetPriority
+                0x00000000       0x12 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyIntGetState
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySetScPumps
+                0x00000000      0x104 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickInit
+                0x00000000       0x58 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickStop
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickEnableInterrupt
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickEnable
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickStart
+                0x00000000       0x1c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickDisableInterrupt
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickSetReload
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickGetReload
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickGetValue
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickSetClockSource
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickGetClockSource
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickGetCountFlag
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickServiceCallbacks
+                0x00000000       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickClear
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickSetCallback
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CySysTickGetCallback
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text.CyGetUniqueId
+                0x00000000       0x70 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .bss           0x00000000       0x43 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text.CyPmHibSlpSaveSet
+                0x00000000      0x1c4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text.CyPmHibSlpRestore
+                0x00000000       0xc0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text.CyPmSaveClocks
+                0x00000000      0x1e0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text.CyPmRestoreClocks
+                0x00000000      0x214 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text.CyPmAltAct
+                0x00000000       0x60 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text.CyPmSleep
+                0x00000000       0xe4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text.CyPmHibernateEx
+                0x00000000      0x290 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text.CyPmHibernate
+                0x00000000        0x6 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text.CyPmReadStatus
+                0x00000000       0x30 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text.CyPmCtwSetInterval
+                0x00000000       0x50 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text.CyPmOppsSet
+                0x00000000       0x2c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text.CyPmFtwSetInterval
+                0x00000000       0x50 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .rodata        0x00000000        0xe .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .text.I2C_MasterSendStart
+                0x00000000       0x84 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .text.I2C_MasterSendRestart
+                0x00000000       0x70 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .text.I2C_MasterSendStop
+                0x00000000       0x48 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .text.I2C_MasterWriteByte
+                0x00000000       0x5c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .text.I2C_MasterReadByte
+                0x00000000       0x7c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .text.I2C_MasterGetReadBufSize
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .text.I2C_MasterGetWriteBufSize
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .text.I2C_MasterClearReadBuf
+                0x00000000       0x2c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .text.I2C_MasterClearWriteBuf
+                0x00000000       0x2c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .text.EEPROM_Stop
+                0x00000000        0x4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .text.EEPROM_EraseSector
+                0x00000000       0x54 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .text.EEPROM_Write
+                0x00000000       0x88 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .text.EEPROM_StartWrite
+                0x00000000       0x64 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .text.EEPROM_StartErase
+                0x00000000       0x2a .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .text.EEPROM_ByteWritePos
+                0x00000000       0x94 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .text.TimerEncoderPress_SetInterruptMode
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .text.TimerEncoderPress_SoftwareCapture
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .text.TimerEncoderPress_ReadStatusRegister
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .text.TimerEncoderPress_ReadControlRegister
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .text.TimerEncoderPress_WriteControlRegister
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .text.TimerEncoderPress_ReadPeriod
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .text.TimerEncoderPress_WritePeriod
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .text.TimerEncoderPress_ReadCapture
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .text.TimerEncoderPress_WriteCounter
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .text.TimerEncoderPress_ReadCounter
+                0x00000000       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text.TimerEncoderPressMeasureISR_Interrupt
+                0x00000000        0x2 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text.TimerEncoderPressMeasureISR_Start
+                0x00000000       0x2c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text.TimerEncoderPressMeasureISR_Stop
+                0x00000000       0x1c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text.TimerEncoderPressMeasureISR_SetVector
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text.TimerEncoderPressMeasureISR_GetVector
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text.TimerEncoderPressMeasureISR_SetPriority
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text.TimerEncoderPressMeasureISR_GetPriority
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text.TimerEncoderPressMeasureISR_Enable
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text.TimerEncoderPressMeasureISR_GetState
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text.TimerEncoderPressMeasureISR_Disable
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text.TimerEncoderPressMeasureISR_SetPending
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text.TimerEncoderPressMeasureISR_ClearPending
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .text.Clock1min_Stop
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .text.Clock1min_StopBlock
+                0x00000000       0x6c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .text.Clock1min_StandbyPower
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .text.Clock1min_SetDividerRegister
+                0x00000000       0xcc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .text.Clock1min_GetDividerRegister
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .text.Clock1min_SetModeRegister
+                0x00000000       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .text.Clock1min_ClearModeRegister
+                0x00000000       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .text.Clock1min_GetModeRegister
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .text.Clock1min_SetSourceRegister
+                0x00000000       0x50 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .text.Clock1min_GetSourceRegister
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text.Timer1minISR_Interrupt
+                0x00000000        0x2 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text.Timer1minISR_Start
+                0x00000000       0x2c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text.Timer1minISR_Stop
+                0x00000000       0x1c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text.Timer1minISR_SetVector
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text.Timer1minISR_GetVector
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text.Timer1minISR_SetPriority
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text.Timer1minISR_GetPriority
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text.Timer1minISR_Enable
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text.Timer1minISR_GetState
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text.Timer1minISR_Disable
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text.Timer1minISR_SetPending
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text.Timer1minISR_ClearPending
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .text.Timer1min_SetInterruptMode
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .text.Timer1min_SoftwareCapture
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .text.Timer1min_ReadStatusRegister
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .text.Timer1min_ReadControlRegister
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .text.Timer1min_WriteControlRegister
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .text.Timer1min_ReadPeriod
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .text.Timer1min_WritePeriod
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .text.Timer1min_ReadCapture
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .text.Timer1min_WriteCounter
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .text.Timer1min_ReadCounter
+                0x00000000       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .text.PinPwrOLED_SetDriveMode
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .text.PinPwrOLED_Read
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .text.PinPwrOLED_ReadDataReg
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyBootAsmGnu.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyBootAsmGnu.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_Start
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_Stop
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_StopBlock
+                0x00000000       0x6c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_StandbyPower
+                0x00000000       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_SetDividerRegister
+                0x00000000       0xcc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_GetDividerRegister
+                0x00000000        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_SetModeRegister
+                0x00000000       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_ClearModeRegister
+                0x00000000       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_GetModeRegister
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_SetSourceRegister
+                0x00000000       0x50 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_GetSourceRegister
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_SetPhaseRegister
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text.CyScBoostClk_GetPhaseRegister
+                0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .bss           0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .text.CyFlash_Start
+                0x00000000       0x50 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .text.CyFlash_Stop
+                0x00000000       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .text.CyFlash_EraseRow
+                0x00000000       0x70 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .text.CySetFlashEEBuffer
+                0x00000000       0x22 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .text.CyWriteRowFull
+                0x00000000       0xcc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .text.CyWriteRowData
+                0x00000000        0xe .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .text.CyFlash_SetWaitCycles
+                0x00000000       0x6c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .text.CyEEPROM_Stop
+                0x00000000       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .text          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+ .data          0x00000000        0x0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+ .text.CySpcStop
+                0x00000000       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+ .text.CySpcLoadRow
+                0x00000000       0x48 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+ .text.CySpcLoadRowFull
+                0x00000000       0x6c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+ .text.CySpcEraseSector
+                0x00000000       0x38 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+ .text.CySpcEraseRow
+                0x00000000       0x40 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_addsubsf3.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_addsubsf3.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_muldivsf3.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_muldivsf3.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_fixunssfsi.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_fixunssfsi.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-exit.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-exit.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-exit.o)
+ .text.exit     0x00000000       0x28 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-exit.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
+ .rodata._global_impure_ptr
+                0x00000000        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sprintf.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sprintf.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sprintf.o)
+ .text._sprintf_r
+                0x00000000       0x40 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sprintf.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-strcat.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-strcat.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-strcat.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-strlen.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-strlen.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .text.__ssprint_r
+                0x00000000       0xfe c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memchr-stub.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memchr-stub.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memchr-stub.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memcpy-stub.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memcpy-stub.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memcpy-stub.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memmove.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memmove.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memmove.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-freer.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-freer.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-freer.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-mallocr.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-mallocr.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-mallocr.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-reallocr.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-reallocr.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-reallocr.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sbrkr.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sbrkr.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sbrkr.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-mlock.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-mlock.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-mlock.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-msizer.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-msizer.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-msizer.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-reent.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-reent.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-reent.o)
+ .text.cleanup_glue
+                0x00000000       0x1a c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xb4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-reent.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+rom              0x00000000         0x00040000         xr
+ram              0x1fff8000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+START GROUP
+LOAD .\CortexM3\ARM_GCC_541\Release\main.o
+LOAD .\CortexM3\ARM_GCC_541\Release\display.o
+LOAD .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+LOAD .\CortexM3\ARM_GCC_541\Release\encoder.o
+LOAD .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+LOAD .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+LOAD .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+LOAD .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+LOAD .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+LOAD .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a
+LOAD C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\cycomponentlibrary\CyComponentLibrary.cylib\CortexM3\ARM_GCC_541\Release\CyComponentLibrary.a
+END GROUP
+START GROUP
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libc_nano.a
+END GROUP
+START GROUP
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libc_nano.a
+END GROUP
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+START GROUP
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libc.a
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libnosys.a
+END GROUP
+                0x00000000                CY_APPL_ORIGIN = 0x0
+                0x00000100                CY_FLASH_ROW_SIZE = 0x100
+                0x00000020                CY_ECC_ROW_SIZE = 0x20
+                0x00000000                CY_EE_IN_BTLDR = 0x0
+                0x00000000                CY_APPL_LOADABLE = 0x0
+                0x00000800                CY_EE_SIZE = 0x800
+                0x00000001                CY_APPL_NUM = 0x1
+                0x00000001                CY_APPL_MAX = 0x1
+                0x00000040                CY_METADATA_SIZE = 0x40
+                0x00000000                CY_APPL_LOADABLE = 0x0
+                0x00000000                CY_CHECKSUM_EXCLUDE_SIZE = ALIGN (0x0, CY_FLASH_ROW_SIZE)
+                [!provide]                PROVIDE (__cy_heap_start, _end)
+                0x00000001                PROVIDE (__cy_region_num, ((__cy_regions_end - __cy_regions) / 0x10))
+                0x20008000                PROVIDE (__cy_stack, (ORIGIN (ram) + LENGTH (ram)))
+                [!provide]                PROVIDE (__cy_heap_end, (__cy_stack - 0x800))
+
+.cybootloader   0x00000000        0x0
+ *(.cybootloader)
+                0x00000000                appl1_start = CY_APPL_ORIGIN?CY_APPL_ORIGIN:ALIGN (CY_FLASH_ROW_SIZE)
+                0x0001ff00                appl2_start = (appl1_start + ALIGN ((((LENGTH (rom) - appl1_start) - (0x2 * CY_FLASH_ROW_SIZE)) / 0x2), CY_FLASH_ROW_SIZE))
+                0x00000000                appl_start = (CY_APPL_NUM == 0x1)?appl1_start:appl2_start
+                0x00000000                ecc_offset = ((appl_start / CY_FLASH_ROW_SIZE) * CY_ECC_ROW_SIZE)
+                0x00000000                ee_offset = (CY_APPL_LOADABLE && ! (CY_EE_IN_BTLDR))?((CY_EE_SIZE / CY_APPL_MAX) * (CY_APPL_NUM - 0x1)):0x0
+                0x00000800                ee_size = (CY_APPL_LOADABLE && ! (CY_EE_IN_BTLDR))?(CY_EE_SIZE / CY_APPL_MAX):CY_EE_SIZE
+                [!provide]                PROVIDE (CY_ECC_OFFSET, ecc_offset)
+
+.text           0x00000000     0x371c
+ CREATE_OBJECT_SYMBOLS
+                0x00000000                PROVIDE (__cy_interrupt_vector, RomVectors)
+ *(.romvectors)
+ .romvectors    0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+                0x00000000                RomVectors
+                0x00000001                ASSERT ((. != __cy_interrupt_vector), No interrupt vector)
+                0x00000001                ASSERT (CY_APPL_ORIGIN?(SIZEOF (.cybootloader) <= CY_APPL_ORIGIN):0x1, Wrong image location)
+                0x00000010                PROVIDE (__cy_reset, Reset)
+ *(.text.Reset)
+ .text.Reset    0x00000010       0x18 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+                0x00000010                Reset
+                0x00000001                ASSERT ((. != __cy_reset), No reset code)
+ *(.dma_init)
+                0x00000001                ASSERT ((((appl_start + .) <= 0x10000) || 0x1), DMA Init must be within the first 64k of flash)
+ *(.text .text.* .gnu.linkonce.t.*)
+ .text          0x00000028       0x5c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .text.startup.main
+                0x00000084       0x8c .\CortexM3\ARM_GCC_541\Release\main.o
+                0x00000084                main
+ .text.PrintInitData
+                0x00000110       0xe6 .\CortexM3\ARM_GCC_541\Release\display.o
+                0x00000110                PrintInitData
+ *fill*         0x000001f6        0x2 
+ .text.DisplayDataChan
+                0x000001f8       0xec .\CortexM3\ARM_GCC_541\Release\display.o
+                0x000001f8                DisplayDataChan
+ .text.DisplaySinalQuality
+                0x000002e4       0xec .\CortexM3\ARM_GCC_541\Release\display.o
+                0x000002e4                DisplaySinalQuality
+ .text.PrintaScan
+                0x000003d0       0x30 .\CortexM3\ARM_GCC_541\Release\display.o
+                0x000003d0                PrintaScan
+ .text.display_write_buf
+                0x00000400       0x34 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.gfx_rotation_adjust
+                0x00000434       0x60 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .text.display_clear
+                0x00000494       0x1c .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x00000494                display_clear
+ .text.display_update
+                0x000004b0       0x34 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x000004b0                display_update
+ .text.gfx_init
+                0x000004e4       0x40 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x000004e4                gfx_init
+ .text.display_init
+                0x00000524       0xc0 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x00000524                display_init
+ .text.gfx_width
+                0x000005e4        0xc .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x000005e4                gfx_width
+ .text.gfx_height
+                0x000005f0        0xc .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x000005f0                gfx_height
+ .text.gfx_setCursor
+                0x000005fc        0xc .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x000005fc                gfx_setCursor
+ .text.gfx_setRotation
+                0x00000608       0x38 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x00000608                gfx_setRotation
+ .text.gfx_drawPixel
+                0x00000640       0xa8 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x00000640                gfx_drawPixel
+ .text.gfx_drawLine
+                0x000006e8      0x2f8 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x000006e8                gfx_drawLine
+ .text.gfx_drawRect
+                0x000009e0       0x54 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x000009e0                gfx_drawRect
+ .text.gfx_fillRect
+                0x00000a34       0x68 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x00000a34                gfx_fillRect
+ .text.gfx_drawTriangle
+                0x00000a9c       0x40 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x00000a9c                gfx_drawTriangle
+ .text.getCharCode
+                0x00000adc       0x2e .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x00000adc                getCharCode
+ *fill*         0x00000b0a        0x2 
+ .text.PutChr   0x00000b0c       0x9c .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x00000b0c                PutChr
+ .text.lcd_write
+                0x00000ba8       0x4c .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x00000ba8                lcd_write
+ .text.lcd_print
+                0x00000bf4       0x1a .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x00000bf4                lcd_print
+ *fill*         0x00000c0e        0x2 
+ .text.PressMeasureTime
+                0x00000c10       0x54 .\CortexM3\ARM_GCC_541\Release\encoder.o
+                0x00000c10                PressMeasureTime
+ .text.encoderPressKnobMeasure
+                0x00000c64       0x28 .\CortexM3\ARM_GCC_541\Release\encoder.o
+                0x00000c64                encoderPressKnobMeasure
+ .text.OneMinEvent
+                0x00000c8c       0x40 .\CortexM3\ARM_GCC_541\Release\encoder.o
+                0x00000c8c                OneMinEvent
+ .text.ChangeEncoder
+                0x00000ccc       0x64 .\CortexM3\ARM_GCC_541\Release\encoder.o
+                0x00000ccc                ChangeEncoder
+ .text.StartEncoderKnobISR
+                0x00000d30        0xc .\CortexM3\ARM_GCC_541\Release\encoder.o
+                0x00000d30                StartEncoderKnobISR
+ .text.StartTimerEncoderPressKnobMeasureISR
+                0x00000d3c        0xc .\CortexM3\ARM_GCC_541\Release\encoder.o
+                0x00000d3c                StartTimerEncoderPressKnobMeasureISR
+ .text.StartTimer1minISR
+                0x00000d48        0xc .\CortexM3\ARM_GCC_541\Release\encoder.o
+                0x00000d48                StartTimer1minISR
+ .text.EEPROM_ReadChannelFreq
+                0x00000d54      0x190 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+                0x00000d54                EEPROM_ReadChannelFreq
+ .text.EEPROM_SaveChannelData
+                0x00000ee4      0x48c .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+                0x00000ee4                EEPROM_SaveChannelData
+ .text.EEPROM_StoreCurrentChannelNumber
+                0x00001370       0x20 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+                0x00001370                EEPROM_StoreCurrentChannelNumber
+ .text.EEPROM_ReadStoredChannelNumber
+                0x00001390        0x6 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+                0x00001390                EEPROM_ReadStoredChannelNumber
+ *fill*         0x00001396        0x2 
+ .text.Init_TEA5767_WriteData
+                0x00001398       0x14 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+                0x00001398                Init_TEA5767_WriteData
+ .text.TEA5767_WriteData
+                0x000013ac       0x30 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+                0x000013ac                TEA5767_WriteData
+ .text.TEA5767_ReadData
+                0x000013dc       0x30 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+                0x000013dc                TEA5767_ReadData
+ .text.TEA5767_SetFrequency
+                0x0000140c       0x14 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+                0x0000140c                TEA5767_SetFrequency
+ .text.TEA5767_AutoSerchCh
+                0x00001420       0xd4 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+                0x00001420                TEA5767_AutoSerchCh
+ .text.cyfitter_cfg
+                0x000014f4      0x214 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+                0x000014f4                cyfitter_cfg
+ .text.IntDefaultHandler
+                0x00001708       0x10 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+                0x00001708                IntDefaultHandler
+ .text._sbrk    0x00001718       0x2c .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+                0x00001718                _sbrk
+ .text.Start_c  0x00001744       0x50 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+                0x00001744                Start_c
+ .text.startup.initialize_psoc
+                0x00001794       0x68 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+                0x00001794                initialize_psoc
+ .text.Clock_Encoder_Start
+                0x000017fc       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+                0x000017fc                Clock_Encoder_Start
+ .text.QuadDec_Stop
+                0x00001814       0x20 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+                0x00001814                QuadDec_Stop
+ .text.QuadDec_GetCounter
+                0x00001834        0xe .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+                0x00001834                QuadDec_GetCounter
+ .text.QuadDec_SetCounter
+                0x00001842        0xa .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+                0x00001842                QuadDec_SetCounter
+ .text.QuadDec_GetEvents
+                0x0000184c       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+                0x0000184c                QuadDec_GetEvents
+ .text.QuadDec_Enable
+                0x0000185c       0x2c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+                0x0000185c                QuadDec_Enable
+ .text.QuadDec_Start
+                0x00001888       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+                0x00001888                QuadDec_Start
+ .text.Pin_encoderKnob_Read
+                0x000018ac       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+                0x000018ac                Pin_encoderKnob_Read
+ .text.Pin_encoderKnob_ClearInterrupt
+                0x000018bc       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+                0x000018bc                Pin_encoderKnob_ClearInterrupt
+ .text.EncoderKnobISR_StartEx
+                0x000018cc       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+                0x000018cc                EncoderKnobISR_StartEx
+ .text.I2COLED_Init
+                0x000018f0       0x64 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+                0x000018f0                I2COLED_Init
+ .text.I2COLED_Enable
+                0x00001954       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+                0x00001954                I2COLED_Enable
+ .text.I2COLED_Start
+                0x00001978       0x28 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+                0x00001978                I2COLED_Start
+ .text.I2COLED_ISR
+                0x000019a0      0x22c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+                0x000019a0                I2COLED_ISR
+ .text.I2COLED_MasterSendStart
+                0x00001bcc       0x70 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+                0x00001bcc                I2COLED_MasterSendStart
+ .text.I2COLED_MasterSendStop
+                0x00001c3c       0x30 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+                0x00001c3c                I2COLED_MasterSendStop
+ .text.I2COLED_MasterWriteByte
+                0x00001c6c       0x4c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+                0x00001c6c                I2COLED_MasterWriteByte
+ .text.QuadDec_Cnt16_Enable
+                0x00001cb8       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+                0x00001cb8                QuadDec_Cnt16_Enable
+ .text.QuadDec_Cnt16_Stop
+                0x00001cc8       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+                0x00001cc8                QuadDec_Cnt16_Stop
+ .text.QuadDec_Cnt16_WriteCounter
+                0x00001cd8        0xc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+                0x00001cd8                QuadDec_Cnt16_WriteCounter
+ .text.QuadDec_Cnt16_ReadCounter
+                0x00001ce4       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+                0x00001ce4                QuadDec_Cnt16_ReadCounter
+ .text.QuadDec_Cnt16_ClearFIFO
+                0x00001cf8       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+                0x00001cf8                QuadDec_Cnt16_ClearFIFO
+ .text.QuadDec_Cnt16_Init
+                0x00001d10       0x5c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+                0x00001d10                QuadDec_Cnt16_Init
+ .text.QuadDec_Cnt16_Start
+                0x00001d6c       0x1c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+                0x00001d6c                QuadDec_Cnt16_Start
+ .text.CyDelay  0x00001d88       0x2c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+                0x00001d88                CyDelay
+ .text.CyDelayUs
+                0x00001db4       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+                0x00001db4                CyDelayUs
+ .text.CyIntSetVector
+                0x00001dc4       0x1c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+                0x00001dc4                CyIntSetVector
+ .text.CyIntSetPriority
+                0x00001de0       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+                0x00001de0                CyIntSetPriority
+ .text.I2C_Init
+                0x00001df4       0x7c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+                0x00001df4                I2C_Init
+ .text.I2C_Enable
+                0x00001e70       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+                0x00001e70                I2C_Enable
+ .text.I2C_Start
+                0x00001e80       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+                0x00001e80                I2C_Start
+ .text.I2C_Stop
+                0x00001ea4       0x3c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+                0x00001ea4                I2C_Stop
+ .text.I2C_ISR  0x00001ee0      0x2b4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+                0x00001ee0                I2C_ISR
+ .text.I2C_MasterWriteBuf
+                0x00002194       0xbc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+                0x00002194                I2C_MasterWriteBuf
+ .text.I2C_MasterReadBuf
+                0x00002250       0xc0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+                0x00002250                I2C_MasterReadBuf
+ .text.I2C_MasterStatus
+                0x00002310       0x30 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+                0x00002310                I2C_MasterStatus
+ .text.I2C_MasterClearStatus
+                0x00002340       0x20 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+                0x00002340                I2C_MasterClearStatus
+ .text.EEPROM_Enable
+                0x00002360        0xe .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+                0x00002360                EEPROM_Enable
+ .text.EEPROM_Start
+                0x0000236e        0x4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+                0x0000236e                EEPROM_Start
+ *fill*         0x00002372        0x2 
+ .text.EEPROM_WriteByte
+                0x00002374       0xa0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+                0x00002374                EEPROM_WriteByte
+ .text.EEPROM_ReadByte
+                0x00002414       0x28 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+                0x00002414                EEPROM_ReadByte
+ .text.EEPROM_UpdateTemperature
+                0x0000243c        0xa .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+                0x0000243c                EEPROM_UpdateTemperature
+ *fill*         0x00002446        0x2 
+ .text.EEPROM_Query
+                0x00002448       0x38 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+                0x00002448                EEPROM_Query
+ .text.TimerEncoderPress_Enable
+                0x00002480       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+                0x00002480                TimerEncoderPress_Enable
+ .text.TimerEncoderPress_Stop
+                0x00002490       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+                0x00002490                TimerEncoderPress_Stop
+ .text.TimerEncoderPress_ClearFIFO
+                0x000024a0       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+                0x000024a0                TimerEncoderPress_ClearFIFO
+ .text.TimerEncoderPress_Init
+                0x000024b8       0x38 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+                0x000024b8                TimerEncoderPress_Init
+ .text.TimerEncoderPress_Start
+                0x000024f0       0x1c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+                0x000024f0                TimerEncoderPress_Start
+ .text.TimerEncoderPressMeasureISR_StartEx
+                0x0000250c       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+                0x0000250c                TimerEncoderPressMeasureISR_StartEx
+ .text.Clock1min_Start
+                0x00002530       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+                0x00002530                Clock1min_Start
+ .text.Timer1minISR_StartEx
+                0x00002548       0x28 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+                0x00002548                Timer1minISR_StartEx
+ .text.Timer1min_Enable
+                0x00002570       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+                0x00002570                Timer1min_Enable
+ .text.Timer1min_Stop
+                0x00002580       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+                0x00002580                Timer1min_Stop
+ .text.Timer1min_ClearFIFO
+                0x00002590       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+                0x00002590                Timer1min_ClearFIFO
+ .text.Timer1min_Init
+                0x000025a8       0x38 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+                0x000025a8                Timer1min_Init
+ .text.Timer1min_Start
+                0x000025e0       0x1c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+                0x000025e0                Timer1min_Start
+ .text.PinPwrOLED_Write
+                0x000025fc       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+                0x000025fc                PinPwrOLED_Write
+ *fill*         0x00002614        0x4 
+ .text          0x00002618       0x20 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyBootAsmGnu.o)
+                0x00002618                CyDelayCycles
+                0x00002628                CyEnterCriticalSection
+                0x00002630                CyExitCriticalSection
+ .text.CyFlashGetSpcAlgorithm
+                0x00002638       0x48 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+                0x00002638                CyFlashGetSpcAlgorithm
+ .text.CySetTemp
+                0x00002680       0x5c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+                0x00002680                CySetTemp
+ .text.CyEEPROM_Start
+                0x000026dc       0x50 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+                0x000026dc                CyEEPROM_Start
+ .text.CyEEPROM_ReadReserve
+                0x0000272c       0x18 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+                0x0000272c                CyEEPROM_ReadReserve
+ .text.CyEEPROM_ReadRelease
+                0x00002744       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+                0x00002744                CyEEPROM_ReadRelease
+ .text.CySpcStart
+                0x00002754       0x24 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+                0x00002754                CySpcStart
+ .text.CySpcReadData
+                0x00002778       0x3c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+                0x00002778                CySpcReadData
+ .text.CySpcLoadMultiByte
+                0x000027b4       0x6c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+                0x000027b4                CySpcLoadMultiByte
+ .text.CySpcWriteRow
+                0x00002820       0x40 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+                0x00002820                CySpcWriteRow
+ .text.CySpcGetTemp
+                0x00002860       0x34 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+                0x00002860                CySpcGetTemp
+ .text.CySpcLock
+                0x00002894       0x40 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+                0x00002894                CySpcLock
+ .text.CySpcUnlock
+                0x000028d4       0x34 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+                0x000028d4                CySpcUnlock
+ .text.CySpcGetAlgorithm
+                0x00002908       0x28 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+                0x00002908                CySpcGetAlgorithm
+ .text          0x00002930      0x21c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_addsubsf3.o)
+                0x00002930                __aeabi_frsub
+                0x00002938                __subsf3
+                0x00002938                __aeabi_fsub
+                0x0000293c                __aeabi_fadd
+                0x0000293c                __addsf3
+                0x00002a9c                __aeabi_ui2f
+                0x00002a9c                __floatunsisf
+                0x00002aa4                __aeabi_i2f
+                0x00002aa4                __floatsisf
+                0x00002ac0                __aeabi_ul2f
+                0x00002ac0                __floatundisf
+                0x00002ad0                __aeabi_l2f
+                0x00002ad0                __floatdisf
+ .text          0x00002b4c      0x2a0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_muldivsf3.o)
+                0x00002b4c                __mulsf3
+                0x00002b4c                __aeabi_fmul
+                0x00002cb4                __aeabi_fdiv
+                0x00002cb4                __divsf3
+ .text          0x00002dec       0x40 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_fixunssfsi.o)
+                0x00002dec                __fixunssfsi
+                0x00002dec                __aeabi_f2uiz
+ .text.__errno  0x00002e2c        0xc c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
+                0x00002e2c                __errno
+ .text.__libc_init_array
+                0x00002e38       0x4c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
+                0x00002e38                __libc_init_array
+ .text.memset   0x00002e84       0x10 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
+                0x00002e84                memset
+ .text.sprintf  0x00002e94       0x48 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sprintf.o)
+                0x00002e94                siprintf
+                0x00002e94                sprintf
+ .text.strcat   0x00002edc       0x1e c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-strcat.o)
+                0x00002edc                strcat
+ .text          0x00002efa       0x10 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-strlen.o)
+                0x00002efa                strlen
+ .text.__ssputs_r
+                0x00002f0a       0xb2 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o)
+                0x00002f0a                __ssputs_r
+ .text._svfprintf_r
+                0x00002fbc      0x1e8 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o)
+                0x00002fbc                _svfiprintf_r
+                0x00002fbc                _svfprintf_r
+ .text._printf_common
+                0x000031a4       0xec c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                0x000031a4                _printf_common
+ .text._printf_i
+                0x00003290      0x24c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                0x00003290                _printf_i
+ .text.memchr   0x000034dc       0x1c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memchr-stub.o)
+                0x000034dc                memchr
+ .text.memcpy   0x000034f8       0x16 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memcpy-stub.o)
+                0x000034f8                memcpy
+ .text.memmove  0x0000350e       0x36 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memmove.o)
+                0x0000350e                memmove
+ .text._free_r  0x00003544       0x98 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-freer.o)
+                0x00003544                _free_r
+ .text._malloc_r
+                0x000035dc       0xbc c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-mallocr.o)
+                0x000035dc                _malloc_r
+ .text._realloc_r
+                0x00003698       0x4c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-reallocr.o)
+                0x00003698                _realloc_r
+ .text._sbrk_r  0x000036e4       0x20 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sbrkr.o)
+                0x000036e4                _sbrk_r
+ .text.__malloc_lock
+                0x00003704        0x2 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-mlock.o)
+                0x00003704                __malloc_lock
+ .text.__malloc_unlock
+                0x00003706        0x2 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-mlock.o)
+                0x00003706                __malloc_unlock
+ .text._malloc_usable_size_r
+                0x00003708       0x14 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-msizer.o)
+                0x00003708                _malloc_usable_size_r
+ *(.plt)
+ *(.gnu.warning)
+ *(.glue_7t)
+ .glue_7t       0x0000371c        0x0 linker stubs
+ *(.glue_7)
+ .glue_7        0x0000371c        0x0 linker stubs
+ *(.vfp11_veneer)
+ .vfp11_veneer  0x0000371c        0x0 linker stubs
+ *(.bootloader)
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+ *(.gcc_except_table)
+
+.v4_bx          0x0000371c        0x0
+ .v4_bx         0x0000371c        0x0 linker stubs
+
+.iplt           0x0000371c        0x0
+ .iplt          0x0000371c        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+
+.eh_frame       0x0000371c        0x4
+ *(.eh_frame)
+ .eh_frame      0x0000371c        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .eh_frame      0x0000371c        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+                [!provide]                PROVIDE (__exidx_start, .)
+
+.ARM.exidx
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+                0x00003720                __exidx_end = .
+
+.rodata         0x00003720     0x1978
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata.str1.1
+                0x00003720       0x2c .\CortexM3\ARM_GCC_541\Release\display.o
+                                 0x2e (size before relaxing)
+ .rodata        0x0000374c     0x18a2 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x00003c4e                font_ukr_16x16
+ .rodata        0x00004fee       0x3c .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .rodata.str1.1
+                0x0000502a        0x2 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
+ .rodata.str1.1
+                0x0000502c       0x11 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .rodata.str1.1
+                0x0000503d       0x22 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                0x00005060                . = ALIGN (0x4)
+ *fill*         0x0000505f        0x1 
+ *(.init)
+ .init          0x00005060        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+                0x00005060                _init
+ .init          0x00005064        0x8 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+                0x0000506c                . = ALIGN (0x4)
+                0x0000506c                __preinit_array_start = .
+ *(.preinit_array)
+                0x0000506c                __preinit_array_end = .
+                0x0000506c                . = ALIGN (0x4)
+                0x0000506c                __init_array_start = .
+ *(SORT(.init_array.*))
+ *(.init_array)
+ .init_array    0x0000506c        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .init_array    0x00005070        0x4 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+                0x00005074                __init_array_end = .
+                0x00005074                . = ALIGN (0x4)
+ *(.fini)
+ .fini          0x00005074        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+                0x00005074                _fini
+ .fini          0x00005078        0x8 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+                0x00005080                . = ALIGN (0x4)
+                0x00005080                __fini_array_start = .
+ *(.fini_array)
+ .fini_array    0x00005080        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ *(SORT(.fini_array.*))
+                0x00005084                __fini_array_end = .
+                0x00005084                . = ALIGN (0x4)
+ *crtbegin.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o) .ctors)
+ *(SORT(.ctors.*))
+ *crtend.o(.ctors)
+                0x00005084                . = ALIGN (0x4)
+ *crtbegin.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o) .dtors)
+ *(SORT(.dtors.*))
+ *crtend.o(.dtors)
+                0x00005084                . = ALIGN (0x4)
+                0x00005084                __cy_regions = .
+                0x00005084        0x4 LONG 0x5098 __cy_region_init_ram
+                0x00005088        0x4 LONG 0x1fff80c8 __cy_region_start_data
+                0x0000508c        0x4 LONG 0x280 __cy_region_init_size_ram
+                0x00005090        0x4 LONG 0x90 __cy_region_zero_size_ram
+                0x00005094                __cy_regions_end = .
+                0x00005098                . = ALIGN (0x8)
+ *fill*         0x00005094        0x4 
+                0x00005098                _etext = .
+
+.cy_checksum_exclude
+                0x00005098        0x0
+ *(.cy_checksum_exclude)
+
+.ramvectors     0x1fff8000       0xc0
+                0x1fff8000                __cy_region_start_ram = .
+ *(.ramvectors)
+ .ramvectors    0x1fff8000       0xc0 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+                0x1fff8000                CyRamVectors
+
+.noinit         0x1fff80c0        0x1
+ *(.noinit)
+ .noinit        0x1fff80c0        0x1 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+                0x1fff80c0                CyResetStatus
+
+.data           0x1fff80c8      0x280 load address 0x00005098
+                0x1fff80c8                __cy_region_start_data = .
+ *(.jcr)
+ .jcr           0x1fff80c8        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .jcr           0x1fff80c8        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+ *(.got.plt)
+ *(.got)
+ *(.shdata)
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x1fff80cc      0x201 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ *fill*         0x1fff82cd        0x3 
+ .data          0x1fff82d0        0x4 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .data          0x1fff82d4       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+                0x1fff82d4                cydelay_32k_ms
+                0x1fff82d8                cydelay_freq_khz
+                0x1fff82dc                cydelay_freq_mhz
+                0x1fff82e0                cydelay_freq_hz
+ .data.impure_data
+                0x1fff82e4       0x60 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
+ .data._impure_ptr
+                0x1fff8344        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
+                0x1fff8344                _impure_ptr
+                0x1fff8348                . = ALIGN (0x8)
+ *(.ram)
+                0x1fff8348                _edata = .
+
+.igot.plt       0x1fff8348        0x0 load address 0x00005318
+ .igot.plt      0x1fff8348        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+
+.bss            0x1fff8348       0x90 load address 0x00005318
+                0x1fff8348                PROVIDE (__bss_start__, .)
+ *(.shbss)
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss           0x1fff8348       0x1c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .bss           0x1fff8364       0x10 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .bss           0x1fff8374        0x1 .\CortexM3\ARM_GCC_541\Release\encoder.o
+                0x1fff8374                longPressKnob
+ .bss           0x1fff8375        0x1 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+                0x1fff8375                QuadDec_initVar
+ .bss           0x1fff8376        0x1 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+                0x1fff8376                I2COLED_initVar
+ .bss           0x1fff8377        0x1 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+                0x1fff8377                QuadDec_Cnt16_initVar
+ .bss           0x1fff8378        0x1 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+                0x1fff8378                I2C_initVar
+ .bss           0x1fff8379        0x1 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+                0x1fff8379                TimerEncoderPress_initVar
+ .bss           0x1fff837a        0x1 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+                0x1fff837a                Timer1min_initVar
+ *fill*         0x1fff837b        0x1 
+ .bss           0x1fff837c        0x8 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+                0x1fff837c                SpcLockState
+ .bss.__malloc_sbrk_start
+                0x1fff8384        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-mallocr.o)
+                0x1fff8384                __malloc_sbrk_start
+ .bss.__malloc_free_list
+                0x1fff8388        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-mallocr.o)
+                0x1fff8388                __malloc_free_list
+ *(COMMON)
+ COMMON         0x1fff838c        0xb .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                0x1fff838c                WIDTH
+                0x1fff838e                rotation
+                0x1fff8390                HEIGHT
+                0x1fff8392                sTemper
+                0x1fff8396                wrap
+ COMMON         0x1fff8397        0x3 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+                0x1fff8397                ch_num
+                0x1fff8398                chFreq_H
+                0x1fff8399                chFreq_L
+ COMMON         0x1fff839a        0xa .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+                0x1fff839a                writeData
+                0x1fff839f                readData
+ COMMON         0x1fff83a4        0x1 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+                0x1fff83a4                I2COLED_state
+ *fill*         0x1fff83a5        0x3 
+ COMMON         0x1fff83a8       0x11 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+                0x1fff83a8                I2COLED_mstrStatus
+                0x1fff83a9                I2COLED_mstrControl
+                0x1fff83aa                I2COLED_mstrRdBufIndex
+                0x1fff83ab                I2COLED_mstrWrBufIndex
+                0x1fff83ac                I2COLED_mstrRdBufPtr
+                0x1fff83b0                I2COLED_mstrWrBufSize
+                0x1fff83b4                I2COLED_mstrWrBufPtr
+                0x1fff83b8                I2COLED_mstrRdBufSize
+ COMMON         0x1fff83b9        0x1 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+                0x1fff83b9                I2C_state
+ *fill*         0x1fff83ba        0x2 
+ COMMON         0x1fff83bc       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+                0x1fff83bc                I2C_mstrWrBufIndex
+                0x1fff83bd                I2C_mstrWrBufSize
+                0x1fff83be                I2C_mstrStatus
+                0x1fff83c0                I2C_mstrRdBufPtr
+                0x1fff83c4                I2C_mstrControl
+                0x1fff83c5                I2C_mstrRdBufSize
+                0x1fff83c6                I2C_mstrRdBufIndex
+                0x1fff83c8                I2C_mstrWrBufPtr
+ COMMON         0x1fff83cc        0x2 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+                0x1fff83cc                dieTemperature
+ *fill*         0x1fff83ce        0x2 
+ COMMON         0x1fff83d0        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-reent.o)
+                0x1fff83d0                errno
+                0x1fff83d8                . = ALIGN (0x8)
+ *fill*         0x1fff83d4        0x4 
+ *(.ram.b)
+                0x1fff83d8                _end = .
+                0x1fff83d8                __end = .
+                0x1fff83d8                PROVIDE (end, .)
+                0x1fff83d8                PROVIDE (__bss_end__, .)
+                0x00005098                __cy_region_init_ram = LOADADDR (.data)
+                0x00000280                __cy_region_init_size_ram = (_edata - ADDR (.data))
+                0x00000090                __cy_region_zero_size_ram = (_end - _edata)
+
+.heap           0x1fff83d8       0x80 load address 0x00005318
+                0x1fff83d8                . = _end
+                0x1fff8458                . = (. + 0x80)
+ *fill*         0x1fff83d8       0x80 
+                0x1fff8458                __cy_heap_limit = .
+
+.stack          0x20007800      0x800
+                0x20007800                __cy_stack_limit = .
+                0x20008000                . = (. + 0x800)
+ *fill*         0x20007800      0x800 
+                0x00000001                ASSERT ((__cy_stack_limit >= __cy_heap_limit), region RAM overflowed with stack)
+                0x00000000                cy_checksum_exclude_size = (CY_APPL_LOADABLE == 0x1)?SIZEOF (.cy_checksum_exclude):0x0
+                0x00000001                ASSERT ((cy_checksum_exclude_size <= CY_CHECKSUM_EXCLUDE_SIZE), CY_BOOT: Section .cy_checksum_exclude size exceedes specified limit.)
+
+.cyloadermeta
+ *(.cyloadermeta)
+
+.cyloadablemeta
+ *(.cyloadablemeta)
+
+.cyconfigecc    0x80000000      0xbf8
+ *(.cyconfigecc)
+ .cyconfigecc   0x80000000      0xbf8 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+                0x80000000                cy_meta_configecc
+
+.cycustnvl      0x90000000        0x4
+ *(.cycustnvl)
+ .cycustnvl     0x90000000        0x4 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+                0x90000000                cy_meta_custnvl
+
+.cywolatch      0x90100000        0x4
+ *(.cywolatch)
+ .cywolatch     0x90100000        0x4 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+                0x90100000                cy_meta_wonvl
+
+.cyeeprom       0x90200000        0x0
+ *(.cyeeprom)
+                0x00000001                ASSERT ((. <= ((0x90200000 + ee_offset) + ee_size)), .cyeeprom data will not fit in EEPROM)
+
+.cyflashprotect
+                0x90400000      0x100
+ *(.cyflashprotect)
+ .cyflashprotect
+                0x90400000      0x100 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+                0x90400000                cy_meta_flashprotect
+
+.cymeta         0x90500000        0xc
+ *(.cymeta)
+ .cymeta        0x90500000        0xc .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+                0x90500000                cy_metadata
+
+.rel.dyn        0x00005318        0x0 load address 0x9050000c
+ .rel.iplt      0x00005318        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0xef0
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 .\CortexM3\ARM_GCC_541\Release\main.o
+ .debug_aranges
+                0x00000020       0x38 .\CortexM3\ARM_GCC_541\Release\display.o
+ .debug_aranges
+                0x00000058      0x130 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .debug_aranges
+                0x00000188       0x50 .\CortexM3\ARM_GCC_541\Release\encoder.o
+ .debug_aranges
+                0x000001d8       0x38 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+ .debug_aranges
+                0x00000210       0x48 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .debug_aranges
+                0x00000258       0x28 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .debug_aranges
+                0x00000280       0x18 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+ .debug_aranges
+                0x00000298       0x48 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .debug_aranges
+                0x000002e0       0x70 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .debug_aranges
+                0x00000350       0x60 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .debug_aranges
+                0x000003b0       0x48 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .debug_aranges
+                0x000003f8       0x80 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .debug_aranges
+                0x00000478       0x38 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+ .debug_aranges
+                0x000004b0       0x20 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+ .debug_aranges
+                0x000004d0       0x38 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .debug_aranges
+                0x00000508       0x80 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .debug_aranges
+                0x00000588       0x98 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .debug_aranges
+                0x00000620      0x2a0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .debug_aranges
+                0x000008c0       0x78 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .debug_aranges
+                0x00000938       0x38 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+ .debug_aranges
+                0x00000970       0x20 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+ .debug_aranges
+                0x00000990       0x80 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .debug_aranges
+                0x00000a10       0x78 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .debug_aranges
+                0x00000a88       0x90 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .debug_aranges
+                0x00000b18       0x80 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .debug_aranges
+                0x00000b98       0x70 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .debug_aranges
+                0x00000c08       0x80 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .debug_aranges
+                0x00000c88       0x90 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .debug_aranges
+                0x00000d18       0x38 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .debug_aranges
+                0x00000d50       0x20 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyBootAsmGnu.o)
+ .debug_aranges
+                0x00000d70       0x80 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .debug_aranges
+                0x00000df0       0x80 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .debug_aranges
+                0x00000e70       0x80 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000     0xa4d2
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x2c6 .\CortexM3\ARM_GCC_541\Release\main.o
+ .debug_info    0x000002c6      0x802 .\CortexM3\ARM_GCC_541\Release\display.o
+ .debug_info    0x00000ac8     0x169c .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .debug_info    0x00002164      0x3f8 .\CortexM3\ARM_GCC_541\Release\encoder.o
+ .debug_info    0x0000255c      0xcb7 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+ .debug_info    0x00003213      0x3d3 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .debug_info    0x000035e6      0x5d5 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .debug_info    0x00003bbb      0x139 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+ .debug_info    0x00003cf4      0x3b7 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .debug_info    0x000040ab      0x29d .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .debug_info    0x00004348      0x2f6 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .debug_info    0x0000463e      0x174 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .debug_info    0x000047b2      0x385 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .debug_info    0x00004b37      0x2a7 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+ .debug_info    0x00004dde      0x157 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+ .debug_info    0x00004f35      0x226 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .debug_info    0x0000515b      0x40b .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .debug_info    0x00005566      0x3ca .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .debug_info    0x00005930     0x13a3 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .debug_info    0x00006cd3      0x97e .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .debug_info    0x00007651      0x1e1 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+ .debug_info    0x00007832      0x157 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+ .debug_info    0x00007989      0x40b .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .debug_info    0x00007d94      0x628 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .debug_info    0x000083bc      0x358 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .debug_info    0x00008714      0x385 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .debug_info    0x00008a99      0x29d .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .debug_info    0x00008d36      0x385 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .debug_info    0x000090bb      0x358 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .debug_info    0x00009413      0x121 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .debug_info    0x00009534       0xb4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyBootAsmGnu.o)
+ .debug_info    0x000095e8      0x2da .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .debug_info    0x000098c2      0x6c0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .debug_info    0x00009f82      0x550 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+
+.debug_abbrev   0x00000000     0x3145
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000       0xd1 .\CortexM3\ARM_GCC_541\Release\main.o
+ .debug_abbrev  0x000000d1      0x13f .\CortexM3\ARM_GCC_541\Release\display.o
+ .debug_abbrev  0x00000210      0x405 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .debug_abbrev  0x00000615      0x101 .\CortexM3\ARM_GCC_541\Release\encoder.o
+ .debug_abbrev  0x00000716      0x10f .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+ .debug_abbrev  0x00000825      0x13f .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .debug_abbrev  0x00000964      0x263 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .debug_abbrev  0x00000bc7       0x77 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+ .debug_abbrev  0x00000c3e      0x1f4 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .debug_abbrev  0x00000e32      0x144 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .debug_abbrev  0x00000f76      0x19f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .debug_abbrev  0x00001115       0x9f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .debug_abbrev  0x000011b4      0x212 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .debug_abbrev  0x000013c6      0x116 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+ .debug_abbrev  0x000014dc       0x81 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+ .debug_abbrev  0x0000155d      0x148 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .debug_abbrev  0x000016a5      0x12d .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .debug_abbrev  0x000017d2      0x1c4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .debug_abbrev  0x00001996      0x390 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .debug_abbrev  0x00001d26      0x1d5 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .debug_abbrev  0x00001efb       0xe1 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+ .debug_abbrev  0x00001fdc       0x81 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+ .debug_abbrev  0x0000205d      0x12d .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .debug_abbrev  0x0000218a      0x15c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .debug_abbrev  0x000022e6      0x19c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .debug_abbrev  0x00002482      0x212 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .debug_abbrev  0x00002694      0x144 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .debug_abbrev  0x000027d8      0x212 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .debug_abbrev  0x000029ea      0x19c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .debug_abbrev  0x00002b86       0x90 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .debug_abbrev  0x00002c16       0x14 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyBootAsmGnu.o)
+ .debug_abbrev  0x00002c2a      0x144 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .debug_abbrev  0x00002d6e      0x235 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .debug_abbrev  0x00002fa3      0x1a2 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+
+.debug_line     0x00000000     0x4625
+ *(.debug_line)
+ .debug_line    0x00000000      0x231 .\CortexM3\ARM_GCC_541\Release\main.o
+ .debug_line    0x00000231      0x2c1 .\CortexM3\ARM_GCC_541\Release\display.o
+ .debug_line    0x000004f2      0x75e .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .debug_line    0x00000c50      0x2cd .\CortexM3\ARM_GCC_541\Release\encoder.o
+ .debug_line    0x00000f1d      0x369 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+ .debug_line    0x00001286      0x237 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .debug_line    0x000014bd      0x1d1 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .debug_line    0x0000168e      0x141 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+ .debug_line    0x000017cf      0x21f .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .debug_line    0x000019ee      0x1b4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .debug_line    0x00001ba2      0x124 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .debug_line    0x00001cc6       0xc2 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .debug_line    0x00001d88      0x15e .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .debug_line    0x00001ee6      0x107 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+ .debug_line    0x00001fed       0xcb .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+ .debug_line    0x000020b8       0xc4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .debug_line    0x0000217c      0x223 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .debug_line    0x0000239f      0x1c0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .debug_line    0x0000255f      0x83d .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .debug_line    0x00002d9c      0x3be .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .debug_line    0x0000315a       0xd8 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+ .debug_line    0x00003232       0xc4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+ .debug_line    0x000032f6      0x245 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .debug_line    0x0000353b      0x237 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .debug_line    0x00003772      0x197 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .debug_line    0x00003909      0x16b .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .debug_line    0x00003a74      0x1b0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .debug_line    0x00003c24      0x15c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .debug_line    0x00003d80      0x18f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .debug_line    0x00003f0f       0x97 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .debug_line    0x00003fa6       0x66 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyBootAsmGnu.o)
+ .debug_line    0x0000400c      0x1c9 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .debug_line    0x000041d5      0x204 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .debug_line    0x000043d9      0x24c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+
+.debug_frame    0x00000000     0x2834
+ *(.debug_frame)
+ .debug_frame   0x00000000       0x2c .\CortexM3\ARM_GCC_541\Release\main.o
+ .debug_frame   0x0000002c       0xd8 .\CortexM3\ARM_GCC_541\Release\display.o
+ .debug_frame   0x00000104      0x464 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .debug_frame   0x00000568       0xc4 .\CortexM3\ARM_GCC_541\Release\encoder.o
+ .debug_frame   0x0000062c       0x78 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+ .debug_frame   0x000006a4       0xcc .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .debug_frame   0x00000770       0x48 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .debug_frame   0x000007b8       0xb8 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .debug_frame   0x00000870       0xe0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .debug_frame   0x00000950       0xdc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .debug_frame   0x00000a2c       0x70 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .debug_frame   0x00000a9c       0xe0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .debug_frame   0x00000b7c       0x94 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+ .debug_frame   0x00000c10       0x30 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+ .debug_frame   0x00000c40       0x7c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .debug_frame   0x00000cbc      0x10c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .debug_frame   0x00000dc8      0x130 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .debug_frame   0x00000ef8      0x714 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .debug_frame   0x0000160c      0x1c8 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .debug_frame   0x000017d4       0x68 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+ .debug_frame   0x0000183c       0x2c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+ .debug_frame   0x00001868      0x124 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .debug_frame   0x0000198c      0x160 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .debug_frame   0x00001aec      0x11c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .debug_frame   0x00001c08       0xe0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .debug_frame   0x00001ce8       0xe0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .debug_frame   0x00001dc8       0xe0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .debug_frame   0x00001ea8      0x11c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .debug_frame   0x00001fc4       0x50 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .debug_frame   0x00002014      0x100 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .debug_frame   0x00002114      0x184 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .debug_frame   0x00002298      0x190 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+ .debug_frame   0x00002428       0x20 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
+ .debug_frame   0x00002448       0x28 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-exit.o)
+ .debug_frame   0x00002470       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
+ .debug_frame   0x0000249c       0x20 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
+ .debug_frame   0x000024bc       0x70 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sprintf.o)
+ .debug_frame   0x0000252c       0x28 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-strcat.o)
+ .debug_frame   0x00002554       0x90 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .debug_frame   0x000025e4       0x60 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .debug_frame   0x00002644       0x28 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memchr-stub.o)
+ .debug_frame   0x0000266c       0x28 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memcpy-stub.o)
+ .debug_frame   0x00002694       0x28 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memmove.o)
+ .debug_frame   0x000026bc       0x38 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-freer.o)
+ .debug_frame   0x000026f4       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-mallocr.o)
+ .debug_frame   0x00002720       0x3c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-reallocr.o)
+ .debug_frame   0x0000275c       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sbrkr.o)
+ .debug_frame   0x00002788       0x30 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-mlock.o)
+ .debug_frame   0x000027b8       0x20 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-msizer.o)
+ .debug_frame   0x000027d8       0x5c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-reent.o)
+
+.debug_str      0x00000000     0x3284
+ *(.debug_str)
+ .debug_str     0x00000000      0x335 .\CortexM3\ARM_GCC_541\Release\main.o
+                                0x38a (size before relaxing)
+ .debug_str     0x00000335      0x13d .\CortexM3\ARM_GCC_541\Release\display.o
+                                0x34c (size before relaxing)
+ .debug_str     0x00000472      0x438 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+                                0x721 (size before relaxing)
+ .debug_str     0x000008aa      0x156 .\CortexM3\ARM_GCC_541\Release\encoder.o
+                                0x458 (size before relaxing)
+ .debug_str     0x00000a00       0x7a .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+                                0x2c0 (size before relaxing)
+ .debug_str     0x00000a7a       0x9d .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+                                0x383 (size before relaxing)
+ .debug_str     0x00000b17      0x19b .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+                                0x367 (size before relaxing)
+ .debug_str     0x00000cb2       0x75 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+                                0x208 (size before relaxing)
+ .debug_str     0x00000d27      0x139 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+                                0x32e (size before relaxing)
+ .debug_str     0x00000e60      0x196 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+                                0x35a (size before relaxing)
+ .debug_str     0x00000ff6      0x132 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+                                0x341 (size before relaxing)
+ .debug_str     0x00001128       0xb2 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+                                0x288 (size before relaxing)
+ .debug_str     0x000011da      0x165 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+                                0x348 (size before relaxing)
+ .debug_str     0x0000133f      0x129 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+                                0x335 (size before relaxing)
+ .debug_str     0x00001468       0xa2 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+                                0x2a8 (size before relaxing)
+ .debug_str     0x0000150a       0x6a .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+                                0x2c5 (size before relaxing)
+ .debug_str     0x00001574      0x161 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+                                0x424 (size before relaxing)
+ .debug_str     0x000016d5      0x1d4 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+                                0x414 (size before relaxing)
+ .debug_str     0x000018a9      0x7fc .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+                                0xab4 (size before relaxing)
+ .debug_str     0x000020a5      0x365 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+                                0x750 (size before relaxing)
+ .debug_str     0x0000240a       0x7c .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+                                0x29c (size before relaxing)
+ .debug_str     0x00002486       0x7f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+                                0x27c (size before relaxing)
+ .debug_str     0x00002505       0xea .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+                                0x3c8 (size before relaxing)
+ .debug_str     0x000025ef      0x181 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+                                0x3e6 (size before relaxing)
+ .debug_str     0x00002770      0x1f6 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+                                0x437 (size before relaxing)
+ .debug_str     0x00002966      0x1f6 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+                                0x3fe (size before relaxing)
+ .debug_str     0x00002b5c      0x11f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+                                0x32a (size before relaxing)
+ .debug_str     0x00002c7b      0x133 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+                                0x32c (size before relaxing)
+ .debug_str     0x00002dae      0x17f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+                                0x3a7 (size before relaxing)
+ .debug_str     0x00002f2d       0x63 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+                                0x21f (size before relaxing)
+ .debug_str     0x00002f90      0x173 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+                                0x393 (size before relaxing)
+ .debug_str     0x00003103      0x113 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+                                0x3dd (size before relaxing)
+ .debug_str     0x00003216       0x6e .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+                                0x35c (size before relaxing)
+
+.debug_loc      0x00000000     0x4663
+ *(.debug_loc)
+ .debug_loc     0x00000000      0x160 .\CortexM3\ARM_GCC_541\Release\display.o
+ .debug_loc     0x00000160     0x10ae .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .debug_loc     0x0000120e       0x84 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+ .debug_loc     0x00001292      0x129 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .debug_loc     0x000013bb      0x347 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .debug_loc     0x00001702      0x1af .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .debug_loc     0x000018b1       0xa6 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .debug_loc     0x00001957       0xae .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .debug_loc     0x00001a05       0x7b .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .debug_loc     0x00001a80       0xf3 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .debug_loc     0x00001b73       0x48 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+ .debug_loc     0x00001bbb       0x4a .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+ .debug_loc     0x00001c05       0x13 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .debug_loc     0x00001c18      0x507 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .debug_loc     0x0000211f       0x93 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .debug_loc     0x000021b2      0xa5a .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .debug_loc     0x00002c0c      0x1d6 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .debug_loc     0x00002de2       0x13 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+ .debug_loc     0x00002df5       0x4a .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+ .debug_loc     0x00002e3f      0x4ce .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .debug_loc     0x0000330d      0x3b3 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .debug_loc     0x000036c0       0x53 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .debug_loc     0x00003713       0xf3 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .debug_loc     0x00003806       0xa6 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .debug_loc     0x000038ac       0xf3 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .debug_loc     0x0000399f       0x53 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .debug_loc     0x000039f2       0x5a .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .debug_loc     0x00003a4c       0xc7 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .debug_loc     0x00003b13      0x4b7 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .debug_loc     0x00003fca      0x699 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_ranges   0x00000000     0x1188
+ *(.debug_ranges)
+ .debug_ranges  0x00000000       0x10 .\CortexM3\ARM_GCC_541\Release\main.o
+ .debug_ranges  0x00000010       0x28 .\CortexM3\ARM_GCC_541\Release\display.o
+ .debug_ranges  0x00000038      0x208 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .debug_ranges  0x00000240       0x40 .\CortexM3\ARM_GCC_541\Release\encoder.o
+ .debug_ranges  0x00000280       0x28 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+ .debug_ranges  0x000002a8       0x38 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .debug_ranges  0x000002e0       0xf8 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .debug_ranges  0x000003d8       0x50 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .debug_ranges  0x00000428       0xb8 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .debug_ranges  0x000004e0       0x50 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .debug_ranges  0x00000530       0x38 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .debug_ranges  0x00000568       0xa0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .debug_ranges  0x00000608       0x48 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+ .debug_ranges  0x00000650       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+ .debug_ranges  0x00000660       0x28 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .debug_ranges  0x00000688       0x70 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .debug_ranges  0x000006f8       0xf0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .debug_ranges  0x000007e8      0x2c0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .debug_ranges  0x00000aa8       0x90 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .debug_ranges  0x00000b38       0x28 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+ .debug_ranges  0x00000b60       0x10 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+ .debug_ranges  0x00000b70       0x70 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .debug_ranges  0x00000be0       0x68 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .debug_ranges  0x00000c48       0xb0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .debug_ranges  0x00000cf8       0xa0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .debug_ranges  0x00000d98       0xb8 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .debug_ranges  0x00000e50       0xa0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .debug_ranges  0x00000ef0       0xb0 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .debug_ranges  0x00000fa0       0x28 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .debug_ranges  0x00000fc8       0xc8 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .debug_ranges  0x00001090       0x88 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .debug_ranges  0x00001118       0x70 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+
+.comment        0x00000000       0x6e
+ .comment       0x00000000       0x6e .\CortexM3\ARM_GCC_541\Release\main.o
+                                 0x6f (size before relaxing)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\display.o
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\encoder.o
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .comment       0x0000006e       0x6f .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.note.gnu.arm.ident
+ *(.note.gnu.arm.ident)
+
+.ARM.attributes
+                0x00000000       0x29
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x1d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+ .ARM.attributes
+                0x0000001d       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .ARM.attributes
+                0x0000004a       0x1b c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+ .ARM.attributes
+                0x00000065       0x33 .\CortexM3\ARM_GCC_541\Release\main.o
+ .ARM.attributes
+                0x00000098       0x33 .\CortexM3\ARM_GCC_541\Release\display.o
+ .ARM.attributes
+                0x000000cb       0x33 .\CortexM3\ARM_GCC_541\Release\ssd1306.o
+ .ARM.attributes
+                0x000000fe       0x33 .\CortexM3\ARM_GCC_541\Release\encoder.o
+ .ARM.attributes
+                0x00000131       0x33 .\CortexM3\ARM_GCC_541\Release\eeprom_mem.o
+ .ARM.attributes
+                0x00000164       0x33 .\CortexM3\ARM_GCC_541\Release\i2c_comm.o
+ .ARM.attributes
+                0x00000197       0x33 .\CortexM3\ARM_GCC_541\Release\cyfitter_cfg.o
+ .ARM.attributes
+                0x000001ca       0x33 .\CortexM3\ARM_GCC_541\Release\cymetadata.o
+ .ARM.attributes
+                0x000001fd       0x33 .\CortexM3\ARM_GCC_541\Release\Cm3Start.o
+ .ARM.attributes
+                0x00000230       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock_Encoder.o)
+ .ARM.attributes
+                0x00000263       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec.o)
+ .ARM.attributes
+                0x00000296       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Pin_encoderKnob.o)
+ .ARM.attributes
+                0x000002c9       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EncoderKnobISR.o)
+ .ARM.attributes
+                0x000002fc       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED.o)
+ .ARM.attributes
+                0x0000032f       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_INT.o)
+ .ARM.attributes
+                0x00000362       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_PM.o)
+ .ARM.attributes
+                0x00000395       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2COLED_MASTER.o)
+ .ARM.attributes
+                0x000003c8       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(QuadDec_Cnt16.o)
+ .ARM.attributes
+                0x000003fb       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyLib.o)
+ .ARM.attributes
+                0x0000042e       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(cyPm.o)
+ .ARM.attributes
+                0x00000461       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C.o)
+ .ARM.attributes
+                0x00000494       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_INT.o)
+ .ARM.attributes
+                0x000004c7       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(I2C_MASTER.o)
+ .ARM.attributes
+                0x000004fa       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(EEPROM.o)
+ .ARM.attributes
+                0x0000052d       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPress.o)
+ .ARM.attributes
+                0x00000560       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(TimerEncoderPressMeasureISR.o)
+ .ARM.attributes
+                0x00000593       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Clock1min.o)
+ .ARM.attributes
+                0x000005c6       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1minISR.o)
+ .ARM.attributes
+                0x000005f9       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(Timer1min.o)
+ .ARM.attributes
+                0x0000062c       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(PinPwrOLED.o)
+ .ARM.attributes
+                0x0000065f       0x21 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyBootAsmGnu.o)
+ .ARM.attributes
+                0x00000680       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyScBoostClk.o)
+ .ARM.attributes
+                0x000006b3       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CyFlash.o)
+ .ARM.attributes
+                0x000006e6       0x33 .\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.a(CySpc.o)
+ .ARM.attributes
+                0x00000719       0x1d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_addsubsf3.o)
+ .ARM.attributes
+                0x00000736       0x1d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_muldivsf3.o)
+ .ARM.attributes
+                0x00000753       0x1d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m\libgcc.a(_arm_fixunssfsi.o)
+ .ARM.attributes
+                0x00000770       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
+ .ARM.attributes
+                0x0000079d       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-exit.o)
+ .ARM.attributes
+                0x000007ca       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
+ .ARM.attributes
+                0x000007f7       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
+ .ARM.attributes
+                0x00000824       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
+ .ARM.attributes
+                0x00000851       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sprintf.o)
+ .ARM.attributes
+                0x0000087e       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-strcat.o)
+ .ARM.attributes
+                0x000008ab       0x17 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-strlen.o)
+ .ARM.attributes
+                0x000008c2       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .ARM.attributes
+                0x000008ef       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .ARM.attributes
+                0x0000091c       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memchr-stub.o)
+ .ARM.attributes
+                0x00000949       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memcpy-stub.o)
+ .ARM.attributes
+                0x00000976       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memmove.o)
+ .ARM.attributes
+                0x000009a3       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-freer.o)
+ .ARM.attributes
+                0x000009d0       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-mallocr.o)
+ .ARM.attributes
+                0x000009fd       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-reallocr.o)
+ .ARM.attributes
+                0x00000a2a       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-sbrkr.o)
+ .ARM.attributes
+                0x00000a57       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-mlock.o)
+ .ARM.attributes
+                0x00000a84       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-nano-msizer.o)
+ .ARM.attributes
+                0x00000ab1       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-reent.o)
+ .ARM.attributes
+                0x00000ade       0x2d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+ .ARM.attributes
+                0x00000b0b       0x1d c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+
+/DISCARD/
+ *(.note.GNU-stack)
+OUTPUT(E:\MyDOC\MY_PROJECT\Creator\FMradio\FMradio_02_simple\FM_encoder_oled_03_Finale\FM_Radio_Simple.cydsn\CortexM3\ARM_GCC_541\Release\FM_Radio_Simple.elf elf32-littlearm)

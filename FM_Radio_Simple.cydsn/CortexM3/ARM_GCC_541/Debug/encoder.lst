@@ -1,0 +1,1683 @@
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 1
+
+
+   1              		.syntax unified
+   2              		.cpu cortex-m3
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 1
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.thumb
+  14              		.syntax unified
+  15              		.file	"encoder.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.section	.text.encoderPressKnobMeasure,"ax",%progbits
+  20              		.align	2
+  21              		.global	encoderPressKnobMeasure
+  22              		.thumb
+  23              		.thumb_func
+  24              		.type	encoderPressKnobMeasure, %function
+  25              	encoderPressKnobMeasure:
+  26              	.LFB66:
+  27              		.file 1 "encoder.c"
+   1:encoder.c     **** 
+   2:encoder.c     **** #include <project.h>
+   3:encoder.c     **** #include "display.h"
+   4:encoder.c     **** #include "i2c_comm.h"
+   5:encoder.c     **** #include "eeprom_mem.h"
+   6:encoder.c     **** #include "encoder.h"
+   7:encoder.c     **** 
+   8:encoder.c     **** uint8_t longPressKnob=0, time_quantity=0;
+   9:encoder.c     **** 
+  10:encoder.c     **** void ChangeEncoder()
+  11:encoder.c     **** {
+  12:encoder.c     ****     Timer5s_Stop();
+  13:encoder.c     ****     Pin_LCD_Light_Write(1);  // Switch On OLED
+  14:encoder.c     ****     LCD_Wakeup();
+  15:encoder.c     ****     ch_num = QuadDec_GetCounter();
+  16:encoder.c     ****     if (CH1 > ch_num) ch_num = CH32;
+  17:encoder.c     ****     if (CH32 < ch_num) ch_num = CH1;
+  18:encoder.c     ****     QuadDec_SetCounter(ch_num);
+  19:encoder.c     ****     EEPROM_ReadChannelFreq(ch_num);
+  20:encoder.c     ****     TEA5767_SetFrequency(chFreq_H, chFreq_L);  
+  21:encoder.c     ****     DisplayDataChan(ch_num, chFreq_H, chFreq_L);
+  22:encoder.c     ****     DisplaySinalQuality();
+  23:encoder.c     ****     time_quantity = 0;
+  24:encoder.c     ****     Timer5s_Start();
+  25:encoder.c     **** }
+  26:encoder.c     **** 
+  27:encoder.c     **** CY_ISR(PressMeasureTime)  // Press encoder knob 
+  28:encoder.c     **** {
+  29:encoder.c     ****     TimerEncoderPress_Stop();
+  30:encoder.c     ****     Timer5s_Stop();
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 2
+
+
+  31:encoder.c     ****     Pin_LCD_Light_Write(1);  // Switch On OLED
+  32:encoder.c     ****     LCD_Wakeup();
+  33:encoder.c     ****     if (0 == Pin_encoderKnob_Read())  // якщо кнопка нажата 
+  34:encoder.c     ****     {
+  35:encoder.c     ****         TimerEncoderPress_Start();    // reset counter & починаємо міряти трива
+  36:encoder.c     ****     }
+  37:encoder.c     ****     else                              // якщо кнопка відпущена
+  38:encoder.c     ****     {    
+  39:encoder.c     ****         if (longPressKnob)       // якщо кнопка була довго нажата(>1с)   
+  40:encoder.c     ****         {
+  41:encoder.c     ****             longPressKnob = 0;
+  42:encoder.c     ****             TEA5767_AutoSerchCh();
+  43:encoder.c     ****         }   
+  44:encoder.c     ****         else                 // якщо кнопка була НЕдовго нажата(<1с)
+  45:encoder.c     ****         {    }
+  46:encoder.c     ****     }
+  47:encoder.c     ****     Timer5s_Start();
+  48:encoder.c     ****     time_quantity = 0;
+  49:encoder.c     ****     Pin_encoderKnob_ClearInterrupt();
+  50:encoder.c     ****     CyDelay(50);
+  51:encoder.c     **** }
+  52:encoder.c     **** 
+  53:encoder.c     **** void StartEncoderKnobISR()  // нажата кнопка енкодера
+  54:encoder.c     **** {
+  55:encoder.c     ****     EncoderKnobISR_StartEx(PressMeasureTime);
+  56:encoder.c     **** }
+  57:encoder.c     **** 
+  58:encoder.c     **** CY_ISR(encoderPressKnobMeasure)  
+  59:encoder.c     **** {
+  28              		.loc 1 59 0
+  29              		.cfi_startproc
+  30              		@ args = 0, pretend = 0, frame = 0
+  31              		@ frame_needed = 0, uses_anonymous_args = 0
+  32              		@ link register save eliminated.
+  60:encoder.c     ****     longPressKnob = 1;
+  33              		.loc 1 60 0
+  34 0000 0122     		movs	r2, #1
+  35 0002 024B     		ldr	r3, .L2
+  36 0004 1A70     		strb	r2, [r3]
+  61:encoder.c     ****     TimerEncoderPress_STATUS; // Clear the sticky TC bit
+  37              		.loc 1 61 0
+  38 0006 024B     		ldr	r3, .L2+4
+  39 0008 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+  40 000a 7047     		bx	lr
+  41              	.L3:
+  42              		.align	2
+  43              	.L2:
+  44 000c 00000000 		.word	.LANCHOR0
+  45 0010 65650040 		.word	1073767781
+  46              		.cfi_endproc
+  47              	.LFE66:
+  48              		.size	encoderPressKnobMeasure, .-encoderPressKnobMeasure
+  49              		.section	.text.PressMeasureTime,"ax",%progbits
+  50              		.align	2
+  51              		.global	PressMeasureTime
+  52              		.thumb
+  53              		.thumb_func
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 3
+
+
+  54              		.type	PressMeasureTime, %function
+  55              	PressMeasureTime:
+  56              	.LFB64:
+  28:encoder.c     ****     TimerEncoderPress_Stop();
+  57              		.loc 1 28 0
+  58              		.cfi_startproc
+  59              		@ args = 0, pretend = 0, frame = 0
+  60              		@ frame_needed = 0, uses_anonymous_args = 0
+  61 0000 08B5     		push	{r3, lr}
+  62              		.cfi_def_cfa_offset 8
+  63              		.cfi_offset 3, -8
+  64              		.cfi_offset 14, -4
+  29:encoder.c     ****     Timer5s_Stop();
+  65              		.loc 1 29 0
+  66 0002 FFF7FEFF 		bl	TimerEncoderPress_Stop
+  67              	.LVL0:
+  30:encoder.c     ****     Pin_LCD_Light_Write(1);  // Switch On OLED
+  68              		.loc 1 30 0
+  69 0006 FFF7FEFF 		bl	Timer5s_Stop
+  70              	.LVL1:
+  31:encoder.c     ****     LCD_Wakeup();
+  71              		.loc 1 31 0
+  72 000a 0120     		movs	r0, #1
+  73 000c FFF7FEFF 		bl	Pin_LCD_Light_Write
+  74              	.LVL2:
+  32:encoder.c     ****     if (0 == Pin_encoderKnob_Read())  // якщо кнопка нажата 
+  75              		.loc 1 32 0
+  76 0010 FFF7FEFF 		bl	LCD_Wakeup
+  77              	.LVL3:
+  33:encoder.c     ****     {
+  78              		.loc 1 33 0
+  79 0014 FFF7FEFF 		bl	Pin_encoderKnob_Read
+  80              	.LVL4:
+  81 0018 10B9     		cbnz	r0, .L5
+  35:encoder.c     ****     }
+  82              		.loc 1 35 0
+  83 001a FFF7FEFF 		bl	TimerEncoderPress_Start
+  84              	.LVL5:
+  85 001e 07E0     		b	.L6
+  86              	.L5:
+  39:encoder.c     ****         {
+  87              		.loc 1 39 0
+  88 0020 094B     		ldr	r3, .L8
+  89 0022 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+  90 0024 23B1     		cbz	r3, .L6
+  41:encoder.c     ****             TEA5767_AutoSerchCh();
+  91              		.loc 1 41 0
+  92 0026 0022     		movs	r2, #0
+  93 0028 074B     		ldr	r3, .L8
+  94 002a 1A70     		strb	r2, [r3]
+  42:encoder.c     ****         }   
+  95              		.loc 1 42 0
+  96 002c FFF7FEFF 		bl	TEA5767_AutoSerchCh
+  97              	.LVL6:
+  98              	.L6:
+  47:encoder.c     ****     time_quantity = 0;
+  99              		.loc 1 47 0
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 4
+
+
+ 100 0030 FFF7FEFF 		bl	Timer5s_Start
+ 101              	.LVL7:
+  48:encoder.c     ****     Pin_encoderKnob_ClearInterrupt();
+ 102              		.loc 1 48 0
+ 103 0034 0022     		movs	r2, #0
+ 104 0036 044B     		ldr	r3, .L8
+ 105 0038 5A70     		strb	r2, [r3, #1]
+  49:encoder.c     ****     CyDelay(50);
+ 106              		.loc 1 49 0
+ 107 003a FFF7FEFF 		bl	Pin_encoderKnob_ClearInterrupt
+ 108              	.LVL8:
+  50:encoder.c     **** }
+ 109              		.loc 1 50 0
+ 110 003e 3220     		movs	r0, #50
+ 111 0040 FFF7FEFF 		bl	CyDelay
+ 112              	.LVL9:
+ 113 0044 08BD     		pop	{r3, pc}
+ 114              	.L9:
+ 115 0046 00BF     		.align	2
+ 116              	.L8:
+ 117 0048 00000000 		.word	.LANCHOR0
+ 118              		.cfi_endproc
+ 119              	.LFE64:
+ 120              		.size	PressMeasureTime, .-PressMeasureTime
+ 121              		.section	.text.Timer5sEvent,"ax",%progbits
+ 122              		.align	2
+ 123              		.global	Timer5sEvent
+ 124              		.thumb
+ 125              		.thumb_func
+ 126              		.type	Timer5sEvent, %function
+ 127              	Timer5sEvent:
+ 128              	.LFB68:
+  62:encoder.c     **** }
+  63:encoder.c     **** 
+  64:encoder.c     **** void StartTimerEncoderPressKnobMeasureISR()  // Старт таймера вимірювання т
+  65:encoder.c     **** {
+  66:encoder.c     ****     TimerEncoderPressMeasureISR_StartEx(encoderPressKnobMeasure);   
+  67:encoder.c     **** }
+  68:encoder.c     **** 
+  69:encoder.c     **** CY_ISR(Timer5sEvent)  
+  70:encoder.c     **** {
+ 129              		.loc 1 70 0
+ 130              		.cfi_startproc
+ 131              		@ args = 0, pretend = 0, frame = 0
+ 132              		@ frame_needed = 0, uses_anonymous_args = 0
+ 133 0000 10B5     		push	{r4, lr}
+ 134              		.cfi_def_cfa_offset 8
+ 135              		.cfi_offset 4, -8
+ 136              		.cfi_offset 14, -4
+  71:encoder.c     ****     time_quantity++;
+ 137              		.loc 1 71 0
+ 138 0002 124C     		ldr	r4, .L14
+ 139 0004 6378     		ldrb	r3, [r4, #1]	@ zero_extendqisi2
+ 140 0006 0133     		adds	r3, r3, #1
+ 141 0008 6370     		strb	r3, [r4, #1]
+  72:encoder.c     ****     TEA5767_SetFrequency(chFreq_H, chFreq_L); // оновлення сигналу
+ 142              		.loc 1 72 0
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 5
+
+
+ 143 000a 114B     		ldr	r3, .L14+4
+ 144 000c 1978     		ldrb	r1, [r3]	@ zero_extendqisi2
+ 145 000e 114B     		ldr	r3, .L14+8
+ 146 0010 1878     		ldrb	r0, [r3]	@ zero_extendqisi2
+ 147 0012 FFF7FEFF 		bl	TEA5767_SetFrequency
+ 148              	.LVL10:
+  73:encoder.c     ****     DisplaySinalQuality();   
+ 149              		.loc 1 73 0
+ 150 0016 FFF7FEFF 		bl	DisplaySinalQuality
+ 151              	.LVL11:
+  74:encoder.c     ****     Timer5s_STATUS; // Clear the sticky TC bit    
+ 152              		.loc 1 74 0
+ 153 001a 0F4B     		ldr	r3, .L14+12
+ 154 001c 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+  75:encoder.c     ****     if (time_quantity > 2)
+ 155              		.loc 1 75 0
+ 156 001e 6378     		ldrb	r3, [r4, #1]	@ zero_extendqisi2
+ 157 0020 022B     		cmp	r3, #2
+ 158 0022 0AD9     		bls	.L11
+  76:encoder.c     ****     {
+  77:encoder.c     ****         Pin_LCD_Light_Write(0);  // Switch OFF LCD_Light
+ 159              		.loc 1 77 0
+ 160 0024 0020     		movs	r0, #0
+ 161 0026 FFF7FEFF 		bl	Pin_LCD_Light_Write
+ 162              	.LVL12:
+  78:encoder.c     **** 
+  79:encoder.c     ****         if (ch_num != EEPROM_ReadStoredChannelNumber())  // якщо канал змінено
+ 163              		.loc 1 79 0
+ 164 002a FFF7FEFF 		bl	EEPROM_ReadStoredChannelNumber
+ 165              	.LVL13:
+ 166 002e 0B4B     		ldr	r3, .L14+16
+ 167 0030 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 168 0032 9842     		cmp	r0, r3
+ 169 0034 01D0     		beq	.L11
+  80:encoder.c     ****             EEPROM_StoreCurrentChannelNumber();  // запис каналу у флеш 
+ 170              		.loc 1 80 0
+ 171 0036 FFF7FEFF 		bl	EEPROM_StoreCurrentChannelNumber
+ 172              	.LVL14:
+ 173              	.L11:
+  81:encoder.c     ****     } 
+  82:encoder.c     ****     if (time_quantity > 20)
+ 174              		.loc 1 82 0
+ 175 003a 044B     		ldr	r3, .L14
+ 176 003c 5B78     		ldrb	r3, [r3, #1]	@ zero_extendqisi2
+ 177 003e 142B     		cmp	r3, #20
+ 178 0040 03D9     		bls	.L10
+  83:encoder.c     ****     {
+  84:encoder.c     ****         Timer5s_Stop();
+ 179              		.loc 1 84 0
+ 180 0042 FFF7FEFF 		bl	Timer5s_Stop
+ 181              	.LVL15:
+  85:encoder.c     ****         LCD_Sleep();  // Switch Off CharLCD 
+ 182              		.loc 1 85 0
+ 183 0046 FFF7FEFF 		bl	LCD_Sleep
+ 184              	.LVL16:
+ 185              	.L10:
+ 186 004a 10BD     		pop	{r4, pc}
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 6
+
+
+ 187              	.L15:
+ 188              		.align	2
+ 189              	.L14:
+ 190 004c 00000000 		.word	.LANCHOR0
+ 191 0050 00000000 		.word	chFreq_L
+ 192 0054 00000000 		.word	chFreq_H
+ 193 0058 67640040 		.word	1073767527
+ 194 005c 00000000 		.word	ch_num
+ 195              		.cfi_endproc
+ 196              	.LFE68:
+ 197              		.size	Timer5sEvent, .-Timer5sEvent
+ 198              		.section	.text.ChangeEncoder,"ax",%progbits
+ 199              		.align	2
+ 200              		.global	ChangeEncoder
+ 201              		.thumb
+ 202              		.thumb_func
+ 203              		.type	ChangeEncoder, %function
+ 204              	ChangeEncoder:
+ 205              	.LFB63:
+  11:encoder.c     ****     Timer5s_Stop();
+ 206              		.loc 1 11 0
+ 207              		.cfi_startproc
+ 208              		@ args = 0, pretend = 0, frame = 0
+ 209              		@ frame_needed = 0, uses_anonymous_args = 0
+ 210 0000 70B5     		push	{r4, r5, r6, lr}
+ 211              		.cfi_def_cfa_offset 16
+ 212              		.cfi_offset 4, -16
+ 213              		.cfi_offset 5, -12
+ 214              		.cfi_offset 6, -8
+ 215              		.cfi_offset 14, -4
+  12:encoder.c     ****     Pin_LCD_Light_Write(1);  // Switch On OLED
+ 216              		.loc 1 12 0
+ 217 0002 FFF7FEFF 		bl	Timer5s_Stop
+ 218              	.LVL17:
+  13:encoder.c     ****     LCD_Wakeup();
+ 219              		.loc 1 13 0
+ 220 0006 0120     		movs	r0, #1
+ 221 0008 FFF7FEFF 		bl	Pin_LCD_Light_Write
+ 222              	.LVL18:
+  14:encoder.c     ****     ch_num = QuadDec_GetCounter();
+ 223              		.loc 1 14 0
+ 224 000c FFF7FEFF 		bl	LCD_Wakeup
+ 225              	.LVL19:
+  15:encoder.c     ****     if (CH1 > ch_num) ch_num = CH32;
+ 226              		.loc 1 15 0
+ 227 0010 FFF7FEFF 		bl	QuadDec_GetCounter
+ 228              	.LVL20:
+ 229 0014 C0B2     		uxtb	r0, r0
+ 230 0016 134B     		ldr	r3, .L20
+ 231 0018 1870     		strb	r0, [r3]
+  16:encoder.c     ****     if (CH32 < ch_num) ch_num = CH1;
+ 232              		.loc 1 16 0
+ 233 001a 08B9     		cbnz	r0, .L17
+  16:encoder.c     ****     if (CH32 < ch_num) ch_num = CH1;
+ 234              		.loc 1 16 0 is_stmt 0 discriminator 1
+ 235 001c 2022     		movs	r2, #32
+ 236 001e 1A70     		strb	r2, [r3]
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 7
+
+
+ 237              	.L17:
+  17:encoder.c     ****     QuadDec_SetCounter(ch_num);
+ 238              		.loc 1 17 0 is_stmt 1
+ 239 0020 104B     		ldr	r3, .L20
+ 240 0022 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 241 0024 202B     		cmp	r3, #32
+ 242 0026 02D9     		bls	.L18
+  17:encoder.c     ****     QuadDec_SetCounter(ch_num);
+ 243              		.loc 1 17 0 is_stmt 0 discriminator 1
+ 244 0028 0122     		movs	r2, #1
+ 245 002a 0E4B     		ldr	r3, .L20
+ 246 002c 1A70     		strb	r2, [r3]
+ 247              	.L18:
+  18:encoder.c     ****     EEPROM_ReadChannelFreq(ch_num);
+ 248              		.loc 1 18 0 is_stmt 1
+ 249 002e 0D4C     		ldr	r4, .L20
+ 250 0030 2078     		ldrb	r0, [r4]	@ zero_extendqisi2
+ 251 0032 FFF7FEFF 		bl	QuadDec_SetCounter
+ 252              	.LVL21:
+  19:encoder.c     ****     TEA5767_SetFrequency(chFreq_H, chFreq_L);  
+ 253              		.loc 1 19 0
+ 254 0036 2078     		ldrb	r0, [r4]	@ zero_extendqisi2
+ 255 0038 FFF7FEFF 		bl	EEPROM_ReadChannelFreq
+ 256              	.LVL22:
+  20:encoder.c     ****     DisplayDataChan(ch_num, chFreq_H, chFreq_L);
+ 257              		.loc 1 20 0
+ 258 003c 0A4E     		ldr	r6, .L20+4
+ 259 003e 0B4D     		ldr	r5, .L20+8
+ 260 0040 3178     		ldrb	r1, [r6]	@ zero_extendqisi2
+ 261 0042 2878     		ldrb	r0, [r5]	@ zero_extendqisi2
+ 262 0044 FFF7FEFF 		bl	TEA5767_SetFrequency
+ 263              	.LVL23:
+  21:encoder.c     ****     DisplaySinalQuality();
+ 264              		.loc 1 21 0
+ 265 0048 3278     		ldrb	r2, [r6]	@ zero_extendqisi2
+ 266 004a 2978     		ldrb	r1, [r5]	@ zero_extendqisi2
+ 267 004c 2078     		ldrb	r0, [r4]	@ zero_extendqisi2
+ 268 004e FFF7FEFF 		bl	DisplayDataChan
+ 269              	.LVL24:
+  22:encoder.c     ****     time_quantity = 0;
+ 270              		.loc 1 22 0
+ 271 0052 FFF7FEFF 		bl	DisplaySinalQuality
+ 272              	.LVL25:
+  23:encoder.c     ****     Timer5s_Start();
+ 273              		.loc 1 23 0
+ 274 0056 0022     		movs	r2, #0
+ 275 0058 054B     		ldr	r3, .L20+12
+ 276 005a 5A70     		strb	r2, [r3, #1]
+  24:encoder.c     **** }
+ 277              		.loc 1 24 0
+ 278 005c FFF7FEFF 		bl	Timer5s_Start
+ 279              	.LVL26:
+ 280 0060 70BD     		pop	{r4, r5, r6, pc}
+ 281              	.L21:
+ 282 0062 00BF     		.align	2
+ 283              	.L20:
+ 284 0064 00000000 		.word	ch_num
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 8
+
+
+ 285 0068 00000000 		.word	chFreq_L
+ 286 006c 00000000 		.word	chFreq_H
+ 287 0070 00000000 		.word	.LANCHOR0
+ 288              		.cfi_endproc
+ 289              	.LFE63:
+ 290              		.size	ChangeEncoder, .-ChangeEncoder
+ 291              		.section	.text.StartEncoderKnobISR,"ax",%progbits
+ 292              		.align	2
+ 293              		.global	StartEncoderKnobISR
+ 294              		.thumb
+ 295              		.thumb_func
+ 296              		.type	StartEncoderKnobISR, %function
+ 297              	StartEncoderKnobISR:
+ 298              	.LFB65:
+  54:encoder.c     ****     EncoderKnobISR_StartEx(PressMeasureTime);
+ 299              		.loc 1 54 0
+ 300              		.cfi_startproc
+ 301              		@ args = 0, pretend = 0, frame = 0
+ 302              		@ frame_needed = 0, uses_anonymous_args = 0
+ 303 0000 08B5     		push	{r3, lr}
+ 304              		.cfi_def_cfa_offset 8
+ 305              		.cfi_offset 3, -8
+ 306              		.cfi_offset 14, -4
+  55:encoder.c     **** }
+ 307              		.loc 1 55 0
+ 308 0002 0248     		ldr	r0, .L24
+ 309 0004 FFF7FEFF 		bl	EncoderKnobISR_StartEx
+ 310              	.LVL27:
+ 311 0008 08BD     		pop	{r3, pc}
+ 312              	.L25:
+ 313 000a 00BF     		.align	2
+ 314              	.L24:
+ 315 000c 00000000 		.word	PressMeasureTime
+ 316              		.cfi_endproc
+ 317              	.LFE65:
+ 318              		.size	StartEncoderKnobISR, .-StartEncoderKnobISR
+ 319              		.section	.text.StartTimerEncoderPressKnobMeasureISR,"ax",%progbits
+ 320              		.align	2
+ 321              		.global	StartTimerEncoderPressKnobMeasureISR
+ 322              		.thumb
+ 323              		.thumb_func
+ 324              		.type	StartTimerEncoderPressKnobMeasureISR, %function
+ 325              	StartTimerEncoderPressKnobMeasureISR:
+ 326              	.LFB67:
+  65:encoder.c     ****     TimerEncoderPressMeasureISR_StartEx(encoderPressKnobMeasure);   
+ 327              		.loc 1 65 0
+ 328              		.cfi_startproc
+ 329              		@ args = 0, pretend = 0, frame = 0
+ 330              		@ frame_needed = 0, uses_anonymous_args = 0
+ 331 0000 08B5     		push	{r3, lr}
+ 332              		.cfi_def_cfa_offset 8
+ 333              		.cfi_offset 3, -8
+ 334              		.cfi_offset 14, -4
+  66:encoder.c     **** }
+ 335              		.loc 1 66 0
+ 336 0002 0248     		ldr	r0, .L28
+ 337 0004 FFF7FEFF 		bl	TimerEncoderPressMeasureISR_StartEx
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 9
+
+
+ 338              	.LVL28:
+ 339 0008 08BD     		pop	{r3, pc}
+ 340              	.L29:
+ 341 000a 00BF     		.align	2
+ 342              	.L28:
+ 343 000c 00000000 		.word	encoderPressKnobMeasure
+ 344              		.cfi_endproc
+ 345              	.LFE67:
+ 346              		.size	StartTimerEncoderPressKnobMeasureISR, .-StartTimerEncoderPressKnobMeasureISR
+ 347              		.section	.text.StartTimer5sISR,"ax",%progbits
+ 348              		.align	2
+ 349              		.global	StartTimer5sISR
+ 350              		.thumb
+ 351              		.thumb_func
+ 352              		.type	StartTimer5sISR, %function
+ 353              	StartTimer5sISR:
+ 354              	.LFB69:
+  86:encoder.c     ****     }
+  87:encoder.c     **** }
+  88:encoder.c     **** 
+  89:encoder.c     **** void StartTimer5sISR()  // щохвилинна подія 
+  90:encoder.c     **** {
+ 355              		.loc 1 90 0
+ 356              		.cfi_startproc
+ 357              		@ args = 0, pretend = 0, frame = 0
+ 358              		@ frame_needed = 0, uses_anonymous_args = 0
+ 359 0000 08B5     		push	{r3, lr}
+ 360              		.cfi_def_cfa_offset 8
+ 361              		.cfi_offset 3, -8
+ 362              		.cfi_offset 14, -4
+  91:encoder.c     ****     Timer5sISR_StartEx(Timer5sEvent);
+ 363              		.loc 1 91 0
+ 364 0002 0248     		ldr	r0, .L32
+ 365 0004 FFF7FEFF 		bl	Timer5sISR_StartEx
+ 366              	.LVL29:
+ 367 0008 08BD     		pop	{r3, pc}
+ 368              	.L33:
+ 369 000a 00BF     		.align	2
+ 370              	.L32:
+ 371 000c 00000000 		.word	Timer5sEvent
+ 372              		.cfi_endproc
+ 373              	.LFE69:
+ 374              		.size	StartTimer5sISR, .-StartTimer5sISR
+ 375              		.global	time_quantity
+ 376              		.global	longPressKnob
+ 377              		.bss
+ 378              		.set	.LANCHOR0,. + 0
+ 379              		.type	longPressKnob, %object
+ 380              		.size	longPressKnob, 1
+ 381              	longPressKnob:
+ 382 0000 00       		.space	1
+ 383              		.type	time_quantity, %object
+ 384              		.size	time_quantity, 1
+ 385              	time_quantity:
+ 386 0001 00       		.space	1
+ 387              		.text
+ 388              	.Letext0:
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 10
+
+
+ 389              		.file 2 "c:\\program files (x86)\\cypress\\psoc creator\\4.4\\psoc creator\\import\\gnu\\arm\\5.4.
+ 390              		.file 3 "c:\\program files (x86)\\cypress\\psoc creator\\4.4\\psoc creator\\import\\gnu\\arm\\5.4.
+ 391              		.file 4 "Generated_Source\\PSoC5/cytypes.h"
+ 392              		.file 5 "Generated_Source\\PSoC5/core_cm3.h"
+ 393              		.file 6 "eeprom_mem.h"
+ 394              		.file 7 "Generated_Source\\PSoC5/TimerEncoderPress.h"
+ 395              		.file 8 "Generated_Source\\PSoC5/Timer5s.h"
+ 396              		.file 9 "Generated_Source\\PSoC5/Pin_LCD_Light.h"
+ 397              		.file 10 "Generated_Source\\PSoC5/LCD.h"
+ 398              		.file 11 "Generated_Source\\PSoC5/Pin_encoderKnob.h"
+ 399              		.file 12 "i2c_comm.h"
+ 400              		.file 13 "Generated_Source\\PSoC5/CyLib.h"
+ 401              		.file 14 "display.h"
+ 402              		.file 15 "Generated_Source\\PSoC5/QuadDec.h"
+ 403              		.file 16 "Generated_Source\\PSoC5/EncoderKnobISR.h"
+ 404              		.file 17 "Generated_Source\\PSoC5/TimerEncoderPressMeasureISR.h"
+ 405              		.file 18 "Generated_Source\\PSoC5/Timer5sISR.h"
+ 406              		.section	.debug_info,"",%progbits
+ 407              	.Ldebug_info0:
+ 408 0000 00040000 		.4byte	0x400
+ 409 0004 0400     		.2byte	0x4
+ 410 0006 00000000 		.4byte	.Ldebug_abbrev0
+ 411 000a 04       		.byte	0x4
+ 412 000b 01       		.uleb128 0x1
+ 413 000c A7010000 		.4byte	.LASF54
+ 414 0010 0C       		.byte	0xc
+ 415 0011 4C010000 		.4byte	.LASF55
+ 416 0015 4C020000 		.4byte	.LASF56
+ 417 0019 00000000 		.4byte	.Ldebug_ranges0+0
+ 418 001d 00000000 		.4byte	0
+ 419 0021 00000000 		.4byte	.Ldebug_line0
+ 420 0025 02       		.uleb128 0x2
+ 421 0026 01       		.byte	0x1
+ 422 0027 06       		.byte	0x6
+ 423 0028 56010000 		.4byte	.LASF0
+ 424 002c 03       		.uleb128 0x3
+ 425 002d 4F000000 		.4byte	.LASF4
+ 426 0031 02       		.byte	0x2
+ 427 0032 1D       		.byte	0x1d
+ 428 0033 37000000 		.4byte	0x37
+ 429 0037 02       		.uleb128 0x2
+ 430 0038 01       		.byte	0x1
+ 431 0039 08       		.byte	0x8
+ 432 003a 99010000 		.4byte	.LASF1
+ 433 003e 02       		.uleb128 0x2
+ 434 003f 02       		.byte	0x2
+ 435 0040 05       		.byte	0x5
+ 436 0041 C1030000 		.4byte	.LASF2
+ 437 0045 02       		.uleb128 0x2
+ 438 0046 02       		.byte	0x2
+ 439 0047 07       		.byte	0x7
+ 440 0048 C8000000 		.4byte	.LASF3
+ 441 004c 03       		.uleb128 0x3
+ 442 004d A0000000 		.4byte	.LASF5
+ 443 0051 02       		.byte	0x2
+ 444 0052 3F       		.byte	0x3f
+ 445 0053 57000000 		.4byte	0x57
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 11
+
+
+ 446 0057 02       		.uleb128 0x2
+ 447 0058 04       		.byte	0x4
+ 448 0059 05       		.byte	0x5
+ 449 005a E4030000 		.4byte	.LASF6
+ 450 005e 02       		.uleb128 0x2
+ 451 005f 04       		.byte	0x4
+ 452 0060 07       		.byte	0x7
+ 453 0061 3A020000 		.4byte	.LASF7
+ 454 0065 02       		.uleb128 0x2
+ 455 0066 08       		.byte	0x8
+ 456 0067 05       		.byte	0x5
+ 457 0068 AE030000 		.4byte	.LASF8
+ 458 006c 02       		.uleb128 0x2
+ 459 006d 08       		.byte	0x8
+ 460 006e 07       		.byte	0x7
+ 461 006f 0F030000 		.4byte	.LASF9
+ 462 0073 04       		.uleb128 0x4
+ 463 0074 04       		.byte	0x4
+ 464 0075 05       		.byte	0x5
+ 465 0076 696E7400 		.ascii	"int\000"
+ 466 007a 02       		.uleb128 0x2
+ 467 007b 04       		.byte	0x4
+ 468 007c 07       		.byte	0x7
+ 469 007d 02030000 		.4byte	.LASF10
+ 470 0081 03       		.uleb128 0x3
+ 471 0082 26030000 		.4byte	.LASF11
+ 472 0086 03       		.byte	0x3
+ 473 0087 18       		.byte	0x18
+ 474 0088 2C000000 		.4byte	0x2c
+ 475 008c 03       		.uleb128 0x3
+ 476 008d 35010000 		.4byte	.LASF12
+ 477 0091 03       		.byte	0x3
+ 478 0092 2C       		.byte	0x2c
+ 479 0093 4C000000 		.4byte	0x4c
+ 480 0097 05       		.uleb128 0x5
+ 481 0098 CB030000 		.4byte	.LASF13
+ 482 009c 04       		.byte	0x4
+ 483 009d E901     		.2byte	0x1e9
+ 484 009f 37000000 		.4byte	0x37
+ 485 00a3 02       		.uleb128 0x2
+ 486 00a4 04       		.byte	0x4
+ 487 00a5 04       		.byte	0x4
+ 488 00a6 46010000 		.4byte	.LASF14
+ 489 00aa 02       		.uleb128 0x2
+ 490 00ab 08       		.byte	0x8
+ 491 00ac 04       		.byte	0x4
+ 492 00ad DB020000 		.4byte	.LASF15
+ 493 00b1 02       		.uleb128 0x2
+ 494 00b2 01       		.byte	0x1
+ 495 00b3 08       		.byte	0x8
+ 496 00b4 BC030000 		.4byte	.LASF16
+ 497 00b8 05       		.uleb128 0x5
+ 498 00b9 35020000 		.4byte	.LASF17
+ 499 00bd 04       		.byte	0x4
+ 500 00be 9302     		.2byte	0x293
+ 501 00c0 C4000000 		.4byte	0xc4
+ 502 00c4 06       		.uleb128 0x6
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 12
+
+
+ 503 00c5 97000000 		.4byte	0x97
+ 504 00c9 02       		.uleb128 0x2
+ 505 00ca 08       		.byte	0x8
+ 506 00cb 04       		.byte	0x4
+ 507 00cc 01040000 		.4byte	.LASF18
+ 508 00d0 02       		.uleb128 0x2
+ 509 00d1 04       		.byte	0x4
+ 510 00d2 07       		.byte	0x7
+ 511 00d3 A5030000 		.4byte	.LASF19
+ 512 00d7 07       		.uleb128 0x7
+ 513 00d8 EF000000 		.4byte	.LASF57
+ 514 00dc 01       		.byte	0x1
+ 515 00dd 3A       		.byte	0x3a
+ 516 00de 00000000 		.4byte	.LFB66
+ 517 00e2 14000000 		.4byte	.LFE66-.LFB66
+ 518 00e6 01       		.uleb128 0x1
+ 519 00e7 9C       		.byte	0x9c
+ 520 00e8 08       		.uleb128 0x8
+ 521 00e9 17040000 		.4byte	.LASF20
+ 522 00ed 01       		.byte	0x1
+ 523 00ee 1B       		.byte	0x1b
+ 524 00ef 00000000 		.4byte	.LFB64
+ 525 00f3 4C000000 		.4byte	.LFE64-.LFB64
+ 526 00f7 01       		.uleb128 0x1
+ 527 00f8 9C       		.byte	0x9c
+ 528 00f9 69010000 		.4byte	0x169
+ 529 00fd 09       		.uleb128 0x9
+ 530 00fe 06000000 		.4byte	.LVL0
+ 531 0102 11030000 		.4byte	0x311
+ 532 0106 09       		.uleb128 0x9
+ 533 0107 0A000000 		.4byte	.LVL1
+ 534 010b 1C030000 		.4byte	0x31c
+ 535 010f 0A       		.uleb128 0xa
+ 536 0110 10000000 		.4byte	.LVL2
+ 537 0114 27030000 		.4byte	0x327
+ 538 0118 22010000 		.4byte	0x122
+ 539 011c 0B       		.uleb128 0xb
+ 540 011d 01       		.uleb128 0x1
+ 541 011e 50       		.byte	0x50
+ 542 011f 01       		.uleb128 0x1
+ 543 0120 31       		.byte	0x31
+ 544 0121 00       		.byte	0
+ 545 0122 09       		.uleb128 0x9
+ 546 0123 14000000 		.4byte	.LVL3
+ 547 0127 32030000 		.4byte	0x332
+ 548 012b 09       		.uleb128 0x9
+ 549 012c 18000000 		.4byte	.LVL4
+ 550 0130 3D030000 		.4byte	0x33d
+ 551 0134 09       		.uleb128 0x9
+ 552 0135 1E000000 		.4byte	.LVL5
+ 553 0139 48030000 		.4byte	0x348
+ 554 013d 09       		.uleb128 0x9
+ 555 013e 30000000 		.4byte	.LVL6
+ 556 0142 53030000 		.4byte	0x353
+ 557 0146 09       		.uleb128 0x9
+ 558 0147 34000000 		.4byte	.LVL7
+ 559 014b 5E030000 		.4byte	0x35e
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 13
+
+
+ 560 014f 09       		.uleb128 0x9
+ 561 0150 3E000000 		.4byte	.LVL8
+ 562 0154 69030000 		.4byte	0x369
+ 563 0158 0C       		.uleb128 0xc
+ 564 0159 44000000 		.4byte	.LVL9
+ 565 015d 74030000 		.4byte	0x374
+ 566 0161 0B       		.uleb128 0xb
+ 567 0162 01       		.uleb128 0x1
+ 568 0163 50       		.byte	0x50
+ 569 0164 02       		.uleb128 0x2
+ 570 0165 08       		.byte	0x8
+ 571 0166 32       		.byte	0x32
+ 572 0167 00       		.byte	0
+ 573 0168 00       		.byte	0
+ 574 0169 08       		.uleb128 0x8
+ 575 016a E2020000 		.4byte	.LASF21
+ 576 016e 01       		.byte	0x1
+ 577 016f 45       		.byte	0x45
+ 578 0170 00000000 		.4byte	.LFB68
+ 579 0174 60000000 		.4byte	.LFE68-.LFB68
+ 580 0178 01       		.uleb128 0x1
+ 581 0179 9C       		.byte	0x9c
+ 582 017a C8010000 		.4byte	0x1c8
+ 583 017e 09       		.uleb128 0x9
+ 584 017f 16000000 		.4byte	.LVL10
+ 585 0183 7F030000 		.4byte	0x37f
+ 586 0187 09       		.uleb128 0x9
+ 587 0188 1A000000 		.4byte	.LVL11
+ 588 018c 8A030000 		.4byte	0x38a
+ 589 0190 0A       		.uleb128 0xa
+ 590 0191 2A000000 		.4byte	.LVL12
+ 591 0195 27030000 		.4byte	0x327
+ 592 0199 A3010000 		.4byte	0x1a3
+ 593 019d 0B       		.uleb128 0xb
+ 594 019e 01       		.uleb128 0x1
+ 595 019f 50       		.byte	0x50
+ 596 01a0 01       		.uleb128 0x1
+ 597 01a1 30       		.byte	0x30
+ 598 01a2 00       		.byte	0
+ 599 01a3 09       		.uleb128 0x9
+ 600 01a4 2E000000 		.4byte	.LVL13
+ 601 01a8 95030000 		.4byte	0x395
+ 602 01ac 09       		.uleb128 0x9
+ 603 01ad 3A000000 		.4byte	.LVL14
+ 604 01b1 A0030000 		.4byte	0x3a0
+ 605 01b5 09       		.uleb128 0x9
+ 606 01b6 46000000 		.4byte	.LVL15
+ 607 01ba 1C030000 		.4byte	0x31c
+ 608 01be 09       		.uleb128 0x9
+ 609 01bf 4A000000 		.4byte	.LVL16
+ 610 01c3 AB030000 		.4byte	0x3ab
+ 611 01c7 00       		.byte	0
+ 612 01c8 0D       		.uleb128 0xd
+ 613 01c9 BA000000 		.4byte	.LASF22
+ 614 01cd 01       		.byte	0x1
+ 615 01ce 0A       		.byte	0xa
+ 616 01cf 00000000 		.4byte	.LFB63
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 14
+
+
+ 617 01d3 74000000 		.4byte	.LFE63-.LFB63
+ 618 01d7 01       		.uleb128 0x1
+ 619 01d8 9C       		.byte	0x9c
+ 620 01d9 42020000 		.4byte	0x242
+ 621 01dd 09       		.uleb128 0x9
+ 622 01de 06000000 		.4byte	.LVL17
+ 623 01e2 1C030000 		.4byte	0x31c
+ 624 01e6 0A       		.uleb128 0xa
+ 625 01e7 0C000000 		.4byte	.LVL18
+ 626 01eb 27030000 		.4byte	0x327
+ 627 01ef F9010000 		.4byte	0x1f9
+ 628 01f3 0B       		.uleb128 0xb
+ 629 01f4 01       		.uleb128 0x1
+ 630 01f5 50       		.byte	0x50
+ 631 01f6 01       		.uleb128 0x1
+ 632 01f7 31       		.byte	0x31
+ 633 01f8 00       		.byte	0
+ 634 01f9 09       		.uleb128 0x9
+ 635 01fa 10000000 		.4byte	.LVL19
+ 636 01fe 32030000 		.4byte	0x332
+ 637 0202 09       		.uleb128 0x9
+ 638 0203 14000000 		.4byte	.LVL20
+ 639 0207 B6030000 		.4byte	0x3b6
+ 640 020b 09       		.uleb128 0x9
+ 641 020c 36000000 		.4byte	.LVL21
+ 642 0210 C1030000 		.4byte	0x3c1
+ 643 0214 09       		.uleb128 0x9
+ 644 0215 3C000000 		.4byte	.LVL22
+ 645 0219 CC030000 		.4byte	0x3cc
+ 646 021d 09       		.uleb128 0x9
+ 647 021e 48000000 		.4byte	.LVL23
+ 648 0222 7F030000 		.4byte	0x37f
+ 649 0226 09       		.uleb128 0x9
+ 650 0227 52000000 		.4byte	.LVL24
+ 651 022b D7030000 		.4byte	0x3d7
+ 652 022f 09       		.uleb128 0x9
+ 653 0230 56000000 		.4byte	.LVL25
+ 654 0234 8A030000 		.4byte	0x38a
+ 655 0238 09       		.uleb128 0x9
+ 656 0239 60000000 		.4byte	.LVL26
+ 657 023d 5E030000 		.4byte	0x35e
+ 658 0241 00       		.byte	0
+ 659 0242 0D       		.uleb128 0xd
+ 660 0243 17000000 		.4byte	.LASF23
+ 661 0247 01       		.byte	0x1
+ 662 0248 35       		.byte	0x35
+ 663 0249 00000000 		.4byte	.LFB65
+ 664 024d 10000000 		.4byte	.LFE65-.LFB65
+ 665 0251 01       		.uleb128 0x1
+ 666 0252 9C       		.byte	0x9c
+ 667 0253 6B020000 		.4byte	0x26b
+ 668 0257 0C       		.uleb128 0xc
+ 669 0258 08000000 		.4byte	.LVL27
+ 670 025c E2030000 		.4byte	0x3e2
+ 671 0260 0B       		.uleb128 0xb
+ 672 0261 01       		.uleb128 0x1
+ 673 0262 50       		.byte	0x50
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 15
+
+
+ 674 0263 05       		.uleb128 0x5
+ 675 0264 03       		.byte	0x3
+ 676 0265 00000000 		.4byte	PressMeasureTime
+ 677 0269 00       		.byte	0
+ 678 026a 00       		.byte	0
+ 679 026b 0D       		.uleb128 0xd
+ 680 026c 28040000 		.4byte	.LASF24
+ 681 0270 01       		.byte	0x1
+ 682 0271 40       		.byte	0x40
+ 683 0272 00000000 		.4byte	.LFB67
+ 684 0276 10000000 		.4byte	.LFE67-.LFB67
+ 685 027a 01       		.uleb128 0x1
+ 686 027b 9C       		.byte	0x9c
+ 687 027c 94020000 		.4byte	0x294
+ 688 0280 0C       		.uleb128 0xc
+ 689 0281 08000000 		.4byte	.LVL28
+ 690 0285 ED030000 		.4byte	0x3ed
+ 691 0289 0B       		.uleb128 0xb
+ 692 028a 01       		.uleb128 0x1
+ 693 028b 50       		.byte	0x50
+ 694 028c 05       		.uleb128 0x5
+ 695 028d 03       		.byte	0x3
+ 696 028e 00000000 		.4byte	encoderPressKnobMeasure
+ 697 0292 00       		.byte	0
+ 698 0293 00       		.byte	0
+ 699 0294 0D       		.uleb128 0xd
+ 700 0295 59000000 		.4byte	.LASF25
+ 701 0299 01       		.byte	0x1
+ 702 029a 59       		.byte	0x59
+ 703 029b 00000000 		.4byte	.LFB69
+ 704 029f 10000000 		.4byte	.LFE69-.LFB69
+ 705 02a3 01       		.uleb128 0x1
+ 706 02a4 9C       		.byte	0x9c
+ 707 02a5 BD020000 		.4byte	0x2bd
+ 708 02a9 0C       		.uleb128 0xc
+ 709 02aa 08000000 		.4byte	.LVL29
+ 710 02ae F8030000 		.4byte	0x3f8
+ 711 02b2 0B       		.uleb128 0xb
+ 712 02b3 01       		.uleb128 0x1
+ 713 02b4 50       		.byte	0x50
+ 714 02b5 05       		.uleb128 0x5
+ 715 02b6 03       		.byte	0x3
+ 716 02b7 00000000 		.4byte	Timer5sEvent
+ 717 02bb 00       		.byte	0
+ 718 02bc 00       		.byte	0
+ 719 02bd 0E       		.uleb128 0xe
+ 720 02be BA020000 		.4byte	.LASF26
+ 721 02c2 05       		.byte	0x5
+ 722 02c3 1207     		.2byte	0x712
+ 723 02c5 C9020000 		.4byte	0x2c9
+ 724 02c9 06       		.uleb128 0x6
+ 725 02ca 8C000000 		.4byte	0x8c
+ 726 02ce 0F       		.uleb128 0xf
+ 727 02cf 2C010000 		.4byte	.LASF27
+ 728 02d3 06       		.byte	0x6
+ 729 02d4 72       		.byte	0x72
+ 730 02d5 97000000 		.4byte	0x97
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 16
+
+
+ 731 02d9 0F       		.uleb128 0xf
+ 732 02da 3D010000 		.4byte	.LASF28
+ 733 02de 06       		.byte	0x6
+ 734 02df 73       		.byte	0x73
+ 735 02e0 97000000 		.4byte	0x97
+ 736 02e4 0F       		.uleb128 0xf
+ 737 02e5 7D030000 		.4byte	.LASF29
+ 738 02e9 06       		.byte	0x6
+ 739 02ea 74       		.byte	0x74
+ 740 02eb 97000000 		.4byte	0x97
+ 741 02ef 10       		.uleb128 0x10
+ 742 02f0 4D040000 		.4byte	.LASF30
+ 743 02f4 01       		.byte	0x1
+ 744 02f5 08       		.byte	0x8
+ 745 02f6 81000000 		.4byte	0x81
+ 746 02fa 05       		.uleb128 0x5
+ 747 02fb 03       		.byte	0x3
+ 748 02fc 00000000 		.4byte	longPressKnob
+ 749 0300 10       		.uleb128 0x10
+ 750 0301 2E030000 		.4byte	.LASF31
+ 751 0305 01       		.byte	0x1
+ 752 0306 08       		.byte	0x8
+ 753 0307 81000000 		.4byte	0x81
+ 754 030b 05       		.uleb128 0x5
+ 755 030c 03       		.byte	0x3
+ 756 030d 00000000 		.4byte	time_quantity
+ 757 0311 11       		.uleb128 0x11
+ 758 0312 66030000 		.4byte	.LASF32
+ 759 0316 66030000 		.4byte	.LASF32
+ 760 031a 07       		.byte	0x7
+ 761 031b 5B       		.byte	0x5b
+ 762 031c 11       		.uleb128 0x11
+ 763 031d 7E000000 		.4byte	.LASF33
+ 764 0321 7E000000 		.4byte	.LASF33
+ 765 0325 08       		.byte	0x8
+ 766 0326 5B       		.byte	0x5b
+ 767 0327 11       		.uleb128 0x11
+ 768 0328 DB000000 		.4byte	.LASF34
+ 769 032c DB000000 		.4byte	.LASF34
+ 770 0330 09       		.byte	0x9
+ 771 0331 26       		.byte	0x26
+ 772 0332 11       		.uleb128 0x11
+ 773 0333 3C030000 		.4byte	.LASF35
+ 774 0337 3C030000 		.4byte	.LASF35
+ 775 033b 0A       		.byte	0xa
+ 776 033c 43       		.byte	0x43
+ 777 033d 11       		.uleb128 0x11
+ 778 033e 69000000 		.4byte	.LASF36
+ 779 0342 69000000 		.4byte	.LASF36
+ 780 0346 0B       		.byte	0xb
+ 781 0347 29       		.byte	0x29
+ 782 0348 11       		.uleb128 0x11
+ 783 0349 62010000 		.4byte	.LASF37
+ 784 034d 62010000 		.4byte	.LASF37
+ 785 0351 07       		.byte	0x7
+ 786 0352 5A       		.byte	0x5a
+ 787 0353 11       		.uleb128 0x11
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 17
+
+
+ 788 0354 C7020000 		.4byte	.LASF38
+ 789 0358 C7020000 		.4byte	.LASF38
+ 790 035c 0C       		.byte	0xc
+ 791 035d 1B       		.byte	0x1b
+ 792 035e 11       		.uleb128 0x11
+ 793 035f 07010000 		.4byte	.LASF39
+ 794 0363 07010000 		.4byte	.LASF39
+ 795 0367 08       		.byte	0x8
+ 796 0368 5A       		.byte	0x5a
+ 797 0369 11       		.uleb128 0x11
+ 798 036a 47030000 		.4byte	.LASF40
+ 799 036e 47030000 		.4byte	.LASF40
+ 800 0372 0B       		.byte	0xb
+ 801 0373 2B       		.byte	0x2b
+ 802 0374 11       		.uleb128 0x11
+ 803 0375 5B040000 		.4byte	.LASF41
+ 804 0379 5B040000 		.4byte	.LASF41
+ 805 037d 0D       		.byte	0xd
+ 806 037e 76       		.byte	0x76
+ 807 037f 11       		.uleb128 0x11
+ 808 0380 8B000000 		.4byte	.LASF42
+ 809 0384 8B000000 		.4byte	.LASF42
+ 810 0388 0C       		.byte	0xc
+ 811 0389 18       		.byte	0x18
+ 812 038a 11       		.uleb128 0x11
+ 813 038b ED030000 		.4byte	.LASF43
+ 814 038f ED030000 		.4byte	.LASF43
+ 815 0393 0E       		.byte	0xe
+ 816 0394 06       		.byte	0x6
+ 817 0395 11       		.uleb128 0x11
+ 818 0396 7A010000 		.4byte	.LASF44
+ 819 039a 7A010000 		.4byte	.LASF44
+ 820 039e 06       		.byte	0x6
+ 821 039f 77       		.byte	0x77
+ 822 03a0 11       		.uleb128 0x11
+ 823 03a1 84030000 		.4byte	.LASF45
+ 824 03a5 84030000 		.4byte	.LASF45
+ 825 03a9 06       		.byte	0x6
+ 826 03aa 79       		.byte	0x79
+ 827 03ab 11       		.uleb128 0x11
+ 828 03ac 0D040000 		.4byte	.LASF46
+ 829 03b0 0D040000 		.4byte	.LASF46
+ 830 03b4 0A       		.byte	0xa
+ 831 03b5 42       		.byte	0x42
+ 832 03b6 11       		.uleb128 0x11
+ 833 03b7 EF020000 		.4byte	.LASF47
+ 834 03bb EF020000 		.4byte	.LASF47
+ 835 03bf 0F       		.byte	0xf
+ 836 03c0 4E       		.byte	0x4e
+ 837 03c1 11       		.uleb128 0x11
+ 838 03c2 D1030000 		.4byte	.LASF48
+ 839 03c6 D1030000 		.4byte	.LASF48
+ 840 03ca 0F       		.byte	0xf
+ 841 03cb 4F       		.byte	0x4f
+ 842 03cc 11       		.uleb128 0x11
+ 843 03cd 15010000 		.4byte	.LASF49
+ 844 03d1 15010000 		.4byte	.LASF49
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 18
+
+
+ 845 03d5 06       		.byte	0x6
+ 846 03d6 76       		.byte	0x76
+ 847 03d7 11       		.uleb128 0x11
+ 848 03d8 AA000000 		.4byte	.LASF50
+ 849 03dc AA000000 		.4byte	.LASF50
+ 850 03e0 0E       		.byte	0xe
+ 851 03e1 04       		.byte	0x4
+ 852 03e2 11       		.uleb128 0x11
+ 853 03e3 00000000 		.4byte	.LASF51
+ 854 03e7 00000000 		.4byte	.LASF51
+ 855 03eb 10       		.byte	0x10
+ 856 03ec 18       		.byte	0x18
+ 857 03ed 11       		.uleb128 0x11
+ 858 03ee 2B000000 		.4byte	.LASF52
+ 859 03f2 2B000000 		.4byte	.LASF52
+ 860 03f6 11       		.byte	0x11
+ 861 03f7 18       		.byte	0x18
+ 862 03f8 11       		.uleb128 0x11
+ 863 03f9 A7020000 		.4byte	.LASF53
+ 864 03fd A7020000 		.4byte	.LASF53
+ 865 0401 12       		.byte	0x12
+ 866 0402 18       		.byte	0x18
+ 867 0403 00       		.byte	0
+ 868              		.section	.debug_abbrev,"",%progbits
+ 869              	.Ldebug_abbrev0:
+ 870 0000 01       		.uleb128 0x1
+ 871 0001 11       		.uleb128 0x11
+ 872 0002 01       		.byte	0x1
+ 873 0003 25       		.uleb128 0x25
+ 874 0004 0E       		.uleb128 0xe
+ 875 0005 13       		.uleb128 0x13
+ 876 0006 0B       		.uleb128 0xb
+ 877 0007 03       		.uleb128 0x3
+ 878 0008 0E       		.uleb128 0xe
+ 879 0009 1B       		.uleb128 0x1b
+ 880 000a 0E       		.uleb128 0xe
+ 881 000b 55       		.uleb128 0x55
+ 882 000c 17       		.uleb128 0x17
+ 883 000d 11       		.uleb128 0x11
+ 884 000e 01       		.uleb128 0x1
+ 885 000f 10       		.uleb128 0x10
+ 886 0010 17       		.uleb128 0x17
+ 887 0011 00       		.byte	0
+ 888 0012 00       		.byte	0
+ 889 0013 02       		.uleb128 0x2
+ 890 0014 24       		.uleb128 0x24
+ 891 0015 00       		.byte	0
+ 892 0016 0B       		.uleb128 0xb
+ 893 0017 0B       		.uleb128 0xb
+ 894 0018 3E       		.uleb128 0x3e
+ 895 0019 0B       		.uleb128 0xb
+ 896 001a 03       		.uleb128 0x3
+ 897 001b 0E       		.uleb128 0xe
+ 898 001c 00       		.byte	0
+ 899 001d 00       		.byte	0
+ 900 001e 03       		.uleb128 0x3
+ 901 001f 16       		.uleb128 0x16
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 19
+
+
+ 902 0020 00       		.byte	0
+ 903 0021 03       		.uleb128 0x3
+ 904 0022 0E       		.uleb128 0xe
+ 905 0023 3A       		.uleb128 0x3a
+ 906 0024 0B       		.uleb128 0xb
+ 907 0025 3B       		.uleb128 0x3b
+ 908 0026 0B       		.uleb128 0xb
+ 909 0027 49       		.uleb128 0x49
+ 910 0028 13       		.uleb128 0x13
+ 911 0029 00       		.byte	0
+ 912 002a 00       		.byte	0
+ 913 002b 04       		.uleb128 0x4
+ 914 002c 24       		.uleb128 0x24
+ 915 002d 00       		.byte	0
+ 916 002e 0B       		.uleb128 0xb
+ 917 002f 0B       		.uleb128 0xb
+ 918 0030 3E       		.uleb128 0x3e
+ 919 0031 0B       		.uleb128 0xb
+ 920 0032 03       		.uleb128 0x3
+ 921 0033 08       		.uleb128 0x8
+ 922 0034 00       		.byte	0
+ 923 0035 00       		.byte	0
+ 924 0036 05       		.uleb128 0x5
+ 925 0037 16       		.uleb128 0x16
+ 926 0038 00       		.byte	0
+ 927 0039 03       		.uleb128 0x3
+ 928 003a 0E       		.uleb128 0xe
+ 929 003b 3A       		.uleb128 0x3a
+ 930 003c 0B       		.uleb128 0xb
+ 931 003d 3B       		.uleb128 0x3b
+ 932 003e 05       		.uleb128 0x5
+ 933 003f 49       		.uleb128 0x49
+ 934 0040 13       		.uleb128 0x13
+ 935 0041 00       		.byte	0
+ 936 0042 00       		.byte	0
+ 937 0043 06       		.uleb128 0x6
+ 938 0044 35       		.uleb128 0x35
+ 939 0045 00       		.byte	0
+ 940 0046 49       		.uleb128 0x49
+ 941 0047 13       		.uleb128 0x13
+ 942 0048 00       		.byte	0
+ 943 0049 00       		.byte	0
+ 944 004a 07       		.uleb128 0x7
+ 945 004b 2E       		.uleb128 0x2e
+ 946 004c 00       		.byte	0
+ 947 004d 3F       		.uleb128 0x3f
+ 948 004e 19       		.uleb128 0x19
+ 949 004f 03       		.uleb128 0x3
+ 950 0050 0E       		.uleb128 0xe
+ 951 0051 3A       		.uleb128 0x3a
+ 952 0052 0B       		.uleb128 0xb
+ 953 0053 3B       		.uleb128 0x3b
+ 954 0054 0B       		.uleb128 0xb
+ 955 0055 27       		.uleb128 0x27
+ 956 0056 19       		.uleb128 0x19
+ 957 0057 11       		.uleb128 0x11
+ 958 0058 01       		.uleb128 0x1
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 20
+
+
+ 959 0059 12       		.uleb128 0x12
+ 960 005a 06       		.uleb128 0x6
+ 961 005b 40       		.uleb128 0x40
+ 962 005c 18       		.uleb128 0x18
+ 963 005d 9742     		.uleb128 0x2117
+ 964 005f 19       		.uleb128 0x19
+ 965 0060 00       		.byte	0
+ 966 0061 00       		.byte	0
+ 967 0062 08       		.uleb128 0x8
+ 968 0063 2E       		.uleb128 0x2e
+ 969 0064 01       		.byte	0x1
+ 970 0065 3F       		.uleb128 0x3f
+ 971 0066 19       		.uleb128 0x19
+ 972 0067 03       		.uleb128 0x3
+ 973 0068 0E       		.uleb128 0xe
+ 974 0069 3A       		.uleb128 0x3a
+ 975 006a 0B       		.uleb128 0xb
+ 976 006b 3B       		.uleb128 0x3b
+ 977 006c 0B       		.uleb128 0xb
+ 978 006d 27       		.uleb128 0x27
+ 979 006e 19       		.uleb128 0x19
+ 980 006f 11       		.uleb128 0x11
+ 981 0070 01       		.uleb128 0x1
+ 982 0071 12       		.uleb128 0x12
+ 983 0072 06       		.uleb128 0x6
+ 984 0073 40       		.uleb128 0x40
+ 985 0074 18       		.uleb128 0x18
+ 986 0075 9742     		.uleb128 0x2117
+ 987 0077 19       		.uleb128 0x19
+ 988 0078 01       		.uleb128 0x1
+ 989 0079 13       		.uleb128 0x13
+ 990 007a 00       		.byte	0
+ 991 007b 00       		.byte	0
+ 992 007c 09       		.uleb128 0x9
+ 993 007d 898201   		.uleb128 0x4109
+ 994 0080 00       		.byte	0
+ 995 0081 11       		.uleb128 0x11
+ 996 0082 01       		.uleb128 0x1
+ 997 0083 31       		.uleb128 0x31
+ 998 0084 13       		.uleb128 0x13
+ 999 0085 00       		.byte	0
+ 1000 0086 00       		.byte	0
+ 1001 0087 0A       		.uleb128 0xa
+ 1002 0088 898201   		.uleb128 0x4109
+ 1003 008b 01       		.byte	0x1
+ 1004 008c 11       		.uleb128 0x11
+ 1005 008d 01       		.uleb128 0x1
+ 1006 008e 31       		.uleb128 0x31
+ 1007 008f 13       		.uleb128 0x13
+ 1008 0090 01       		.uleb128 0x1
+ 1009 0091 13       		.uleb128 0x13
+ 1010 0092 00       		.byte	0
+ 1011 0093 00       		.byte	0
+ 1012 0094 0B       		.uleb128 0xb
+ 1013 0095 8A8201   		.uleb128 0x410a
+ 1014 0098 00       		.byte	0
+ 1015 0099 02       		.uleb128 0x2
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 21
+
+
+ 1016 009a 18       		.uleb128 0x18
+ 1017 009b 9142     		.uleb128 0x2111
+ 1018 009d 18       		.uleb128 0x18
+ 1019 009e 00       		.byte	0
+ 1020 009f 00       		.byte	0
+ 1021 00a0 0C       		.uleb128 0xc
+ 1022 00a1 898201   		.uleb128 0x4109
+ 1023 00a4 01       		.byte	0x1
+ 1024 00a5 11       		.uleb128 0x11
+ 1025 00a6 01       		.uleb128 0x1
+ 1026 00a7 31       		.uleb128 0x31
+ 1027 00a8 13       		.uleb128 0x13
+ 1028 00a9 00       		.byte	0
+ 1029 00aa 00       		.byte	0
+ 1030 00ab 0D       		.uleb128 0xd
+ 1031 00ac 2E       		.uleb128 0x2e
+ 1032 00ad 01       		.byte	0x1
+ 1033 00ae 3F       		.uleb128 0x3f
+ 1034 00af 19       		.uleb128 0x19
+ 1035 00b0 03       		.uleb128 0x3
+ 1036 00b1 0E       		.uleb128 0xe
+ 1037 00b2 3A       		.uleb128 0x3a
+ 1038 00b3 0B       		.uleb128 0xb
+ 1039 00b4 3B       		.uleb128 0x3b
+ 1040 00b5 0B       		.uleb128 0xb
+ 1041 00b6 11       		.uleb128 0x11
+ 1042 00b7 01       		.uleb128 0x1
+ 1043 00b8 12       		.uleb128 0x12
+ 1044 00b9 06       		.uleb128 0x6
+ 1045 00ba 40       		.uleb128 0x40
+ 1046 00bb 18       		.uleb128 0x18
+ 1047 00bc 9742     		.uleb128 0x2117
+ 1048 00be 19       		.uleb128 0x19
+ 1049 00bf 01       		.uleb128 0x1
+ 1050 00c0 13       		.uleb128 0x13
+ 1051 00c1 00       		.byte	0
+ 1052 00c2 00       		.byte	0
+ 1053 00c3 0E       		.uleb128 0xe
+ 1054 00c4 34       		.uleb128 0x34
+ 1055 00c5 00       		.byte	0
+ 1056 00c6 03       		.uleb128 0x3
+ 1057 00c7 0E       		.uleb128 0xe
+ 1058 00c8 3A       		.uleb128 0x3a
+ 1059 00c9 0B       		.uleb128 0xb
+ 1060 00ca 3B       		.uleb128 0x3b
+ 1061 00cb 05       		.uleb128 0x5
+ 1062 00cc 49       		.uleb128 0x49
+ 1063 00cd 13       		.uleb128 0x13
+ 1064 00ce 3F       		.uleb128 0x3f
+ 1065 00cf 19       		.uleb128 0x19
+ 1066 00d0 3C       		.uleb128 0x3c
+ 1067 00d1 19       		.uleb128 0x19
+ 1068 00d2 00       		.byte	0
+ 1069 00d3 00       		.byte	0
+ 1070 00d4 0F       		.uleb128 0xf
+ 1071 00d5 34       		.uleb128 0x34
+ 1072 00d6 00       		.byte	0
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 22
+
+
+ 1073 00d7 03       		.uleb128 0x3
+ 1074 00d8 0E       		.uleb128 0xe
+ 1075 00d9 3A       		.uleb128 0x3a
+ 1076 00da 0B       		.uleb128 0xb
+ 1077 00db 3B       		.uleb128 0x3b
+ 1078 00dc 0B       		.uleb128 0xb
+ 1079 00dd 49       		.uleb128 0x49
+ 1080 00de 13       		.uleb128 0x13
+ 1081 00df 3F       		.uleb128 0x3f
+ 1082 00e0 19       		.uleb128 0x19
+ 1083 00e1 3C       		.uleb128 0x3c
+ 1084 00e2 19       		.uleb128 0x19
+ 1085 00e3 00       		.byte	0
+ 1086 00e4 00       		.byte	0
+ 1087 00e5 10       		.uleb128 0x10
+ 1088 00e6 34       		.uleb128 0x34
+ 1089 00e7 00       		.byte	0
+ 1090 00e8 03       		.uleb128 0x3
+ 1091 00e9 0E       		.uleb128 0xe
+ 1092 00ea 3A       		.uleb128 0x3a
+ 1093 00eb 0B       		.uleb128 0xb
+ 1094 00ec 3B       		.uleb128 0x3b
+ 1095 00ed 0B       		.uleb128 0xb
+ 1096 00ee 49       		.uleb128 0x49
+ 1097 00ef 13       		.uleb128 0x13
+ 1098 00f0 3F       		.uleb128 0x3f
+ 1099 00f1 19       		.uleb128 0x19
+ 1100 00f2 02       		.uleb128 0x2
+ 1101 00f3 18       		.uleb128 0x18
+ 1102 00f4 00       		.byte	0
+ 1103 00f5 00       		.byte	0
+ 1104 00f6 11       		.uleb128 0x11
+ 1105 00f7 2E       		.uleb128 0x2e
+ 1106 00f8 00       		.byte	0
+ 1107 00f9 3F       		.uleb128 0x3f
+ 1108 00fa 19       		.uleb128 0x19
+ 1109 00fb 3C       		.uleb128 0x3c
+ 1110 00fc 19       		.uleb128 0x19
+ 1111 00fd 6E       		.uleb128 0x6e
+ 1112 00fe 0E       		.uleb128 0xe
+ 1113 00ff 03       		.uleb128 0x3
+ 1114 0100 0E       		.uleb128 0xe
+ 1115 0101 3A       		.uleb128 0x3a
+ 1116 0102 0B       		.uleb128 0xb
+ 1117 0103 3B       		.uleb128 0x3b
+ 1118 0104 0B       		.uleb128 0xb
+ 1119 0105 00       		.byte	0
+ 1120 0106 00       		.byte	0
+ 1121 0107 00       		.byte	0
+ 1122              		.section	.debug_aranges,"",%progbits
+ 1123 0000 4C000000 		.4byte	0x4c
+ 1124 0004 0200     		.2byte	0x2
+ 1125 0006 00000000 		.4byte	.Ldebug_info0
+ 1126 000a 04       		.byte	0x4
+ 1127 000b 00       		.byte	0
+ 1128 000c 0000     		.2byte	0
+ 1129 000e 0000     		.2byte	0
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 23
+
+
+ 1130 0010 00000000 		.4byte	.LFB66
+ 1131 0014 14000000 		.4byte	.LFE66-.LFB66
+ 1132 0018 00000000 		.4byte	.LFB64
+ 1133 001c 4C000000 		.4byte	.LFE64-.LFB64
+ 1134 0020 00000000 		.4byte	.LFB68
+ 1135 0024 60000000 		.4byte	.LFE68-.LFB68
+ 1136 0028 00000000 		.4byte	.LFB63
+ 1137 002c 74000000 		.4byte	.LFE63-.LFB63
+ 1138 0030 00000000 		.4byte	.LFB65
+ 1139 0034 10000000 		.4byte	.LFE65-.LFB65
+ 1140 0038 00000000 		.4byte	.LFB67
+ 1141 003c 10000000 		.4byte	.LFE67-.LFB67
+ 1142 0040 00000000 		.4byte	.LFB69
+ 1143 0044 10000000 		.4byte	.LFE69-.LFB69
+ 1144 0048 00000000 		.4byte	0
+ 1145 004c 00000000 		.4byte	0
+ 1146              		.section	.debug_ranges,"",%progbits
+ 1147              	.Ldebug_ranges0:
+ 1148 0000 00000000 		.4byte	.LFB66
+ 1149 0004 14000000 		.4byte	.LFE66
+ 1150 0008 00000000 		.4byte	.LFB64
+ 1151 000c 4C000000 		.4byte	.LFE64
+ 1152 0010 00000000 		.4byte	.LFB68
+ 1153 0014 60000000 		.4byte	.LFE68
+ 1154 0018 00000000 		.4byte	.LFB63
+ 1155 001c 74000000 		.4byte	.LFE63
+ 1156 0020 00000000 		.4byte	.LFB65
+ 1157 0024 10000000 		.4byte	.LFE65
+ 1158 0028 00000000 		.4byte	.LFB67
+ 1159 002c 10000000 		.4byte	.LFE67
+ 1160 0030 00000000 		.4byte	.LFB69
+ 1161 0034 10000000 		.4byte	.LFE69
+ 1162 0038 00000000 		.4byte	0
+ 1163 003c 00000000 		.4byte	0
+ 1164              		.section	.debug_line,"",%progbits
+ 1165              	.Ldebug_line0:
+ 1166 0000 D6020000 		.section	.debug_str,"MS",%progbits,1
+ 1166      02002C02 
+ 1166      00000201 
+ 1166      FB0E0D00 
+ 1166      01010101 
+ 1167              	.LASF51:
+ 1168 0000 456E636F 		.ascii	"EncoderKnobISR_StartEx\000"
+ 1168      6465724B 
+ 1168      6E6F6249 
+ 1168      53525F53 
+ 1168      74617274 
+ 1169              	.LASF23:
+ 1170 0017 53746172 		.ascii	"StartEncoderKnobISR\000"
+ 1170      74456E63 
+ 1170      6F646572 
+ 1170      4B6E6F62 
+ 1170      49535200 
+ 1171              	.LASF52:
+ 1172 002b 54696D65 		.ascii	"TimerEncoderPressMeasureISR_StartEx\000"
+ 1172      72456E63 
+ 1172      6F646572 
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 24
+
+
+ 1172      50726573 
+ 1172      734D6561 
+ 1173              	.LASF4:
+ 1174 004f 5F5F7569 		.ascii	"__uint8_t\000"
+ 1174      6E74385F 
+ 1174      7400
+ 1175              	.LASF25:
+ 1176 0059 53746172 		.ascii	"StartTimer5sISR\000"
+ 1176      7454696D 
+ 1176      65723573 
+ 1176      49535200 
+ 1177              	.LASF36:
+ 1178 0069 50696E5F 		.ascii	"Pin_encoderKnob_Read\000"
+ 1178      656E636F 
+ 1178      6465724B 
+ 1178      6E6F625F 
+ 1178      52656164 
+ 1179              	.LASF33:
+ 1180 007e 54696D65 		.ascii	"Timer5s_Stop\000"
+ 1180      7235735F 
+ 1180      53746F70 
+ 1180      00
+ 1181              	.LASF42:
+ 1182 008b 54454135 		.ascii	"TEA5767_SetFrequency\000"
+ 1182      3736375F 
+ 1182      53657446 
+ 1182      72657175 
+ 1182      656E6379 
+ 1183              	.LASF5:
+ 1184 00a0 5F5F696E 		.ascii	"__int32_t\000"
+ 1184      7433325F 
+ 1184      7400
+ 1185              	.LASF50:
+ 1186 00aa 44697370 		.ascii	"DisplayDataChan\000"
+ 1186      6C617944 
+ 1186      61746143 
+ 1186      68616E00 
+ 1187              	.LASF22:
+ 1188 00ba 4368616E 		.ascii	"ChangeEncoder\000"
+ 1188      6765456E 
+ 1188      636F6465 
+ 1188      7200
+ 1189              	.LASF3:
+ 1190 00c8 73686F72 		.ascii	"short unsigned int\000"
+ 1190      7420756E 
+ 1190      7369676E 
+ 1190      65642069 
+ 1190      6E7400
+ 1191              	.LASF34:
+ 1192 00db 50696E5F 		.ascii	"Pin_LCD_Light_Write\000"
+ 1192      4C43445F 
+ 1192      4C696768 
+ 1192      745F5772 
+ 1192      69746500 
+ 1193              	.LASF57:
+ 1194 00ef 656E636F 		.ascii	"encoderPressKnobMeasure\000"
+ 1194      64657250 
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 25
+
+
+ 1194      72657373 
+ 1194      4B6E6F62 
+ 1194      4D656173 
+ 1195              	.LASF39:
+ 1196 0107 54696D65 		.ascii	"Timer5s_Start\000"
+ 1196      7235735F 
+ 1196      53746172 
+ 1196      7400
+ 1197              	.LASF49:
+ 1198 0115 45455052 		.ascii	"EEPROM_ReadChannelFreq\000"
+ 1198      4F4D5F52 
+ 1198      65616443 
+ 1198      68616E6E 
+ 1198      656C4672 
+ 1199              	.LASF27:
+ 1200 012c 63684672 		.ascii	"chFreq_H\000"
+ 1200      65715F48 
+ 1200      00
+ 1201              	.LASF12:
+ 1202 0135 696E7433 		.ascii	"int32_t\000"
+ 1202      325F7400 
+ 1203              	.LASF28:
+ 1204 013d 63684672 		.ascii	"chFreq_L\000"
+ 1204      65715F4C 
+ 1204      00
+ 1205              	.LASF14:
+ 1206 0146 666C6F61 		.ascii	"float\000"
+ 1206      7400
+ 1207              	.LASF55:
+ 1208 014c 656E636F 		.ascii	"encoder.c\000"
+ 1208      6465722E 
+ 1208      6300
+ 1209              	.LASF0:
+ 1210 0156 7369676E 		.ascii	"signed char\000"
+ 1210      65642063 
+ 1210      68617200 
+ 1211              	.LASF37:
+ 1212 0162 54696D65 		.ascii	"TimerEncoderPress_Start\000"
+ 1212      72456E63 
+ 1212      6F646572 
+ 1212      50726573 
+ 1212      735F5374 
+ 1213              	.LASF44:
+ 1214 017a 45455052 		.ascii	"EEPROM_ReadStoredChannelNumber\000"
+ 1214      4F4D5F52 
+ 1214      65616453 
+ 1214      746F7265 
+ 1214      64436861 
+ 1215              	.LASF1:
+ 1216 0199 756E7369 		.ascii	"unsigned char\000"
+ 1216      676E6564 
+ 1216      20636861 
+ 1216      7200
+ 1217              	.LASF54:
+ 1218 01a7 474E5520 		.ascii	"GNU C11 5.4.1 20160609 (release) [ARM/embedded-5-br"
+ 1218      43313120 
+ 1218      352E342E 
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 26
+
+
+ 1218      31203230 
+ 1218      31363036 
+ 1219 01da 616E6368 		.ascii	"anch revision 237715] -mcpu=cortex-m3 -mthumb -g -O"
+ 1219      20726576 
+ 1219      6973696F 
+ 1219      6E203233 
+ 1219      37373135 
+ 1220 020d 67202D66 		.ascii	"g -ffunction-sections -ffat-lto-objects\000"
+ 1220      66756E63 
+ 1220      74696F6E 
+ 1220      2D736563 
+ 1220      74696F6E 
+ 1221              	.LASF17:
+ 1222 0235 72656738 		.ascii	"reg8\000"
+ 1222      00
+ 1223              	.LASF7:
+ 1224 023a 6C6F6E67 		.ascii	"long unsigned int\000"
+ 1224      20756E73 
+ 1224      69676E65 
+ 1224      6420696E 
+ 1224      7400
+ 1225              	.LASF56:
+ 1226 024c 453A5C4D 		.ascii	"E:\\MyDOC\\MY_PROJECT\\Creator\\FMradio\\FMradio_03"
+ 1226      79444F43 
+ 1226      5C4D595F 
+ 1226      50524F4A 
+ 1226      4543545C 
+ 1227 027a 5F436861 		.ascii	"_CharLCD\\FM_CharLCD_01\\FM_Radio_Simple.cydsn\000"
+ 1227      724C4344 
+ 1227      5C464D5F 
+ 1227      43686172 
+ 1227      4C43445F 
+ 1228              	.LASF53:
+ 1229 02a7 54696D65 		.ascii	"Timer5sISR_StartEx\000"
+ 1229      72357349 
+ 1229      53525F53 
+ 1229      74617274 
+ 1229      457800
+ 1230              	.LASF26:
+ 1231 02ba 49544D5F 		.ascii	"ITM_RxBuffer\000"
+ 1231      52784275 
+ 1231      66666572 
+ 1231      00
+ 1232              	.LASF38:
+ 1233 02c7 54454135 		.ascii	"TEA5767_AutoSerchCh\000"
+ 1233      3736375F 
+ 1233      4175746F 
+ 1233      53657263 
+ 1233      68436800 
+ 1234              	.LASF15:
+ 1235 02db 646F7562 		.ascii	"double\000"
+ 1235      6C6500
+ 1236              	.LASF21:
+ 1237 02e2 54696D65 		.ascii	"Timer5sEvent\000"
+ 1237      72357345 
+ 1237      76656E74 
+ 1237      00
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 27
+
+
+ 1238              	.LASF47:
+ 1239 02ef 51756164 		.ascii	"QuadDec_GetCounter\000"
+ 1239      4465635F 
+ 1239      47657443 
+ 1239      6F756E74 
+ 1239      657200
+ 1240              	.LASF10:
+ 1241 0302 756E7369 		.ascii	"unsigned int\000"
+ 1241      676E6564 
+ 1241      20696E74 
+ 1241      00
+ 1242              	.LASF9:
+ 1243 030f 6C6F6E67 		.ascii	"long long unsigned int\000"
+ 1243      206C6F6E 
+ 1243      6720756E 
+ 1243      7369676E 
+ 1243      65642069 
+ 1244              	.LASF11:
+ 1245 0326 75696E74 		.ascii	"uint8_t\000"
+ 1245      385F7400 
+ 1246              	.LASF31:
+ 1247 032e 74696D65 		.ascii	"time_quantity\000"
+ 1247      5F717561 
+ 1247      6E746974 
+ 1247      7900
+ 1248              	.LASF35:
+ 1249 033c 4C43445F 		.ascii	"LCD_Wakeup\000"
+ 1249      57616B65 
+ 1249      757000
+ 1250              	.LASF40:
+ 1251 0347 50696E5F 		.ascii	"Pin_encoderKnob_ClearInterrupt\000"
+ 1251      656E636F 
+ 1251      6465724B 
+ 1251      6E6F625F 
+ 1251      436C6561 
+ 1252              	.LASF32:
+ 1253 0366 54696D65 		.ascii	"TimerEncoderPress_Stop\000"
+ 1253      72456E63 
+ 1253      6F646572 
+ 1253      50726573 
+ 1253      735F5374 
+ 1254              	.LASF29:
+ 1255 037d 63685F6E 		.ascii	"ch_num\000"
+ 1255      756D00
+ 1256              	.LASF45:
+ 1257 0384 45455052 		.ascii	"EEPROM_StoreCurrentChannelNumber\000"
+ 1257      4F4D5F53 
+ 1257      746F7265 
+ 1257      43757272 
+ 1257      656E7443 
+ 1258              	.LASF19:
+ 1259 03a5 73697A65 		.ascii	"sizetype\000"
+ 1259      74797065 
+ 1259      00
+ 1260              	.LASF8:
+ 1261 03ae 6C6F6E67 		.ascii	"long long int\000"
+ 1261      206C6F6E 
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 28
+
+
+ 1261      6720696E 
+ 1261      7400
+ 1262              	.LASF16:
+ 1263 03bc 63686172 		.ascii	"char\000"
+ 1263      00
+ 1264              	.LASF2:
+ 1265 03c1 73686F72 		.ascii	"short int\000"
+ 1265      7420696E 
+ 1265      7400
+ 1266              	.LASF13:
+ 1267 03cb 75696E74 		.ascii	"uint8\000"
+ 1267      3800
+ 1268              	.LASF48:
+ 1269 03d1 51756164 		.ascii	"QuadDec_SetCounter\000"
+ 1269      4465635F 
+ 1269      53657443 
+ 1269      6F756E74 
+ 1269      657200
+ 1270              	.LASF6:
+ 1271 03e4 6C6F6E67 		.ascii	"long int\000"
+ 1271      20696E74 
+ 1271      00
+ 1272              	.LASF43:
+ 1273 03ed 44697370 		.ascii	"DisplaySinalQuality\000"
+ 1273      6C617953 
+ 1273      696E616C 
+ 1273      5175616C 
+ 1273      69747900 
+ 1274              	.LASF18:
+ 1275 0401 6C6F6E67 		.ascii	"long double\000"
+ 1275      20646F75 
+ 1275      626C6500 
+ 1276              	.LASF46:
+ 1277 040d 4C43445F 		.ascii	"LCD_Sleep\000"
+ 1277      536C6565 
+ 1277      7000
+ 1278              	.LASF20:
+ 1279 0417 50726573 		.ascii	"PressMeasureTime\000"
+ 1279      734D6561 
+ 1279      73757265 
+ 1279      54696D65 
+ 1279      00
+ 1280              	.LASF24:
+ 1281 0428 53746172 		.ascii	"StartTimerEncoderPressKnobMeasureISR\000"
+ 1281      7454696D 
+ 1281      6572456E 
+ 1281      636F6465 
+ 1281      72507265 
+ 1282              	.LASF30:
+ 1283 044d 6C6F6E67 		.ascii	"longPressKnob\000"
+ 1283      50726573 
+ 1283      734B6E6F 
+ 1283      6200
+ 1284              	.LASF41:
+ 1285 045b 43794465 		.ascii	"CyDelay\000"
+ 1285      6C617900 
+ 1286              		.ident	"GCC: (GNU Tools for ARM Embedded Processors) 5.4.1 20160609 (release) [ARM/embedded-5-bran
+ARM GAS  C:\Users\R1\AppData\Local\Temp\cc6EQXgZ.s 			page 29
+
+

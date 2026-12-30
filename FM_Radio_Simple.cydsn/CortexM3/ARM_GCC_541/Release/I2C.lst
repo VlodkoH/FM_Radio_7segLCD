@@ -1,0 +1,1258 @@
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 1
+
+
+   1              		.syntax unified
+   2              		.cpu cortex-m3
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 4
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.thumb
+  14              		.syntax unified
+  15              		.file	"I2C.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.section	.text.I2C_Init,"ax",%progbits
+  20              		.align	1
+  21              		.global	I2C_Init
+  22              		.thumb
+  23              		.thumb_func
+  24              		.type	I2C_Init, %function
+  25              	I2C_Init:
+  26              	.LFB0:
+  27              		.file 1 "Generated_Source\\PSoC5\\I2C.c"
+   1:Generated_Source\PSoC5/I2C.c **** /*******************************************************************************
+   2:Generated_Source\PSoC5/I2C.c **** * File Name: I2C.c
+   3:Generated_Source\PSoC5/I2C.c **** * Version 3.50
+   4:Generated_Source\PSoC5/I2C.c **** *
+   5:Generated_Source\PSoC5/I2C.c **** * Description:
+   6:Generated_Source\PSoC5/I2C.c **** *  This file provides the source code of APIs for the I2C component.
+   7:Generated_Source\PSoC5/I2C.c **** *  The actual protocol and operation code resides in the interrupt service
+   8:Generated_Source\PSoC5/I2C.c **** *  routine file.
+   9:Generated_Source\PSoC5/I2C.c **** *
+  10:Generated_Source\PSoC5/I2C.c **** *******************************************************************************
+  11:Generated_Source\PSoC5/I2C.c **** * Copyright 2008-2015, Cypress Semiconductor Corporation. All rights reserved.
+  12:Generated_Source\PSoC5/I2C.c **** * You may use this file only in accordance with the license, terms, conditions,
+  13:Generated_Source\PSoC5/I2C.c **** * disclaimers, and limitations in the end user license agreement accompanying
+  14:Generated_Source\PSoC5/I2C.c **** * the software package with which this file was provided.
+  15:Generated_Source\PSoC5/I2C.c **** *******************************************************************************/
+  16:Generated_Source\PSoC5/I2C.c **** 
+  17:Generated_Source\PSoC5/I2C.c **** #include "I2C_PVT.h"
+  18:Generated_Source\PSoC5/I2C.c **** 
+  19:Generated_Source\PSoC5/I2C.c **** 
+  20:Generated_Source\PSoC5/I2C.c **** /**********************************
+  21:Generated_Source\PSoC5/I2C.c **** *      System variables
+  22:Generated_Source\PSoC5/I2C.c **** **********************************/
+  23:Generated_Source\PSoC5/I2C.c **** 
+  24:Generated_Source\PSoC5/I2C.c **** uint8 I2C_initVar = 0u; /* Defines if component was initialized */
+  25:Generated_Source\PSoC5/I2C.c **** 
+  26:Generated_Source\PSoC5/I2C.c **** volatile uint8 I2C_state;  /* Current state of I2C FSM */
+  27:Generated_Source\PSoC5/I2C.c **** 
+  28:Generated_Source\PSoC5/I2C.c **** 
+  29:Generated_Source\PSoC5/I2C.c **** /*******************************************************************************
+  30:Generated_Source\PSoC5/I2C.c **** * Function Name: I2C_Init
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 2
+
+
+  31:Generated_Source\PSoC5/I2C.c **** ********************************************************************************
+  32:Generated_Source\PSoC5/I2C.c **** *
+  33:Generated_Source\PSoC5/I2C.c **** * Summary:
+  34:Generated_Source\PSoC5/I2C.c **** *  Initializes I2C registers with initial values provided from customizer.
+  35:Generated_Source\PSoC5/I2C.c **** *
+  36:Generated_Source\PSoC5/I2C.c **** * Parameters:
+  37:Generated_Source\PSoC5/I2C.c **** *  None.
+  38:Generated_Source\PSoC5/I2C.c **** *
+  39:Generated_Source\PSoC5/I2C.c **** * Return:
+  40:Generated_Source\PSoC5/I2C.c **** *  None.
+  41:Generated_Source\PSoC5/I2C.c **** *
+  42:Generated_Source\PSoC5/I2C.c **** * Global variables:
+  43:Generated_Source\PSoC5/I2C.c **** *  None.
+  44:Generated_Source\PSoC5/I2C.c **** *
+  45:Generated_Source\PSoC5/I2C.c **** * Reentrant:
+  46:Generated_Source\PSoC5/I2C.c **** *  No.
+  47:Generated_Source\PSoC5/I2C.c **** *
+  48:Generated_Source\PSoC5/I2C.c **** *******************************************************************************/
+  49:Generated_Source\PSoC5/I2C.c **** void I2C_Init(void) 
+  50:Generated_Source\PSoC5/I2C.c **** {
+  28              		.loc 1 50 0
+  29              		.cfi_startproc
+  30              		@ args = 0, pretend = 0, frame = 0
+  31              		@ frame_needed = 0, uses_anonymous_args = 0
+  51:Generated_Source\PSoC5/I2C.c **** #if (I2C_FF_IMPLEMENTED)
+  52:Generated_Source\PSoC5/I2C.c ****     /* Configure fixed function block */
+  53:Generated_Source\PSoC5/I2C.c ****     I2C_CFG_REG  = I2C_DEFAULT_CFG;
+  54:Generated_Source\PSoC5/I2C.c ****     I2C_XCFG_REG = I2C_DEFAULT_XCFG;
+  55:Generated_Source\PSoC5/I2C.c ****     I2C_ADDR_REG = I2C_DEFAULT_ADDR;
+  56:Generated_Source\PSoC5/I2C.c ****     I2C_CLKDIV1_REG = LO8(I2C_DEFAULT_DIVIDE_FACTOR);
+  57:Generated_Source\PSoC5/I2C.c ****     I2C_CLKDIV2_REG = HI8(I2C_DEFAULT_DIVIDE_FACTOR);
+  58:Generated_Source\PSoC5/I2C.c **** 
+  59:Generated_Source\PSoC5/I2C.c **** #else
+  60:Generated_Source\PSoC5/I2C.c ****     uint8 intState;
+  61:Generated_Source\PSoC5/I2C.c **** 
+  62:Generated_Source\PSoC5/I2C.c ****     /* Configure control and interrupt sources */
+  63:Generated_Source\PSoC5/I2C.c ****     I2C_CFG_REG      = I2C_DEFAULT_CFG;
+  32              		.loc 1 63 0
+  33 0000 144B     		ldr	r3, .L2
+  50:Generated_Source\PSoC5/I2C.c **** #if (I2C_FF_IMPLEMENTED)
+  34              		.loc 1 50 0
+  35 0002 10B5     		push	{r4, lr}
+  36              		.cfi_def_cfa_offset 8
+  37              		.cfi_offset 4, -8
+  38              		.cfi_offset 14, -4
+  64:Generated_Source\PSoC5/I2C.c ****     I2C_INT_MASK_REG = I2C_DEFAULT_INT_MASK;
+  39              		.loc 1 64 0
+  40 0004 0122     		movs	r2, #1
+  63:Generated_Source\PSoC5/I2C.c ****     I2C_INT_MASK_REG = I2C_DEFAULT_INT_MASK;
+  41              		.loc 1 63 0
+  42 0006 0024     		movs	r4, #0
+  43 0008 1C70     		strb	r4, [r3]
+  44              		.loc 1 64 0
+  45 000a DA71     		strb	r2, [r3, #7]
+  65:Generated_Source\PSoC5/I2C.c **** 
+  66:Generated_Source\PSoC5/I2C.c ****     /* Enable interrupt generation in status */
+  67:Generated_Source\PSoC5/I2C.c ****     intState = CyEnterCriticalSection();
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 3
+
+
+  46              		.loc 1 67 0
+  47 000c FFF7FEFF 		bl	CyEnterCriticalSection
+  48              	.LVL0:
+  68:Generated_Source\PSoC5/I2C.c ****     I2C_INT_ENABLE_REG |= I2C_INTR_ENABLE;
+  49              		.loc 1 68 0
+  50 0010 114A     		ldr	r2, .L2+4
+  51 0012 1378     		ldrb	r3, [r2]	@ zero_extendqisi2
+  52 0014 43F01003 		orr	r3, r3, #16
+  53 0018 1370     		strb	r3, [r2]
+  69:Generated_Source\PSoC5/I2C.c ****     CyExitCriticalSection(intState);
+  54              		.loc 1 69 0
+  55 001a FFF7FEFF 		bl	CyExitCriticalSection
+  56              	.LVL1:
+  70:Generated_Source\PSoC5/I2C.c **** 
+  71:Generated_Source\PSoC5/I2C.c ****     /* Configure bit counter */
+  72:Generated_Source\PSoC5/I2C.c ****     #if (I2C_MODE_SLAVE_ENABLED)
+  73:Generated_Source\PSoC5/I2C.c ****         I2C_PERIOD_REG = I2C_DEFAULT_PERIOD;
+  74:Generated_Source\PSoC5/I2C.c ****     #endif  /* (I2C_MODE_SLAVE_ENABLED) */
+  75:Generated_Source\PSoC5/I2C.c **** 
+  76:Generated_Source\PSoC5/I2C.c ****     /* Configure clock generator */
+  77:Generated_Source\PSoC5/I2C.c ****     #if (I2C_MODE_MASTER_ENABLED)
+  78:Generated_Source\PSoC5/I2C.c ****         I2C_MCLK_PRD_REG = I2C_DEFAULT_MCLK_PRD;
+  57              		.loc 1 78 0
+  58 001e 0F4B     		ldr	r3, .L2+8
+  59 0020 0F22     		movs	r2, #15
+  60 0022 1A70     		strb	r2, [r3]
+  79:Generated_Source\PSoC5/I2C.c ****         I2C_MCLK_CMP_REG = I2C_DEFAULT_MCLK_CMP;
+  61              		.loc 1 79 0
+  62 0024 0E4A     		ldr	r2, .L2+12
+  63 0026 0823     		movs	r3, #8
+  64 0028 1370     		strb	r3, [r2]
+  80:Generated_Source\PSoC5/I2C.c ****     #endif /* (I2C_MODE_MASTER_ENABLED) */
+  81:Generated_Source\PSoC5/I2C.c **** #endif /* (I2C_FF_IMPLEMENTED) */
+  82:Generated_Source\PSoC5/I2C.c **** 
+  83:Generated_Source\PSoC5/I2C.c **** #if (I2C_TIMEOUT_ENABLED)
+  84:Generated_Source\PSoC5/I2C.c ****     I2C_TimeoutInit();
+  85:Generated_Source\PSoC5/I2C.c **** #endif /* (I2C_TIMEOUT_ENABLED) */
+  86:Generated_Source\PSoC5/I2C.c **** 
+  87:Generated_Source\PSoC5/I2C.c ****     /* Configure internal interrupt */
+  88:Generated_Source\PSoC5/I2C.c ****     CyIntDisable    (I2C_ISR_NUMBER);
+  65              		.loc 1 88 0
+  66 002a 0E4A     		ldr	r2, .L2+16
+  89:Generated_Source\PSoC5/I2C.c ****     CyIntSetPriority(I2C_ISR_NUMBER, I2C_ISR_PRIORITY);
+  67              		.loc 1 89 0
+  68 002c 2146     		mov	r1, r4
+  88:Generated_Source\PSoC5/I2C.c ****     CyIntSetPriority(I2C_ISR_NUMBER, I2C_ISR_PRIORITY);
+  69              		.loc 1 88 0
+  70 002e 1360     		str	r3, [r2]
+  71              		.loc 1 89 0
+  72 0030 0320     		movs	r0, #3
+  73 0032 FFF7FEFF 		bl	CyIntSetPriority
+  74              	.LVL2:
+  90:Generated_Source\PSoC5/I2C.c ****     #if (I2C_INTERN_I2C_INTR_HANDLER)
+  91:Generated_Source\PSoC5/I2C.c ****         (void) CyIntSetVector(I2C_ISR_NUMBER, &I2C_ISR);
+  75              		.loc 1 91 0
+  76 0036 0C49     		ldr	r1, .L2+20
+  77 0038 0320     		movs	r0, #3
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 4
+
+
+  78 003a FFF7FEFF 		bl	CyIntSetVector
+  79              	.LVL3:
+  92:Generated_Source\PSoC5/I2C.c ****     #endif /* (I2C_INTERN_I2C_INTR_HANDLER) */
+  93:Generated_Source\PSoC5/I2C.c **** 
+  94:Generated_Source\PSoC5/I2C.c ****     /* Set FSM to default state */
+  95:Generated_Source\PSoC5/I2C.c ****     I2C_state = I2C_SM_IDLE;
+  80              		.loc 1 95 0
+  81 003e 0B4B     		ldr	r3, .L2+24
+  82 0040 1022     		movs	r2, #16
+  83 0042 1A70     		strb	r2, [r3]
+  96:Generated_Source\PSoC5/I2C.c **** 
+  97:Generated_Source\PSoC5/I2C.c **** #if (I2C_MODE_SLAVE_ENABLED)
+  98:Generated_Source\PSoC5/I2C.c ****     /* Clear status and buffers index */
+  99:Generated_Source\PSoC5/I2C.c ****     I2C_slStatus = 0u;
+ 100:Generated_Source\PSoC5/I2C.c ****     I2C_slRdBufIndex = 0u;
+ 101:Generated_Source\PSoC5/I2C.c ****     I2C_slWrBufIndex = 0u;
+ 102:Generated_Source\PSoC5/I2C.c **** 
+ 103:Generated_Source\PSoC5/I2C.c ****     /* Configure matched address */
+ 104:Generated_Source\PSoC5/I2C.c ****     I2C_SlaveSetAddress(I2C_DEFAULT_ADDR);
+ 105:Generated_Source\PSoC5/I2C.c **** #endif /* (I2C_MODE_SLAVE_ENABLED) */
+ 106:Generated_Source\PSoC5/I2C.c **** 
+ 107:Generated_Source\PSoC5/I2C.c **** #if (I2C_MODE_MASTER_ENABLED)
+ 108:Generated_Source\PSoC5/I2C.c ****     /* Clear status and buffers index */
+ 109:Generated_Source\PSoC5/I2C.c ****     I2C_mstrStatus = 0u;
+  84              		.loc 1 109 0
+  85 0044 0A4B     		ldr	r3, .L2+28
+  86 0046 1C70     		strb	r4, [r3]
+ 110:Generated_Source\PSoC5/I2C.c ****     I2C_mstrRdBufIndex = 0u;
+  87              		.loc 1 110 0
+  88 0048 0A4B     		ldr	r3, .L2+32
+  89 004a 1C70     		strb	r4, [r3]
+ 111:Generated_Source\PSoC5/I2C.c ****     I2C_mstrWrBufIndex = 0u;
+  90              		.loc 1 111 0
+  91 004c 0A4B     		ldr	r3, .L2+36
+  92 004e 1C70     		strb	r4, [r3]
+  93 0050 10BD     		pop	{r4, pc}
+  94              	.L3:
+  95 0052 00BF     		.align	2
+  96              	.L2:
+  97 0054 7D640040 		.word	1073767549
+  98 0058 94640040 		.word	1073767572
+  99 005c 24650040 		.word	1073767716
+ 100 0060 34650040 		.word	1073767732
+ 101 0064 80E100E0 		.word	-536813184
+ 102 0068 00000000 		.word	I2C_ISR
+ 103 006c 00000000 		.word	I2C_state
+ 104 0070 00000000 		.word	I2C_mstrStatus
+ 105 0074 00000000 		.word	I2C_mstrRdBufIndex
+ 106 0078 00000000 		.word	I2C_mstrWrBufIndex
+ 107              		.cfi_endproc
+ 108              	.LFE0:
+ 109              		.size	I2C_Init, .-I2C_Init
+ 110              		.section	.text.I2C_Enable,"ax",%progbits
+ 111              		.align	1
+ 112              		.global	I2C_Enable
+ 113              		.thumb
+ 114              		.thumb_func
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 5
+
+
+ 115              		.type	I2C_Enable, %function
+ 116              	I2C_Enable:
+ 117              	.LFB1:
+ 112:Generated_Source\PSoC5/I2C.c **** #endif /* (I2C_MODE_MASTER_ENABLED) */
+ 113:Generated_Source\PSoC5/I2C.c **** }
+ 114:Generated_Source\PSoC5/I2C.c **** 
+ 115:Generated_Source\PSoC5/I2C.c **** 
+ 116:Generated_Source\PSoC5/I2C.c **** /*******************************************************************************
+ 117:Generated_Source\PSoC5/I2C.c **** * Function Name: I2C_Enable
+ 118:Generated_Source\PSoC5/I2C.c **** ********************************************************************************
+ 119:Generated_Source\PSoC5/I2C.c **** *
+ 120:Generated_Source\PSoC5/I2C.c **** * Summary:
+ 121:Generated_Source\PSoC5/I2C.c **** *  Enables I2C operations.
+ 122:Generated_Source\PSoC5/I2C.c **** *
+ 123:Generated_Source\PSoC5/I2C.c **** * Parameters:
+ 124:Generated_Source\PSoC5/I2C.c **** *  None.
+ 125:Generated_Source\PSoC5/I2C.c **** *
+ 126:Generated_Source\PSoC5/I2C.c **** * Return:
+ 127:Generated_Source\PSoC5/I2C.c **** *  None.
+ 128:Generated_Source\PSoC5/I2C.c **** *
+ 129:Generated_Source\PSoC5/I2C.c **** * Global variables:
+ 130:Generated_Source\PSoC5/I2C.c **** *  None.
+ 131:Generated_Source\PSoC5/I2C.c **** *
+ 132:Generated_Source\PSoC5/I2C.c **** *******************************************************************************/
+ 133:Generated_Source\PSoC5/I2C.c **** void I2C_Enable(void) 
+ 134:Generated_Source\PSoC5/I2C.c **** {
+ 118              		.loc 1 134 0
+ 119              		.cfi_startproc
+ 120              		@ args = 0, pretend = 0, frame = 0
+ 121              		@ frame_needed = 0, uses_anonymous_args = 0
+ 122              		@ link register save eliminated.
+ 135:Generated_Source\PSoC5/I2C.c **** #if (I2C_FF_IMPLEMENTED)
+ 136:Generated_Source\PSoC5/I2C.c ****     uint8 intState;
+ 137:Generated_Source\PSoC5/I2C.c **** 
+ 138:Generated_Source\PSoC5/I2C.c ****     /* Enable power to block */
+ 139:Generated_Source\PSoC5/I2C.c ****     intState = CyEnterCriticalSection();
+ 140:Generated_Source\PSoC5/I2C.c ****     I2C_ACT_PWRMGR_REG  |= I2C_ACT_PWR_EN;
+ 141:Generated_Source\PSoC5/I2C.c ****     I2C_STBY_PWRMGR_REG |= I2C_STBY_PWR_EN;
+ 142:Generated_Source\PSoC5/I2C.c ****     CyExitCriticalSection(intState);
+ 143:Generated_Source\PSoC5/I2C.c **** #else
+ 144:Generated_Source\PSoC5/I2C.c ****     #if (I2C_MODE_SLAVE_ENABLED)
+ 145:Generated_Source\PSoC5/I2C.c ****         /* Enable bit counter */
+ 146:Generated_Source\PSoC5/I2C.c ****         uint8 intState = CyEnterCriticalSection();
+ 147:Generated_Source\PSoC5/I2C.c ****         I2C_COUNTER_AUX_CTL_REG |= I2C_CNT7_ENABLE;
+ 148:Generated_Source\PSoC5/I2C.c ****         CyExitCriticalSection(intState);
+ 149:Generated_Source\PSoC5/I2C.c ****     #endif /* (I2C_MODE_SLAVE_ENABLED) */
+ 150:Generated_Source\PSoC5/I2C.c **** 
+ 151:Generated_Source\PSoC5/I2C.c ****     /* Enable slave or master bits */
+ 152:Generated_Source\PSoC5/I2C.c ****     I2C_CFG_REG |= I2C_ENABLE_MS;
+ 123              		.loc 1 152 0
+ 124 0000 024A     		ldr	r2, .L5
+ 125 0002 1378     		ldrb	r3, [r2]	@ zero_extendqisi2
+ 126 0004 43F00203 		orr	r3, r3, #2
+ 127 0008 1370     		strb	r3, [r2]
+ 128 000a 7047     		bx	lr
+ 129              	.L6:
+ 130              		.align	2
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 6
+
+
+ 131              	.L5:
+ 132 000c 7D640040 		.word	1073767549
+ 133              		.cfi_endproc
+ 134              	.LFE1:
+ 135              		.size	I2C_Enable, .-I2C_Enable
+ 136              		.section	.text.I2C_Start,"ax",%progbits
+ 137              		.align	1
+ 138              		.global	I2C_Start
+ 139              		.thumb
+ 140              		.thumb_func
+ 141              		.type	I2C_Start, %function
+ 142              	I2C_Start:
+ 143              	.LFB2:
+ 153:Generated_Source\PSoC5/I2C.c **** #endif /* (I2C_FF_IMPLEMENTED) */
+ 154:Generated_Source\PSoC5/I2C.c **** 
+ 155:Generated_Source\PSoC5/I2C.c **** #if (I2C_TIMEOUT_ENABLED)
+ 156:Generated_Source\PSoC5/I2C.c ****     I2C_TimeoutEnable();
+ 157:Generated_Source\PSoC5/I2C.c **** #endif /* (I2C_TIMEOUT_ENABLED) */
+ 158:Generated_Source\PSoC5/I2C.c **** }
+ 159:Generated_Source\PSoC5/I2C.c **** 
+ 160:Generated_Source\PSoC5/I2C.c **** 
+ 161:Generated_Source\PSoC5/I2C.c **** /*******************************************************************************
+ 162:Generated_Source\PSoC5/I2C.c **** * Function Name: I2C_Start
+ 163:Generated_Source\PSoC5/I2C.c **** ********************************************************************************
+ 164:Generated_Source\PSoC5/I2C.c **** *
+ 165:Generated_Source\PSoC5/I2C.c **** * Summary:
+ 166:Generated_Source\PSoC5/I2C.c **** *  Starts the I2C hardware. Enables Active mode power template bits or clock
+ 167:Generated_Source\PSoC5/I2C.c **** *  gating as appropriate. It is required to be executed before I2C bus
+ 168:Generated_Source\PSoC5/I2C.c **** *  operation.
+ 169:Generated_Source\PSoC5/I2C.c **** *
+ 170:Generated_Source\PSoC5/I2C.c **** * Parameters:
+ 171:Generated_Source\PSoC5/I2C.c **** *  None.
+ 172:Generated_Source\PSoC5/I2C.c **** *
+ 173:Generated_Source\PSoC5/I2C.c **** * Return:
+ 174:Generated_Source\PSoC5/I2C.c **** *  None.
+ 175:Generated_Source\PSoC5/I2C.c **** *
+ 176:Generated_Source\PSoC5/I2C.c **** * Side Effects:
+ 177:Generated_Source\PSoC5/I2C.c **** *  This component automatically enables its interrupt.  If I2C is enabled !
+ 178:Generated_Source\PSoC5/I2C.c **** *  without the interrupt enabled, it can lock up the I2C bus.
+ 179:Generated_Source\PSoC5/I2C.c **** *
+ 180:Generated_Source\PSoC5/I2C.c **** * Global variables:
+ 181:Generated_Source\PSoC5/I2C.c **** *  I2C_initVar - This variable is used to check the initial
+ 182:Generated_Source\PSoC5/I2C.c **** *                             configuration, modified on the first
+ 183:Generated_Source\PSoC5/I2C.c **** *                             function call.
+ 184:Generated_Source\PSoC5/I2C.c **** *
+ 185:Generated_Source\PSoC5/I2C.c **** * Reentrant:
+ 186:Generated_Source\PSoC5/I2C.c **** *  No.
+ 187:Generated_Source\PSoC5/I2C.c **** *
+ 188:Generated_Source\PSoC5/I2C.c **** *******************************************************************************/
+ 189:Generated_Source\PSoC5/I2C.c **** void I2C_Start(void) 
+ 190:Generated_Source\PSoC5/I2C.c **** {
+ 144              		.loc 1 190 0
+ 145              		.cfi_startproc
+ 146              		@ args = 0, pretend = 0, frame = 0
+ 147              		@ frame_needed = 0, uses_anonymous_args = 0
+ 148 0000 10B5     		push	{r4, lr}
+ 149              		.cfi_def_cfa_offset 8
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 7
+
+
+ 150              		.cfi_offset 4, -8
+ 151              		.cfi_offset 14, -4
+ 191:Generated_Source\PSoC5/I2C.c ****     if (0u == I2C_initVar)
+ 152              		.loc 1 191 0
+ 153 0002 064C     		ldr	r4, .L10
+ 154 0004 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
+ 155 0006 1BB9     		cbnz	r3, .L8
+ 192:Generated_Source\PSoC5/I2C.c ****     {
+ 193:Generated_Source\PSoC5/I2C.c ****         I2C_Init();
+ 156              		.loc 1 193 0
+ 157 0008 FFF7FEFF 		bl	I2C_Init
+ 158              	.LVL4:
+ 194:Generated_Source\PSoC5/I2C.c ****         I2C_initVar = 1u; /* Component initialized */
+ 159              		.loc 1 194 0
+ 160 000c 0123     		movs	r3, #1
+ 161 000e 2370     		strb	r3, [r4]
+ 162              	.L8:
+ 195:Generated_Source\PSoC5/I2C.c ****     }
+ 196:Generated_Source\PSoC5/I2C.c **** 
+ 197:Generated_Source\PSoC5/I2C.c ****     I2C_Enable();
+ 163              		.loc 1 197 0
+ 164 0010 FFF7FEFF 		bl	I2C_Enable
+ 165              	.LVL5:
+ 198:Generated_Source\PSoC5/I2C.c ****     I2C_EnableInt();
+ 166              		.loc 1 198 0
+ 167 0014 024B     		ldr	r3, .L10+4
+ 168 0016 0822     		movs	r2, #8
+ 169 0018 1A60     		str	r2, [r3]
+ 170 001a 10BD     		pop	{r4, pc}
+ 171              	.L11:
+ 172              		.align	2
+ 173              	.L10:
+ 174 001c 00000000 		.word	.LANCHOR0
+ 175 0020 00E100E0 		.word	-536813312
+ 176              		.cfi_endproc
+ 177              	.LFE2:
+ 178              		.size	I2C_Start, .-I2C_Start
+ 179              		.section	.text.I2C_Stop,"ax",%progbits
+ 180              		.align	1
+ 181              		.global	I2C_Stop
+ 182              		.thumb
+ 183              		.thumb_func
+ 184              		.type	I2C_Stop, %function
+ 185              	I2C_Stop:
+ 186              	.LFB3:
+ 199:Generated_Source\PSoC5/I2C.c **** }
+ 200:Generated_Source\PSoC5/I2C.c **** 
+ 201:Generated_Source\PSoC5/I2C.c **** 
+ 202:Generated_Source\PSoC5/I2C.c **** /*******************************************************************************
+ 203:Generated_Source\PSoC5/I2C.c **** * Function Name: I2C_Stop
+ 204:Generated_Source\PSoC5/I2C.c **** ********************************************************************************
+ 205:Generated_Source\PSoC5/I2C.c **** *
+ 206:Generated_Source\PSoC5/I2C.c **** * Summary:
+ 207:Generated_Source\PSoC5/I2C.c **** *  Disables I2C hardware and disables I2C interrupt. Disables Active mode power
+ 208:Generated_Source\PSoC5/I2C.c **** *  template bits or clock gating as appropriate.
+ 209:Generated_Source\PSoC5/I2C.c **** *
+ 210:Generated_Source\PSoC5/I2C.c **** * Parameters:
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 8
+
+
+ 211:Generated_Source\PSoC5/I2C.c **** *  None.
+ 212:Generated_Source\PSoC5/I2C.c **** *
+ 213:Generated_Source\PSoC5/I2C.c **** * Return:
+ 214:Generated_Source\PSoC5/I2C.c **** *  None.
+ 215:Generated_Source\PSoC5/I2C.c **** *
+ 216:Generated_Source\PSoC5/I2C.c **** *******************************************************************************/
+ 217:Generated_Source\PSoC5/I2C.c **** void I2C_Stop(void) 
+ 218:Generated_Source\PSoC5/I2C.c **** {
+ 187              		.loc 1 218 0
+ 188              		.cfi_startproc
+ 189              		@ args = 0, pretend = 0, frame = 0
+ 190              		@ frame_needed = 0, uses_anonymous_args = 0
+ 191              		@ link register save eliminated.
+ 219:Generated_Source\PSoC5/I2C.c ****     I2C_DisableInt();
+ 192              		.loc 1 219 0
+ 193 0000 094B     		ldr	r3, .L13
+ 220:Generated_Source\PSoC5/I2C.c **** 
+ 221:Generated_Source\PSoC5/I2C.c **** #if (I2C_TIMEOUT_ENABLED)
+ 222:Generated_Source\PSoC5/I2C.c ****     I2C_TimeoutStop();
+ 223:Generated_Source\PSoC5/I2C.c **** #endif  /* End (I2C_TIMEOUT_ENABLED) */
+ 224:Generated_Source\PSoC5/I2C.c **** 
+ 225:Generated_Source\PSoC5/I2C.c **** #if (I2C_FF_IMPLEMENTED)
+ 226:Generated_Source\PSoC5/I2C.c ****     {
+ 227:Generated_Source\PSoC5/I2C.c ****         uint8 intState;
+ 228:Generated_Source\PSoC5/I2C.c ****         uint16 blockResetCycles;
+ 229:Generated_Source\PSoC5/I2C.c **** 
+ 230:Generated_Source\PSoC5/I2C.c ****         /* Store registers effected by block disable */
+ 231:Generated_Source\PSoC5/I2C.c ****         I2C_backup.addr    = I2C_ADDR_REG;
+ 232:Generated_Source\PSoC5/I2C.c ****         I2C_backup.clkDiv1 = I2C_CLKDIV1_REG;
+ 233:Generated_Source\PSoC5/I2C.c ****         I2C_backup.clkDiv2 = I2C_CLKDIV2_REG;
+ 234:Generated_Source\PSoC5/I2C.c **** 
+ 235:Generated_Source\PSoC5/I2C.c ****         /* Calculate number of cycles to reset block */
+ 236:Generated_Source\PSoC5/I2C.c ****         blockResetCycles = ((uint16) ((uint16) I2C_CLKDIV2_REG << 8u) | I2C_CLKDIV1_REG) + 1u;
+ 237:Generated_Source\PSoC5/I2C.c **** 
+ 238:Generated_Source\PSoC5/I2C.c ****         /* Disable block */
+ 239:Generated_Source\PSoC5/I2C.c ****         I2C_CFG_REG &= (uint8) ~I2C_CFG_EN_SLAVE;
+ 240:Generated_Source\PSoC5/I2C.c ****         /* Wait for block reset before disable power */
+ 241:Generated_Source\PSoC5/I2C.c ****         CyDelayCycles((uint32) blockResetCycles);
+ 242:Generated_Source\PSoC5/I2C.c **** 
+ 243:Generated_Source\PSoC5/I2C.c ****         /* Disable power to block */
+ 244:Generated_Source\PSoC5/I2C.c ****         intState = CyEnterCriticalSection();
+ 245:Generated_Source\PSoC5/I2C.c ****         I2C_ACT_PWRMGR_REG  &= (uint8) ~I2C_ACT_PWR_EN;
+ 246:Generated_Source\PSoC5/I2C.c ****         I2C_STBY_PWRMGR_REG &= (uint8) ~I2C_STBY_PWR_EN;
+ 247:Generated_Source\PSoC5/I2C.c ****         CyExitCriticalSection(intState);
+ 248:Generated_Source\PSoC5/I2C.c **** 
+ 249:Generated_Source\PSoC5/I2C.c ****         /* Enable block */
+ 250:Generated_Source\PSoC5/I2C.c ****         I2C_CFG_REG |= (uint8) I2C_ENABLE_MS;
+ 251:Generated_Source\PSoC5/I2C.c **** 
+ 252:Generated_Source\PSoC5/I2C.c ****         /* Restore registers effected by block disable. Ticket ID#198004 */
+ 253:Generated_Source\PSoC5/I2C.c ****         I2C_ADDR_REG    = I2C_backup.addr;
+ 254:Generated_Source\PSoC5/I2C.c ****         I2C_ADDR_REG    = I2C_backup.addr;
+ 255:Generated_Source\PSoC5/I2C.c ****         I2C_CLKDIV1_REG = I2C_backup.clkDiv1;
+ 256:Generated_Source\PSoC5/I2C.c ****         I2C_CLKDIV2_REG = I2C_backup.clkDiv2;
+ 257:Generated_Source\PSoC5/I2C.c ****     }
+ 258:Generated_Source\PSoC5/I2C.c **** #else
+ 259:Generated_Source\PSoC5/I2C.c **** 
+ 260:Generated_Source\PSoC5/I2C.c ****     /* Disable slave or master bits */
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 9
+
+
+ 261:Generated_Source\PSoC5/I2C.c ****     I2C_CFG_REG &= (uint8) ~I2C_ENABLE_MS;
+ 194              		.loc 1 261 0
+ 195 0002 0A49     		ldr	r1, .L13+4
+ 219:Generated_Source\PSoC5/I2C.c ****     I2C_DisableInt();
+ 196              		.loc 1 219 0
+ 197 0004 0822     		movs	r2, #8
+ 198 0006 1A60     		str	r2, [r3]
+ 199              		.loc 1 261 0
+ 200 0008 0B78     		ldrb	r3, [r1]	@ zero_extendqisi2
+ 201 000a 03F0FD03 		and	r3, r3, #253
+ 202 000e 0B70     		strb	r3, [r1]
+ 262:Generated_Source\PSoC5/I2C.c **** 
+ 263:Generated_Source\PSoC5/I2C.c **** #if (I2C_MODE_SLAVE_ENABLED)
+ 264:Generated_Source\PSoC5/I2C.c ****     {
+ 265:Generated_Source\PSoC5/I2C.c ****         /* Disable bit counter */
+ 266:Generated_Source\PSoC5/I2C.c ****         uint8 intState = CyEnterCriticalSection();
+ 267:Generated_Source\PSoC5/I2C.c ****         I2C_COUNTER_AUX_CTL_REG &= (uint8) ~I2C_CNT7_ENABLE;
+ 268:Generated_Source\PSoC5/I2C.c ****         CyExitCriticalSection(intState);
+ 269:Generated_Source\PSoC5/I2C.c ****     }
+ 270:Generated_Source\PSoC5/I2C.c **** #endif /* (I2C_MODE_SLAVE_ENABLED) */
+ 271:Generated_Source\PSoC5/I2C.c **** 
+ 272:Generated_Source\PSoC5/I2C.c ****     /* Clear interrupt source register */
+ 273:Generated_Source\PSoC5/I2C.c ****     (void) I2C_CSR_REG;
+ 203              		.loc 1 273 0
+ 204 0010 074B     		ldr	r3, .L13+8
+ 205 0012 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 274:Generated_Source\PSoC5/I2C.c **** #endif /* (I2C_FF_IMPLEMENTED) */
+ 275:Generated_Source\PSoC5/I2C.c **** 
+ 276:Generated_Source\PSoC5/I2C.c ****     /* Disable interrupt on stop (enabled by write transaction) */
+ 277:Generated_Source\PSoC5/I2C.c ****     I2C_DISABLE_INT_ON_STOP;
+ 206              		.loc 1 277 0
+ 207 0014 CB79     		ldrb	r3, [r1, #7]	@ zero_extendqisi2
+ 208 0016 03F0DF03 		and	r3, r3, #223
+ 209 001a CB71     		strb	r3, [r1, #7]
+ 278:Generated_Source\PSoC5/I2C.c ****     I2C_ClearPendingInt();
+ 210              		.loc 1 278 0
+ 211 001c 054B     		ldr	r3, .L13+12
+ 212 001e 1A60     		str	r2, [r3]
+ 279:Generated_Source\PSoC5/I2C.c **** 
+ 280:Generated_Source\PSoC5/I2C.c ****     /* Reset FSM to default state */
+ 281:Generated_Source\PSoC5/I2C.c ****     I2C_state = I2C_SM_IDLE;
+ 213              		.loc 1 281 0
+ 214 0020 054B     		ldr	r3, .L13+16
+ 215 0022 1022     		movs	r2, #16
+ 216 0024 1A70     		strb	r2, [r3]
+ 217 0026 7047     		bx	lr
+ 218              	.L14:
+ 219              		.align	2
+ 220              	.L13:
+ 221 0028 80E100E0 		.word	-536813184
+ 222 002c 7D640040 		.word	1073767549
+ 223 0030 64640040 		.word	1073767524
+ 224 0034 80E200E0 		.word	-536812928
+ 225 0038 00000000 		.word	I2C_state
+ 226              		.cfi_endproc
+ 227              	.LFE3:
+ 228              		.size	I2C_Stop, .-I2C_Stop
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 10
+
+
+ 229              		.comm	I2C_state,1,1
+ 230              		.global	I2C_initVar
+ 231              		.bss
+ 232              		.set	.LANCHOR0,. + 0
+ 233              		.type	I2C_initVar, %object
+ 234              		.size	I2C_initVar, 1
+ 235              	I2C_initVar:
+ 236 0000 00       		.space	1
+ 237              		.text
+ 238              	.Letext0:
+ 239              		.file 2 "Generated_Source\\PSoC5\\cytypes.h"
+ 240              		.file 3 "Generated_Source\\PSoC5\\I2C_PVT.h"
+ 241              		.file 4 "Generated_Source\\PSoC5\\CyLib.h"
+ 242              		.section	.debug_info,"",%progbits
+ 243              	.Ldebug_info0:
+ 244 0000 DD010000 		.4byte	0x1dd
+ 245 0004 0400     		.2byte	0x4
+ 246 0006 00000000 		.4byte	.Ldebug_abbrev0
+ 247 000a 04       		.byte	0x4
+ 248 000b 01       		.uleb128 0x1
+ 249 000c DB000000 		.4byte	.LASF31
+ 250 0010 0C       		.byte	0xc
+ 251 0011 73020000 		.4byte	.LASF32
+ 252 0015 06000000 		.4byte	.LASF33
+ 253 0019 00000000 		.4byte	.Ldebug_ranges0+0
+ 254 001d 00000000 		.4byte	0
+ 255 0021 00000000 		.4byte	.Ldebug_line0
+ 256 0025 02       		.uleb128 0x2
+ 257 0026 01       		.byte	0x1
+ 258 0027 06       		.byte	0x6
+ 259 0028 F7010000 		.4byte	.LASF0
+ 260 002c 02       		.uleb128 0x2
+ 261 002d 01       		.byte	0x1
+ 262 002e 08       		.byte	0x8
+ 263 002f C8000000 		.4byte	.LASF1
+ 264 0033 02       		.uleb128 0x2
+ 265 0034 02       		.byte	0x2
+ 266 0035 05       		.byte	0x5
+ 267 0036 28020000 		.4byte	.LASF2
+ 268 003a 02       		.uleb128 0x2
+ 269 003b 02       		.byte	0x2
+ 270 003c 07       		.byte	0x7
+ 271 003d 7B000000 		.4byte	.LASF3
+ 272 0041 02       		.uleb128 0x2
+ 273 0042 04       		.byte	0x4
+ 274 0043 05       		.byte	0x5
+ 275 0044 41020000 		.4byte	.LASF4
+ 276 0048 02       		.uleb128 0x2
+ 277 0049 04       		.byte	0x4
+ 278 004a 07       		.byte	0x7
+ 279 004b 9A010000 		.4byte	.LASF5
+ 280 004f 02       		.uleb128 0x2
+ 281 0050 08       		.byte	0x8
+ 282 0051 05       		.byte	0x5
+ 283 0052 15020000 		.4byte	.LASF6
+ 284 0056 02       		.uleb128 0x2
+ 285 0057 08       		.byte	0x8
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 11
+
+
+ 286 0058 07       		.byte	0x7
+ 287 0059 B1000000 		.4byte	.LASF7
+ 288 005d 03       		.uleb128 0x3
+ 289 005e 04       		.byte	0x4
+ 290 005f 05       		.byte	0x5
+ 291 0060 696E7400 		.ascii	"int\000"
+ 292 0064 02       		.uleb128 0x2
+ 293 0065 04       		.byte	0x4
+ 294 0066 07       		.byte	0x7
+ 295 0067 AC010000 		.4byte	.LASF8
+ 296 006b 04       		.uleb128 0x4
+ 297 006c 69010000 		.4byte	.LASF9
+ 298 0070 02       		.byte	0x2
+ 299 0071 E901     		.2byte	0x1e9
+ 300 0073 2C000000 		.4byte	0x2c
+ 301 0077 04       		.uleb128 0x4
+ 302 0078 8A010000 		.4byte	.LASF10
+ 303 007c 02       		.byte	0x2
+ 304 007d EB01     		.2byte	0x1eb
+ 305 007f 48000000 		.4byte	0x48
+ 306 0083 02       		.uleb128 0x2
+ 307 0084 04       		.byte	0x4
+ 308 0085 04       		.byte	0x4
+ 309 0086 AB000000 		.4byte	.LASF11
+ 310 008a 02       		.uleb128 0x2
+ 311 008b 08       		.byte	0x8
+ 312 008c 04       		.byte	0x4
+ 313 008d 7A010000 		.4byte	.LASF12
+ 314 0091 02       		.uleb128 0x2
+ 315 0092 01       		.byte	0x1
+ 316 0093 08       		.byte	0x8
+ 317 0094 23020000 		.4byte	.LASF13
+ 318 0098 04       		.uleb128 0x4
+ 319 0099 D6000000 		.4byte	.LASF14
+ 320 009d 02       		.byte	0x2
+ 321 009e 9302     		.2byte	0x293
+ 322 00a0 A4000000 		.4byte	0xa4
+ 323 00a4 05       		.uleb128 0x5
+ 324 00a5 6B000000 		.4byte	0x6b
+ 325 00a9 04       		.uleb128 0x4
+ 326 00aa 00000000 		.4byte	.LASF15
+ 327 00ae 02       		.byte	0x2
+ 328 00af 9502     		.2byte	0x295
+ 329 00b1 B5000000 		.4byte	0xb5
+ 330 00b5 05       		.uleb128 0x5
+ 331 00b6 77000000 		.4byte	0x77
+ 332 00ba 02       		.uleb128 0x2
+ 333 00bb 08       		.byte	0x8
+ 334 00bc 04       		.byte	0x4
+ 335 00bd 4A020000 		.4byte	.LASF16
+ 336 00c1 02       		.uleb128 0x2
+ 337 00c2 04       		.byte	0x4
+ 338 00c3 07       		.byte	0x7
+ 339 00c4 0C020000 		.4byte	.LASF17
+ 340 00c8 06       		.uleb128 0x6
+ 341 00c9 03020000 		.4byte	.LASF18
+ 342 00cd 01       		.byte	0x1
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 12
+
+
+ 343 00ce 31       		.byte	0x31
+ 344 00cf 00000000 		.4byte	.LFB0
+ 345 00d3 7C000000 		.4byte	.LFE0-.LFB0
+ 346 00d7 01       		.uleb128 0x1
+ 347 00d8 9C       		.byte	0x9c
+ 348 00d9 27010000 		.4byte	0x127
+ 349 00dd 07       		.uleb128 0x7
+ 350 00de 91010000 		.4byte	.LASF34
+ 351 00e2 01       		.byte	0x1
+ 352 00e3 3C       		.byte	0x3c
+ 353 00e4 6B000000 		.4byte	0x6b
+ 354 00e8 00000000 		.4byte	.LLST0
+ 355 00ec 08       		.uleb128 0x8
+ 356 00ed 10000000 		.4byte	.LVL0
+ 357 00f1 B4010000 		.4byte	0x1b4
+ 358 00f5 08       		.uleb128 0x8
+ 359 00f6 1E000000 		.4byte	.LVL1
+ 360 00fa BF010000 		.4byte	0x1bf
+ 361 00fe 09       		.uleb128 0x9
+ 362 00ff 36000000 		.4byte	.LVL2
+ 363 0103 CA010000 		.4byte	0x1ca
+ 364 0107 17010000 		.4byte	0x117
+ 365 010b 0A       		.uleb128 0xa
+ 366 010c 01       		.uleb128 0x1
+ 367 010d 50       		.byte	0x50
+ 368 010e 01       		.uleb128 0x1
+ 369 010f 33       		.byte	0x33
+ 370 0110 0A       		.uleb128 0xa
+ 371 0111 01       		.uleb128 0x1
+ 372 0112 51       		.byte	0x51
+ 373 0113 02       		.uleb128 0x2
+ 374 0114 74       		.byte	0x74
+ 375 0115 00       		.sleb128 0
+ 376 0116 00       		.byte	0
+ 377 0117 0B       		.uleb128 0xb
+ 378 0118 3E000000 		.4byte	.LVL3
+ 379 011c D5010000 		.4byte	0x1d5
+ 380 0120 0A       		.uleb128 0xa
+ 381 0121 01       		.uleb128 0x1
+ 382 0122 50       		.byte	0x50
+ 383 0123 01       		.uleb128 0x1
+ 384 0124 33       		.byte	0x33
+ 385 0125 00       		.byte	0
+ 386 0126 00       		.byte	0
+ 387 0127 0C       		.uleb128 0xc
+ 388 0128 6F010000 		.4byte	.LASF20
+ 389 012c 01       		.byte	0x1
+ 390 012d 85       		.byte	0x85
+ 391 012e 00000000 		.4byte	.LFB1
+ 392 0132 10000000 		.4byte	.LFE1-.LFB1
+ 393 0136 01       		.uleb128 0x1
+ 394 0137 9C       		.byte	0x9c
+ 395 0138 06       		.uleb128 0x6
+ 396 0139 8E000000 		.4byte	.LASF19
+ 397 013d 01       		.byte	0x1
+ 398 013e BD       		.byte	0xbd
+ 399 013f 00000000 		.4byte	.LFB2
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 13
+
+
+ 400 0143 24000000 		.4byte	.LFE2-.LFB2
+ 401 0147 01       		.uleb128 0x1
+ 402 0148 9C       		.byte	0x9c
+ 403 0149 60010000 		.4byte	0x160
+ 404 014d 08       		.uleb128 0x8
+ 405 014e 0C000000 		.4byte	.LVL4
+ 406 0152 C8000000 		.4byte	0xc8
+ 407 0156 08       		.uleb128 0x8
+ 408 0157 14000000 		.4byte	.LVL5
+ 409 015b 27010000 		.4byte	0x127
+ 410 015f 00       		.byte	0
+ 411 0160 0C       		.uleb128 0xc
+ 412 0161 81010000 		.4byte	.LASF21
+ 413 0165 01       		.byte	0x1
+ 414 0166 D9       		.byte	0xd9
+ 415 0167 00000000 		.4byte	.LFB3
+ 416 016b 3C000000 		.4byte	.LFE3-.LFB3
+ 417 016f 01       		.uleb128 0x1
+ 418 0170 9C       		.byte	0x9c
+ 419 0171 0D       		.uleb128 0xd
+ 420 0172 90020000 		.4byte	.LASF22
+ 421 0176 01       		.byte	0x1
+ 422 0177 18       		.byte	0x18
+ 423 0178 6B000000 		.4byte	0x6b
+ 424 017c 05       		.uleb128 0x5
+ 425 017d 03       		.byte	0x3
+ 426 017e 00000000 		.4byte	I2C_initVar
+ 427 0182 0D       		.uleb128 0xd
+ 428 0183 56020000 		.4byte	.LASF23
+ 429 0187 01       		.byte	0x1
+ 430 0188 1A       		.byte	0x1a
+ 431 0189 A4000000 		.4byte	0xa4
+ 432 018d 05       		.uleb128 0x5
+ 433 018e 03       		.byte	0x3
+ 434 018f 00000000 		.4byte	I2C_state
+ 435 0193 0E       		.uleb128 0xe
+ 436 0194 32020000 		.4byte	.LASF24
+ 437 0198 03       		.byte	0x3
+ 438 0199 27       		.byte	0x27
+ 439 019a A4000000 		.4byte	0xa4
+ 440 019e 0E       		.uleb128 0xe
+ 441 019f 98000000 		.4byte	.LASF25
+ 442 01a3 03       		.byte	0x3
+ 443 01a4 2D       		.byte	0x2d
+ 444 01a5 A4000000 		.4byte	0xa4
+ 445 01a9 0E       		.uleb128 0xe
+ 446 01aa 60020000 		.4byte	.LASF26
+ 447 01ae 03       		.byte	0x3
+ 448 01af 32       		.byte	0x32
+ 449 01b0 A4000000 		.4byte	0xa4
+ 450 01b4 0F       		.uleb128 0xf
+ 451 01b5 E0010000 		.4byte	.LASF27
+ 452 01b9 E0010000 		.4byte	.LASF27
+ 453 01bd 04       		.byte	0x4
+ 454 01be 7D       		.byte	0x7d
+ 455 01bf 0F       		.uleb128 0xf
+ 456 01c0 B9010000 		.4byte	.LASF28
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 14
+
+
+ 457 01c4 B9010000 		.4byte	.LASF28
+ 458 01c8 04       		.byte	0x4
+ 459 01c9 7E       		.byte	0x7e
+ 460 01ca 0F       		.uleb128 0xf
+ 461 01cb CF010000 		.4byte	.LASF29
+ 462 01cf CF010000 		.4byte	.LASF29
+ 463 01d3 04       		.byte	0x4
+ 464 01d4 8B       		.byte	0x8b
+ 465 01d5 0F       		.uleb128 0xf
+ 466 01d6 6C000000 		.4byte	.LASF30
+ 467 01da 6C000000 		.4byte	.LASF30
+ 468 01de 04       		.byte	0x4
+ 469 01df 88       		.byte	0x88
+ 470 01e0 00       		.byte	0
+ 471              		.section	.debug_abbrev,"",%progbits
+ 472              	.Ldebug_abbrev0:
+ 473 0000 01       		.uleb128 0x1
+ 474 0001 11       		.uleb128 0x11
+ 475 0002 01       		.byte	0x1
+ 476 0003 25       		.uleb128 0x25
+ 477 0004 0E       		.uleb128 0xe
+ 478 0005 13       		.uleb128 0x13
+ 479 0006 0B       		.uleb128 0xb
+ 480 0007 03       		.uleb128 0x3
+ 481 0008 0E       		.uleb128 0xe
+ 482 0009 1B       		.uleb128 0x1b
+ 483 000a 0E       		.uleb128 0xe
+ 484 000b 55       		.uleb128 0x55
+ 485 000c 17       		.uleb128 0x17
+ 486 000d 11       		.uleb128 0x11
+ 487 000e 01       		.uleb128 0x1
+ 488 000f 10       		.uleb128 0x10
+ 489 0010 17       		.uleb128 0x17
+ 490 0011 00       		.byte	0
+ 491 0012 00       		.byte	0
+ 492 0013 02       		.uleb128 0x2
+ 493 0014 24       		.uleb128 0x24
+ 494 0015 00       		.byte	0
+ 495 0016 0B       		.uleb128 0xb
+ 496 0017 0B       		.uleb128 0xb
+ 497 0018 3E       		.uleb128 0x3e
+ 498 0019 0B       		.uleb128 0xb
+ 499 001a 03       		.uleb128 0x3
+ 500 001b 0E       		.uleb128 0xe
+ 501 001c 00       		.byte	0
+ 502 001d 00       		.byte	0
+ 503 001e 03       		.uleb128 0x3
+ 504 001f 24       		.uleb128 0x24
+ 505 0020 00       		.byte	0
+ 506 0021 0B       		.uleb128 0xb
+ 507 0022 0B       		.uleb128 0xb
+ 508 0023 3E       		.uleb128 0x3e
+ 509 0024 0B       		.uleb128 0xb
+ 510 0025 03       		.uleb128 0x3
+ 511 0026 08       		.uleb128 0x8
+ 512 0027 00       		.byte	0
+ 513 0028 00       		.byte	0
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 15
+
+
+ 514 0029 04       		.uleb128 0x4
+ 515 002a 16       		.uleb128 0x16
+ 516 002b 00       		.byte	0
+ 517 002c 03       		.uleb128 0x3
+ 518 002d 0E       		.uleb128 0xe
+ 519 002e 3A       		.uleb128 0x3a
+ 520 002f 0B       		.uleb128 0xb
+ 521 0030 3B       		.uleb128 0x3b
+ 522 0031 05       		.uleb128 0x5
+ 523 0032 49       		.uleb128 0x49
+ 524 0033 13       		.uleb128 0x13
+ 525 0034 00       		.byte	0
+ 526 0035 00       		.byte	0
+ 527 0036 05       		.uleb128 0x5
+ 528 0037 35       		.uleb128 0x35
+ 529 0038 00       		.byte	0
+ 530 0039 49       		.uleb128 0x49
+ 531 003a 13       		.uleb128 0x13
+ 532 003b 00       		.byte	0
+ 533 003c 00       		.byte	0
+ 534 003d 06       		.uleb128 0x6
+ 535 003e 2E       		.uleb128 0x2e
+ 536 003f 01       		.byte	0x1
+ 537 0040 3F       		.uleb128 0x3f
+ 538 0041 19       		.uleb128 0x19
+ 539 0042 03       		.uleb128 0x3
+ 540 0043 0E       		.uleb128 0xe
+ 541 0044 3A       		.uleb128 0x3a
+ 542 0045 0B       		.uleb128 0xb
+ 543 0046 3B       		.uleb128 0x3b
+ 544 0047 0B       		.uleb128 0xb
+ 545 0048 27       		.uleb128 0x27
+ 546 0049 19       		.uleb128 0x19
+ 547 004a 11       		.uleb128 0x11
+ 548 004b 01       		.uleb128 0x1
+ 549 004c 12       		.uleb128 0x12
+ 550 004d 06       		.uleb128 0x6
+ 551 004e 40       		.uleb128 0x40
+ 552 004f 18       		.uleb128 0x18
+ 553 0050 9742     		.uleb128 0x2117
+ 554 0052 19       		.uleb128 0x19
+ 555 0053 01       		.uleb128 0x1
+ 556 0054 13       		.uleb128 0x13
+ 557 0055 00       		.byte	0
+ 558 0056 00       		.byte	0
+ 559 0057 07       		.uleb128 0x7
+ 560 0058 34       		.uleb128 0x34
+ 561 0059 00       		.byte	0
+ 562 005a 03       		.uleb128 0x3
+ 563 005b 0E       		.uleb128 0xe
+ 564 005c 3A       		.uleb128 0x3a
+ 565 005d 0B       		.uleb128 0xb
+ 566 005e 3B       		.uleb128 0x3b
+ 567 005f 0B       		.uleb128 0xb
+ 568 0060 49       		.uleb128 0x49
+ 569 0061 13       		.uleb128 0x13
+ 570 0062 02       		.uleb128 0x2
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 16
+
+
+ 571 0063 17       		.uleb128 0x17
+ 572 0064 00       		.byte	0
+ 573 0065 00       		.byte	0
+ 574 0066 08       		.uleb128 0x8
+ 575 0067 898201   		.uleb128 0x4109
+ 576 006a 00       		.byte	0
+ 577 006b 11       		.uleb128 0x11
+ 578 006c 01       		.uleb128 0x1
+ 579 006d 31       		.uleb128 0x31
+ 580 006e 13       		.uleb128 0x13
+ 581 006f 00       		.byte	0
+ 582 0070 00       		.byte	0
+ 583 0071 09       		.uleb128 0x9
+ 584 0072 898201   		.uleb128 0x4109
+ 585 0075 01       		.byte	0x1
+ 586 0076 11       		.uleb128 0x11
+ 587 0077 01       		.uleb128 0x1
+ 588 0078 31       		.uleb128 0x31
+ 589 0079 13       		.uleb128 0x13
+ 590 007a 01       		.uleb128 0x1
+ 591 007b 13       		.uleb128 0x13
+ 592 007c 00       		.byte	0
+ 593 007d 00       		.byte	0
+ 594 007e 0A       		.uleb128 0xa
+ 595 007f 8A8201   		.uleb128 0x410a
+ 596 0082 00       		.byte	0
+ 597 0083 02       		.uleb128 0x2
+ 598 0084 18       		.uleb128 0x18
+ 599 0085 9142     		.uleb128 0x2111
+ 600 0087 18       		.uleb128 0x18
+ 601 0088 00       		.byte	0
+ 602 0089 00       		.byte	0
+ 603 008a 0B       		.uleb128 0xb
+ 604 008b 898201   		.uleb128 0x4109
+ 605 008e 01       		.byte	0x1
+ 606 008f 11       		.uleb128 0x11
+ 607 0090 01       		.uleb128 0x1
+ 608 0091 31       		.uleb128 0x31
+ 609 0092 13       		.uleb128 0x13
+ 610 0093 00       		.byte	0
+ 611 0094 00       		.byte	0
+ 612 0095 0C       		.uleb128 0xc
+ 613 0096 2E       		.uleb128 0x2e
+ 614 0097 00       		.byte	0
+ 615 0098 3F       		.uleb128 0x3f
+ 616 0099 19       		.uleb128 0x19
+ 617 009a 03       		.uleb128 0x3
+ 618 009b 0E       		.uleb128 0xe
+ 619 009c 3A       		.uleb128 0x3a
+ 620 009d 0B       		.uleb128 0xb
+ 621 009e 3B       		.uleb128 0x3b
+ 622 009f 0B       		.uleb128 0xb
+ 623 00a0 27       		.uleb128 0x27
+ 624 00a1 19       		.uleb128 0x19
+ 625 00a2 11       		.uleb128 0x11
+ 626 00a3 01       		.uleb128 0x1
+ 627 00a4 12       		.uleb128 0x12
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 17
+
+
+ 628 00a5 06       		.uleb128 0x6
+ 629 00a6 40       		.uleb128 0x40
+ 630 00a7 18       		.uleb128 0x18
+ 631 00a8 9742     		.uleb128 0x2117
+ 632 00aa 19       		.uleb128 0x19
+ 633 00ab 00       		.byte	0
+ 634 00ac 00       		.byte	0
+ 635 00ad 0D       		.uleb128 0xd
+ 636 00ae 34       		.uleb128 0x34
+ 637 00af 00       		.byte	0
+ 638 00b0 03       		.uleb128 0x3
+ 639 00b1 0E       		.uleb128 0xe
+ 640 00b2 3A       		.uleb128 0x3a
+ 641 00b3 0B       		.uleb128 0xb
+ 642 00b4 3B       		.uleb128 0x3b
+ 643 00b5 0B       		.uleb128 0xb
+ 644 00b6 49       		.uleb128 0x49
+ 645 00b7 13       		.uleb128 0x13
+ 646 00b8 3F       		.uleb128 0x3f
+ 647 00b9 19       		.uleb128 0x19
+ 648 00ba 02       		.uleb128 0x2
+ 649 00bb 18       		.uleb128 0x18
+ 650 00bc 00       		.byte	0
+ 651 00bd 00       		.byte	0
+ 652 00be 0E       		.uleb128 0xe
+ 653 00bf 34       		.uleb128 0x34
+ 654 00c0 00       		.byte	0
+ 655 00c1 03       		.uleb128 0x3
+ 656 00c2 0E       		.uleb128 0xe
+ 657 00c3 3A       		.uleb128 0x3a
+ 658 00c4 0B       		.uleb128 0xb
+ 659 00c5 3B       		.uleb128 0x3b
+ 660 00c6 0B       		.uleb128 0xb
+ 661 00c7 49       		.uleb128 0x49
+ 662 00c8 13       		.uleb128 0x13
+ 663 00c9 3F       		.uleb128 0x3f
+ 664 00ca 19       		.uleb128 0x19
+ 665 00cb 3C       		.uleb128 0x3c
+ 666 00cc 19       		.uleb128 0x19
+ 667 00cd 00       		.byte	0
+ 668 00ce 00       		.byte	0
+ 669 00cf 0F       		.uleb128 0xf
+ 670 00d0 2E       		.uleb128 0x2e
+ 671 00d1 00       		.byte	0
+ 672 00d2 3F       		.uleb128 0x3f
+ 673 00d3 19       		.uleb128 0x19
+ 674 00d4 3C       		.uleb128 0x3c
+ 675 00d5 19       		.uleb128 0x19
+ 676 00d6 6E       		.uleb128 0x6e
+ 677 00d7 0E       		.uleb128 0xe
+ 678 00d8 03       		.uleb128 0x3
+ 679 00d9 0E       		.uleb128 0xe
+ 680 00da 3A       		.uleb128 0x3a
+ 681 00db 0B       		.uleb128 0xb
+ 682 00dc 3B       		.uleb128 0x3b
+ 683 00dd 0B       		.uleb128 0xb
+ 684 00de 00       		.byte	0
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 18
+
+
+ 685 00df 00       		.byte	0
+ 686 00e0 00       		.byte	0
+ 687              		.section	.debug_loc,"",%progbits
+ 688              	.Ldebug_loc0:
+ 689              	.LLST0:
+ 690 0000 10000000 		.4byte	.LVL0
+ 691 0004 1D000000 		.4byte	.LVL1-1
+ 692 0008 0100     		.2byte	0x1
+ 693 000a 50       		.byte	0x50
+ 694 000b 00000000 		.4byte	0
+ 695 000f 00000000 		.4byte	0
+ 696              		.section	.debug_aranges,"",%progbits
+ 697 0000 34000000 		.4byte	0x34
+ 698 0004 0200     		.2byte	0x2
+ 699 0006 00000000 		.4byte	.Ldebug_info0
+ 700 000a 04       		.byte	0x4
+ 701 000b 00       		.byte	0
+ 702 000c 0000     		.2byte	0
+ 703 000e 0000     		.2byte	0
+ 704 0010 00000000 		.4byte	.LFB0
+ 705 0014 7C000000 		.4byte	.LFE0-.LFB0
+ 706 0018 00000000 		.4byte	.LFB1
+ 707 001c 10000000 		.4byte	.LFE1-.LFB1
+ 708 0020 00000000 		.4byte	.LFB2
+ 709 0024 24000000 		.4byte	.LFE2-.LFB2
+ 710 0028 00000000 		.4byte	.LFB3
+ 711 002c 3C000000 		.4byte	.LFE3-.LFB3
+ 712 0030 00000000 		.4byte	0
+ 713 0034 00000000 		.4byte	0
+ 714              		.section	.debug_ranges,"",%progbits
+ 715              	.Ldebug_ranges0:
+ 716 0000 00000000 		.4byte	.LFB0
+ 717 0004 7C000000 		.4byte	.LFE0
+ 718 0008 00000000 		.4byte	.LFB1
+ 719 000c 10000000 		.4byte	.LFE1
+ 720 0010 00000000 		.4byte	.LFB2
+ 721 0014 24000000 		.4byte	.LFE2
+ 722 0018 00000000 		.4byte	.LFB3
+ 723 001c 3C000000 		.4byte	.LFE3
+ 724 0020 00000000 		.4byte	0
+ 725 0024 00000000 		.4byte	0
+ 726              		.section	.debug_line,"",%progbits
+ 727              	.Ldebug_line0:
+ 728 0000 D4000000 		.section	.debug_str,"MS",%progbits,1
+ 728      02005800 
+ 728      00000201 
+ 728      FB0E0D00 
+ 728      01010101 
+ 729              	.LASF15:
+ 730 0000 72656733 		.ascii	"reg32\000"
+ 730      3200
+ 731              	.LASF33:
+ 732 0006 453A5C4D 		.ascii	"E:\\MyDOC\\MY_PROJECT\\Creator\\FMradio\\FMradio_02"
+ 732      79444F43 
+ 732      5C4D595F 
+ 732      50524F4A 
+ 732      4543545C 
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 19
+
+
+ 733 0034 5F73696D 		.ascii	"_simple\\FM_encoder_oled_03_Finale\\FM_Radio_Simple"
+ 733      706C655C 
+ 733      464D5F65 
+ 733      6E636F64 
+ 733      65725F6F 
+ 734 0065 2E637964 		.ascii	".cydsn\000"
+ 734      736E00
+ 735              	.LASF30:
+ 736 006c 4379496E 		.ascii	"CyIntSetVector\000"
+ 736      74536574 
+ 736      56656374 
+ 736      6F7200
+ 737              	.LASF3:
+ 738 007b 73686F72 		.ascii	"short unsigned int\000"
+ 738      7420756E 
+ 738      7369676E 
+ 738      65642069 
+ 738      6E7400
+ 739              	.LASF19:
+ 740 008e 4932435F 		.ascii	"I2C_Start\000"
+ 740      53746172 
+ 740      7400
+ 741              	.LASF25:
+ 742 0098 4932435F 		.ascii	"I2C_mstrRdBufIndex\000"
+ 742      6D737472 
+ 742      52644275 
+ 742      66496E64 
+ 742      657800
+ 743              	.LASF11:
+ 744 00ab 666C6F61 		.ascii	"float\000"
+ 744      7400
+ 745              	.LASF7:
+ 746 00b1 6C6F6E67 		.ascii	"long long unsigned int\000"
+ 746      206C6F6E 
+ 746      6720756E 
+ 746      7369676E 
+ 746      65642069 
+ 747              	.LASF1:
+ 748 00c8 756E7369 		.ascii	"unsigned char\000"
+ 748      676E6564 
+ 748      20636861 
+ 748      7200
+ 749              	.LASF14:
+ 750 00d6 72656738 		.ascii	"reg8\000"
+ 750      00
+ 751              	.LASF31:
+ 752 00db 474E5520 		.ascii	"GNU C11 5.4.1 20160609 (release) [ARM/embedded-5-br"
+ 752      43313120 
+ 752      352E342E 
+ 752      31203230 
+ 752      31363036 
+ 753 010e 616E6368 		.ascii	"anch revision 237715] -mcpu=cortex-m3 -mthumb -g -O"
+ 753      20726576 
+ 753      6973696F 
+ 753      6E203233 
+ 753      37373135 
+ 754 0141 73202D66 		.ascii	"s -ffunction-sections -ffat-lto-objects\000"
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 20
+
+
+ 754      66756E63 
+ 754      74696F6E 
+ 754      2D736563 
+ 754      74696F6E 
+ 755              	.LASF9:
+ 756 0169 75696E74 		.ascii	"uint8\000"
+ 756      3800
+ 757              	.LASF20:
+ 758 016f 4932435F 		.ascii	"I2C_Enable\000"
+ 758      456E6162 
+ 758      6C6500
+ 759              	.LASF12:
+ 760 017a 646F7562 		.ascii	"double\000"
+ 760      6C6500
+ 761              	.LASF21:
+ 762 0181 4932435F 		.ascii	"I2C_Stop\000"
+ 762      53746F70 
+ 762      00
+ 763              	.LASF10:
+ 764 018a 75696E74 		.ascii	"uint32\000"
+ 764      333200
+ 765              	.LASF34:
+ 766 0191 696E7453 		.ascii	"intState\000"
+ 766      74617465 
+ 766      00
+ 767              	.LASF5:
+ 768 019a 6C6F6E67 		.ascii	"long unsigned int\000"
+ 768      20756E73 
+ 768      69676E65 
+ 768      6420696E 
+ 768      7400
+ 769              	.LASF8:
+ 770 01ac 756E7369 		.ascii	"unsigned int\000"
+ 770      676E6564 
+ 770      20696E74 
+ 770      00
+ 771              	.LASF28:
+ 772 01b9 43794578 		.ascii	"CyExitCriticalSection\000"
+ 772      69744372 
+ 772      69746963 
+ 772      616C5365 
+ 772      6374696F 
+ 773              	.LASF29:
+ 774 01cf 4379496E 		.ascii	"CyIntSetPriority\000"
+ 774      74536574 
+ 774      5072696F 
+ 774      72697479 
+ 774      00
+ 775              	.LASF27:
+ 776 01e0 4379456E 		.ascii	"CyEnterCriticalSection\000"
+ 776      74657243 
+ 776      72697469 
+ 776      63616C53 
+ 776      65637469 
+ 777              	.LASF0:
+ 778 01f7 7369676E 		.ascii	"signed char\000"
+ 778      65642063 
+ARM GAS  C:\Users\R1\AppData\Local\Temp\ccHm7OfL.s 			page 21
+
+
+ 778      68617200 
+ 779              	.LASF18:
+ 780 0203 4932435F 		.ascii	"I2C_Init\000"
+ 780      496E6974 
+ 780      00
+ 781              	.LASF17:
+ 782 020c 73697A65 		.ascii	"sizetype\000"
+ 782      74797065 
+ 782      00
+ 783              	.LASF6:
+ 784 0215 6C6F6E67 		.ascii	"long long int\000"
+ 784      206C6F6E 
+ 784      6720696E 
+ 784      7400
+ 785              	.LASF13:
+ 786 0223 63686172 		.ascii	"char\000"
+ 786      00
+ 787              	.LASF2:
+ 788 0228 73686F72 		.ascii	"short int\000"
+ 788      7420696E 
+ 788      7400
+ 789              	.LASF24:
+ 790 0232 4932435F 		.ascii	"I2C_mstrStatus\000"
+ 790      6D737472 
+ 790      53746174 
+ 790      757300
+ 791              	.LASF4:
+ 792 0241 6C6F6E67 		.ascii	"long int\000"
+ 792      20696E74 
+ 792      00
+ 793              	.LASF16:
+ 794 024a 6C6F6E67 		.ascii	"long double\000"
+ 794      20646F75 
+ 794      626C6500 
+ 795              	.LASF23:
+ 796 0256 4932435F 		.ascii	"I2C_state\000"
+ 796      73746174 
+ 796      6500
+ 797              	.LASF26:
+ 798 0260 4932435F 		.ascii	"I2C_mstrWrBufIndex\000"
+ 798      6D737472 
+ 798      57724275 
+ 798      66496E64 
+ 798      657800
+ 799              	.LASF32:
+ 800 0273 47656E65 		.ascii	"Generated_Source\\PSoC5\\I2C.c\000"
+ 800      72617465 
+ 800      645F536F 
+ 800      75726365 
+ 800      5C50536F 
+ 801              	.LASF22:
+ 802 0290 4932435F 		.ascii	"I2C_initVar\000"
+ 802      696E6974 
+ 802      56617200 
+ 803              		.ident	"GCC: (GNU Tools for ARM Embedded Processors) 5.4.1 20160609 (release) [ARM/embedded-5-bran
